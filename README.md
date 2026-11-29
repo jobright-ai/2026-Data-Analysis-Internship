@@ -57,12 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Winthrop Crossing](winthropcrossing.us)** | **[Insights & Analytics Intern](https://jobright.ai/jobs/info/6b0b51e52baa9fb07ea4b156?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Nov 28 |
 | **[Vortexion Labs](vortexionlabs.com)** | **[AI Enablement Graduate Intern](https://jobright.ai/jobs/info/6b0b3fc6de8d0a95e27d90d7?utm_campaign=1066&utm_source=git)** | El Segundo, CA, United States | On Site | Nov 28 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Samsung Care AI Data Analytic Intern](https://jobright.ai/jobs/info/6aee4718bd2f33eea72da70e?utm_campaign=1066&utm_source=git)** | Plano, TX, United States | On Site | Nov 28 |
-| **[Ascension](https://healthcare.ascension.org)** | **[Intern Managed Care Analytics](https://jobright.ai/jobs/info/6ad2a9dd25289a0b3bf5822e?utm_campaign=1066&utm_source=git)** | St. Louis, MO, United States | Remote | Nov 28 |
-| ↳ | **[Intern Managed Care Analytics](https://jobright.ai/jobs/info/6ad2ed6c810010ec72f5a8cd?utm_campaign=1066&utm_source=git)** | Saint Louis, MO, United States | Remote | Nov 28 |
-| **[Invesco](https://www.invesco.com)** | **[Early Career Intern - Real Estate (Data Science)](https://jobright.ai/jobs/info/6aee7046e0c9de7b05f8f00c?utm_campaign=1066&utm_source=git)** | Dallas, TX, United States | On Site | Nov 28 |
+| **[Ascension](https://healthcare.ascension.org)** | **[Intern Managed Care Analytics](https://jobright.ai/jobs/info/6ad2ed6c810010ec72f5a8cd?utm_campaign=1066&utm_source=git)** | Saint Louis, MO, United States | Remote | Nov 28 |
+| ↳ | **[Intern Managed Care Analytics](https://jobright.ai/jobs/info/6ad2a9dd25289a0b3bf5822e?utm_campaign=1066&utm_source=git)** | St. Louis, MO, United States | Remote | Nov 28 |
+| **[Invesco](https://www.invesco.com)** | **[Early Career Intern - Real Estate (Data Science)](https://jobright.ai/jobs/info/6aee4ceac7498922fe0cb398?utm_campaign=1066&utm_source=git)** | Dallas, TX, United States | On Site | Nov 28 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Intelligence & Data Analytics Intern](https://jobright.ai/jobs/info/6aee471dcaf8e660b87ddf1a?utm_campaign=1066&utm_source=git)** | Plano, TX, United States | On Site | Nov 28 |
 | **[Ulta Beauty](https://www.ulta.com)** | **[DC Intern](https://jobright.ai/jobs/info/6aa83b0f654b2a9424cfb6d7?utm_campaign=1066&utm_source=git)** | Dallas, TX, United States | On Site | Nov 28 |
 | **[U-Haul](http://www.uhaul.com/)** | **[Data Analyst Spring Internship](https://jobright.ai/jobs/info/6aedfeffcaf8e660b87d92c5?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | On Site | Nov 28 |
@@ -120,7 +119,7 @@ For a complete list, click the following sortable link below:
 | **[Amazon](https://amazon.com)** | **[2027 Data Science Internship - United States, PhD or Masters Student](https://jobright.ai/jobs/info/6ab2e0ce326574570a0038d5?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Nov 26 |
 | **[Tower Research Capital](https://tower-research.com/ventures/)** | **[Quantitative Trader Intern, PhD](https://jobright.ai/jobs/info/6ace82b3bb78de94580d6a4c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Nov 26 |
 | **[Erie Insurance Group](https://www.erieinsurance.com/)** | **[Intern II (Data)](https://jobright.ai/jobs/info/6af8622135427cce9bb2d72d?utm_campaign=1066&utm_source=git)** | Erie, PA, United States | On Site | Nov 26 |
-| **[Mountaire Farms](http://www.mountaire.com)** | **[Master Data Management Intern](https://jobright.ai/jobs/info/6a9627443843db0159909dea?utm_campaign=1066&utm_source=git)** | Millsboro, DE, United States | On Site | Nov 26 |
+| **[Mountaire Farms](http://www.mountaire.com)** | **[Master Data Management Intern](https://jobright.ai/jobs/info/6a9623754c22023a07938531?utm_campaign=1066&utm_source=git)** | Millsboro, DE, United States | On Site | Nov 26 |
 | **[Genuine Parts Company](http://genpt.com)** | **[Enterprise Intelligence Intern](https://jobright.ai/jobs/info/6a974552246d697dcee04983?utm_campaign=1066&utm_source=git)** | Birmingham, AL, United States | On Site | Nov 26 |
 | **[IBM](http://www.ibm.com)** | **[Quantum Data Analyst Intern 2027](https://jobright.ai/jobs/info/6ae9f65c43826864b0fbba54?utm_campaign=1066&utm_source=git)** | Yorktown Heights, New York, United States | On Site | Nov 26 |
 | **[Waymo](https://waymo.com)** | **[2027 Summer Intern, PhD, Data Science](https://jobright.ai/jobs/info/6ab2fdd38254c44790e5898d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | Hybrid | Nov 26 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[eBay](https://www.ebay.com/)** | **[2027 Data Science & Analytics Internship](https://jobright.ai/jobs/info/6b00b45cd1fe3bc162e3e2e8?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Nov 25 |
 | **[Atlassian](https://www.atlassian.com)** | **[Data Scientist Intern, 2027 Summer U.S.](https://jobright.ai/jobs/info/6ab5aa8ab3db59402d0fea04?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | Hybrid | Nov 25 |
 | **[Colony Brands, Inc.](http://www.colonybrands.com/)** | **[Supply Chain Intelligence Internship](https://jobright.ai/jobs/info/6ae24adeeb7e8f715a60c5ab?utm_campaign=1066&utm_source=git)** | Monroe, WI, United States | On Site | Nov 25 |
+| **[Tepa Companies](https://www.tepa.com/)** | **[Environmental Data Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6aea71951ba298c777772e82?utm_campaign=1066&utm_source=git)** | Denver, CO, United States | On Site | Nov 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
