@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b0c63ebde8d0a95e27da83a?utm_campaign=1066&utm_source=git)** | Waller County, TX, United States | On Site | Nov 29 |
 | **[Microsoft](https://www.microsoft.com)** | **[Research Intern - Data Systems](https://jobright.ai/jobs/info/6b06b59ffb2f088de7b5c6a6?utm_campaign=1066&utm_source=git)** | Redmond, WA, United States | Hybrid | Nov 29 |
 | **[Vendelux](https://vendelux.com)** | **[Data Intern](https://jobright.ai/jobs/info/6a7f3e56927c79391ad074ed?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Nov 29 |
 | **[Border States](https://www.borderstates.com)** | **[Corporate Intern - Data & Analytics](https://jobright.ai/jobs/info/6ad2c69925289a0b3bf588a8?utm_campaign=1066&utm_source=git)** | Fargo, ND, United States | On Site | Nov 29 |
@@ -111,8 +110,8 @@ For a complete list, click the following sortable link below:
 | **[Duolingo](https://www.duolingo.com)** | **[Data Scientist, Intern (PhD)](https://jobright.ai/jobs/info/6ad1310ee2d41540d4a6ee3f?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Economic Research, Internship – Summer 2027](https://jobright.ai/jobs/info/6aee8c77e0c9de7b05f8fa9a?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Nov 27 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[Quantitative Systematic Trading Internship – Master's: Summer 2027](https://jobright.ai/jobs/info/6b00149589d8ca1e84954621?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
-| **[Edison International](http://edison.com)** | **[2027 Summer Internship - Data Analytics/Science/Applied Math - (Pomona/Rosemead)](https://jobright.ai/jobs/info/6af8202186a9b19681af7a1b?utm_campaign=1066&utm_source=git)** | Pomona, CA, United States | Hybrid | Nov 27 |
-| ↳ | **[2027 Summer Internship - Data Analytics/Science/Applied Math - (Pomona/Rosemead)](https://jobright.ai/jobs/info/6af8202d35427cce9bb2b90c?utm_campaign=1066&utm_source=git)** | California, United States | Remote | Nov 27 |
+| **[Edison International](http://edison.com)** | **[2027 Summer Internship - Data Analytics/Science/Applied Math - (Pomona/Rosemead)](https://jobright.ai/jobs/info/6af8202d35427cce9bb2b90c?utm_campaign=1066&utm_source=git)** | California, United States | Remote | Nov 27 |
+| ↳ | **[2027 Summer Internship - Data Analytics/Science/Applied Math - (Pomona/Rosemead)](https://jobright.ai/jobs/info/6af8202186a9b19681af7a1b?utm_campaign=1066&utm_source=git)** | Pomona, CA, United States | Hybrid | Nov 27 |
 | **[Northrop Grumman](https://www.northropgrumman.com)** | **[2027 Information Systems Analyst](https://jobright.ai/jobs/info/6b070418b624dcc57de769db?utm_campaign=1066&utm_source=git)** | Falls Church, VA, United States | On Site | Nov 26 |
 | **[KPE Research Solutions](https://kpersolutions.com)** | **[Research Assistant Intern (unpaid)](https://jobright.ai/jobs/info/6b08f90546c5edde427318ca?utm_campaign=1066&utm_source=git)** | Indiana, United States | On Site | Nov 26 |
 | **[BMO](http://www.bmo.com)** | **[Agile Center of Excellence, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b093dae610246a6c097559b?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 26 |
@@ -127,7 +126,7 @@ For a complete list, click the following sortable link below:
 | **[Amazon](https://amazon.com)** | **[2027 Data Science Internship - United States, PhD or Masters Student](https://jobright.ai/jobs/info/6ab2e0ce326574570a0038d5?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Nov 26 |
 | **[Tower Research Capital](https://tower-research.com/ventures/)** | **[Quantitative Trader Intern, PhD](https://jobright.ai/jobs/info/6ace82b3bb78de94580d6a4c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Nov 26 |
 | **[Erie Insurance Group](https://www.erieinsurance.com/)** | **[Intern II (Data)](https://jobright.ai/jobs/info/6af8622135427cce9bb2d72d?utm_campaign=1066&utm_source=git)** | Erie, PA, United States | On Site | Nov 26 |
-| **[Mountaire Farms](http://www.mountaire.com)** | **[Master Data Management Intern](https://jobright.ai/jobs/info/6a9627443843db0159909dea?utm_campaign=1066&utm_source=git)** | Millsboro, DE, United States | On Site | Nov 26 |
+| **[Mountaire Farms](http://www.mountaire.com)** | **[Master Data Management Intern](https://jobright.ai/jobs/info/6a96264ff28891320e8608ff?utm_campaign=1066&utm_source=git)** | Millsboro, DE, United States | On Site | Nov 26 |
 | **[Genuine Parts Company](http://genpt.com)** | **[Enterprise Intelligence Intern](https://jobright.ai/jobs/info/6a974552246d697dcee04983?utm_campaign=1066&utm_source=git)** | Birmingham, AL, United States | On Site | Nov 26 |
 | **[IBM](http://www.ibm.com)** | **[Quantum Data Analyst Intern 2027](https://jobright.ai/jobs/info/6ae9f65c43826864b0fbba54?utm_campaign=1066&utm_source=git)** | Yorktown Heights, New York, United States | On Site | Nov 26 |
 | **[Waymo](https://waymo.com)** | **[2027 Summer Intern, PhD, Data Science](https://jobright.ai/jobs/info/6ab2fdd38254c44790e5898d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | Hybrid | Nov 26 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Tombras](http://tombras.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b073fce08b131a5c657907f?utm_campaign=1066&utm_source=git)** | Knoxville, TN, United States | On Site | Nov 25 |
 | **[Wyvern](https://www.wyvern.space/)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b0728f920135524ca72a464?utm_campaign=1066&utm_source=git)** | Edmonton, AB, Canada | Remote | Nov 25 |
 | **[Sabin Vaccine Institute](http://www.sabin.org/)** | **[Intern, CMC Analytical Sciences](https://jobright.ai/jobs/info/6b0737e708b131a5c6578cb2?utm_campaign=1066&utm_source=git)** | AR | Remote | Nov 25 |
+| **[Zoox](https://www.zoox.com/)** | **[Supply Chain AI Intern [Summer 2027]](https://jobright.ai/jobs/info/6b074845b624dcc57de79146?utm_campaign=1066&utm_source=git)** | Foster City, CA, United States | On Site | Nov 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
