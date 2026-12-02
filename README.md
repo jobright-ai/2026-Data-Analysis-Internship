@@ -57,14 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok](https://www.tiktok.com)** | **[Data Science Project Intern (TikTok Shop-Supply Chain & Logistics) - 2026 Start (BS/MS)](https://jobright.ai/jobs/info/6b1007276aaa284d4e1fe560?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 02 |
+| **[Coinbase](https://www.coinbase.com)** | **[Payment Risk Intern](https://jobright.ai/jobs/info/6aa099f0500b01124c77a0bb?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
 | **[WhiteOptics LLC](https://www.whiteoptics.com)** | **[Data and AI Intern - Flexible](https://jobright.ai/jobs/info/6af8618886a9b19681af97a6?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 02 |
 | **[Maricopa Association of Governments (MAG)](https://azmag.gov/)** | **[Socioeconomic Data Intern](https://jobright.ai/jobs/info/6ad66f00e4b94611ab83eaf4?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 02 |
 | **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Dec 02 |
 | ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Dec 02 |
 | **[TikTok](https://www.tiktok.com)** | **[Data Science Intern (Advertisement Team) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a7d66eda346cb6c8d5f2380?utm_campaign=1066&utm_source=git)** | San Jose | On Site | Dec 02 |
 | **[Omnicom](https://www.omc.com)** | **[Intern, Analytics](https://jobright.ai/jobs/info/6af34e1ff6053e296fc7b3f2?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 02 |
-| **[Nintendo](http://nintendo.com)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6b0fec4a2359c0f0a54e78de?utm_campaign=1066&utm_source=git)** | Redmond, WA, United States | On Site | Dec 02 |
+| ↳ | **[Research Intern](https://jobright.ai/jobs/info/6ad7b96952aa6152bb69eb3c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[Quantitative Systematic Trading Internship - PhD: Summer 2027](https://jobright.ai/jobs/info/6af2e28010c7aed778616171?utm_campaign=1066&utm_source=git)** | Bala Cynwyd, PA, United States | On Site | Dec 02 |
 | ↳ | **[Quantitative Research Internship - PhD: Summer 2027](https://jobright.ai/jobs/info/6af2e0dae2f8101c3d5bcdc4?utm_campaign=1066&utm_source=git)** | Bala Cynwyd, PA, United States | On Site | Dec 02 |
 | **[Arista Networks](http://www.arista.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6af383b480020ca3a897679b?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | Remote | Dec 02 |
@@ -128,7 +128,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Current PhD - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88cf621caf01dbd9c145?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Nov 30 |
 | **[KPE Research Solutions](https://kpersolutions.com)** | **[Research Assistant Intern (unpaid)](https://jobright.ai/jobs/info/6b0e3da47e6652edfa949d3b?utm_campaign=1066&utm_source=git)** | Indiana, United States | On Site | Nov 30 |
 | **[Duetti](https://duetti.co)** | **[2027 Summer Internship - Data](https://jobright.ai/jobs/info/6afb3dcb7d1820d918c28024?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Nov 30 |
-| **[Staples](http://www.staples.com)** | **[Supply Chain Data & AI Intern](https://jobright.ai/jobs/info/6b0db5404ecd54c2a7eca004?utm_campaign=1066&utm_source=git)** | Framingham, MA, United States | On Site | Nov 30 |
+| **[Staples](http://www.staples.com)** | **[Supply Chain Data & AI Intern](https://jobright.ai/jobs/info/6b0db1bac5b0bc482623d999?utm_campaign=1066&utm_source=git)** | Framingham, MA, United States | On Site | Nov 30 |
 | **[Associated Bank](http://associatedbank.com)** | **[2027 Corporate Intern - Business Data Reporting Analyst](https://jobright.ai/jobs/info/6b0dec9e4ecd54c2a7ecc403?utm_campaign=1066&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Nov 30 |
 | **[The Energy Authority](https://www3.teainc.org)** | **[Energy Market Analytics Intern](https://jobright.ai/jobs/info/6b0dcac34ecd54c2a7ecaddb?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Nov 30 |
 | **[Northrop Grumman](https://www.northropgrumman.com)** | **[2027 Information Systems Analyst Intern - Huntsville AL](https://jobright.ai/jobs/info/6b0f8b2aa82a4233599bc219?utm_campaign=1066&utm_source=git)** | Huntsville, AL, United States | On Site | Nov 30 |
