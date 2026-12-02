@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Nintendo](http://nintendo.com)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6b0fec4a2359c0f0a54e78de?utm_campaign=1066&utm_source=git)** | Redmond, WA, United States | On Site | Dec 02 |
 | **[Tolmar](http://tolmar.com)** | **[Intern - MF Data Analytics and Digital Transformation](https://jobright.ai/jobs/info/6b0f982ca82a4233599bc46f?utm_campaign=1066&utm_source=git)** | Windsor, CO, United States | On Site | Dec 01 |
 | **[Klick](https://www.klick.com)** | **[Associate Analyst, Summer 2026](https://jobright.ai/jobs/info/6b0f85637f9bce3d56c5afc7?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 01 |
 | **[Esri](https://www.esri.com)** | **[Enterprise Business Intelligence Internship](https://jobright.ai/jobs/info/6b0f78627f9bce3d56c5a776?utm_campaign=1066&utm_source=git)** | Redlands, CA, United States | On Site | Dec 01 |
@@ -117,7 +118,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Current PhD - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88cf621caf01dbd9c145?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Nov 30 |
 | **[KPE Research Solutions](https://kpersolutions.com)** | **[Research Assistant Intern (unpaid)](https://jobright.ai/jobs/info/6b0e3da47e6652edfa949d3b?utm_campaign=1066&utm_source=git)** | Indiana, United States | On Site | Nov 30 |
 | **[Duetti](https://duetti.co)** | **[2027 Summer Internship - Data](https://jobright.ai/jobs/info/6afb3dcb7d1820d918c28024?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Nov 30 |
-| **[Staples](http://www.staples.com)** | **[Supply Chain Data & AI Intern](https://jobright.ai/jobs/info/6b0db5404ecd54c2a7eca004?utm_campaign=1066&utm_source=git)** | Framingham, MA, United States | On Site | Nov 30 |
+| **[Staples](http://www.staples.com)** | **[Supply Chain Data & AI Intern](https://jobright.ai/jobs/info/6b0dadb5621caf01dbd9d552?utm_campaign=1066&utm_source=git)** | Framingham, MA, United States | On Site | Nov 30 |
 | **[Associated Bank](http://associatedbank.com)** | **[2027 Corporate Intern - Business Data Reporting Analyst](https://jobright.ai/jobs/info/6b0dec9e4ecd54c2a7ecc403?utm_campaign=1066&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Nov 30 |
 | **[The Energy Authority](https://www3.teainc.org)** | **[Energy Market Analytics Intern](https://jobright.ai/jobs/info/6b0dcac34ecd54c2a7ecaddb?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Nov 30 |
 | **[Northrop Grumman](https://www.northropgrumman.com)** | **[2027 Information Systems Analyst Intern - Huntsville AL](https://jobright.ai/jobs/info/6b0f8b2aa82a4233599bc219?utm_campaign=1066&utm_source=git)** | Huntsville, AL, United States | On Site | Nov 30 |
@@ -154,7 +155,6 @@ For a complete list, click the following sortable link below:
 | **[Pattern](https://pattern.com)** | **[Data Science Internship](https://jobright.ai/jobs/info/6ada7c503a69033df2259d08?utm_campaign=1066&utm_source=git)** | Lehi, UT, United States | Hybrid | Nov 30 |
 | **[Colgate-Palmolive](http://colgatepalmolive.com)** | **[Data Analyst & Visualization Intern](https://jobright.ai/jobs/info/6b0de44ff91499900ee5a9dd?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Nov 29 |
 | **[Centene Corporation](http://centene.com)** | **[Data and Analytics Summer 2027 Intern (Undergraduate)](https://jobright.ai/jobs/info/6b0de2bc621caf01dbd9f829?utm_campaign=1066&utm_source=git)** | Missouri, United States | Remote | Nov 29 |
-| **[BMO](http://www.bmo.com)** | **[Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0dd4122899ca384738a8a9?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
-| ↳ | **[Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b0d7603621caf01dbd9bdc4?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
-| ↳ | **[Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b0d0a2c621caf01dbd9aef6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
+| **[BMO](http://www.bmo.com)** | **[Global Markets Technical Summer Analyst 2028 Internship - New York](https://jobright.ai/jobs/info/6b0e3b1a9239b387cae18ae3?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Nov 29 |
+| ↳ | **[Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b0d0a1d2899ca38473869fa?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
