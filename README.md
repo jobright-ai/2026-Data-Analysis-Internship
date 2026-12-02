@@ -57,11 +57,18 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Wayve](https://wayve.ai)** | **[Intern, FORGE](https://jobright.ai/jobs/info/6b1024f46aaa284d4e1fed1a?utm_campaign=1066&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 02 |
+| **[Anduril Industries](https://www.anduril.com)** | **[2027 Finance Data Analyst Intern](https://jobright.ai/jobs/info/6ad7e8da950ef68d51845484?utm_campaign=1066&utm_source=git)** | Costa Mesa, CA, United States | On Site | Dec 02 |
+| **[Genmab](https://www.genmab.com)** | **[Clinical Development Data Science Intern](https://jobright.ai/jobs/info/6ae8aa646c51033758f41684?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 02 |
+| **[Waymo](https://waymo.com)** | **[2027 Summer Intern, PhD, Research, Behavior Post-training](https://jobright.ai/jobs/info/6ad63e4d67bec1d0d9c6c682?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 02 |
 | **[Coinbase](https://www.coinbase.com)** | **[Payment Risk Intern](https://jobright.ai/jobs/info/6aa099f0500b01124c77a0bb?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
 | **[WhiteOptics LLC](https://www.whiteoptics.com)** | **[Data and AI Intern - Flexible](https://jobright.ai/jobs/info/6af8618886a9b19681af97a6?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 02 |
 | **[Maricopa Association of Governments (MAG)](https://azmag.gov/)** | **[Socioeconomic Data Intern](https://jobright.ai/jobs/info/6ad66f00e4b94611ab83eaf4?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 02 |
 | **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Dec 02 |
 | ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Dec 02 |
+| **[Labcorp](https://www.labcorp.com)** | **[Intern - Bioinformatics](https://jobright.ai/jobs/info/6afe0320f170d82b3967077d?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 02 |
+| ↳ | **[Intern - Clinical Bioinformatics](https://jobright.ai/jobs/info/6b0ca443a30f88bec139eda9?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 02 |
+| ↳ | **[Intern - Real World Data Strategy](https://jobright.ai/jobs/info/6b0493c713646880439e31cc?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 02 |
 | **[TikTok](https://www.tiktok.com)** | **[Data Science Intern (Advertisement Team) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a7d66eda346cb6c8d5f2380?utm_campaign=1066&utm_source=git)** | San Jose | On Site | Dec 02 |
 | **[Omnicom](https://www.omc.com)** | **[Intern, Analytics](https://jobright.ai/jobs/info/6af34e1ff6053e296fc7b3f2?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 02 |
 | ↳ | **[Research Intern](https://jobright.ai/jobs/info/6ad7b96952aa6152bb69eb3c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
@@ -77,7 +84,6 @@ For a complete list, click the following sortable link below:
 | **[Centene Corporation](http://centene.com)** | **[Data Analyst Undergraduate Summer Intern](https://jobright.ai/jobs/info/6b0f4e51f9455b0083ac0f93?utm_campaign=1066&utm_source=git)** | Remote, MO, United States | Remote | Dec 01 |
 | **[Breeze Airways™](https://www.flybreeze.com/)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b0f6475adb1c9c7ace6cd32?utm_campaign=1066&utm_source=git)** | Cottonwood Heights, UT, United States | On Site | Dec 01 |
 | **[Snorkel AI](https://snorkel.ai)** | **[Research Internship —  Frontier Benchmarks & Environments](https://jobright.ai/jobs/info/6b0f02c87e6652edfa94db68?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 01 |
-| **[Anduril Industries](https://www.anduril.com)** | **[2027 Finance Data Analyst Intern](https://jobright.ai/jobs/info/6ad7e8da950ef68d51845484?utm_campaign=1066&utm_source=git)** | Costa Mesa, CA, United States | On Site | Dec 01 |
 | **[State of Wisconsin Investment Board](http://www.swib.state.wi.us)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b0f3a423537ca63765f598c?utm_campaign=1066&utm_source=git)** | Madison, Wisconsin, United States | On Site | Dec 01 |
 | **[Centene Corporation](http://centene.com)** | **[Pharmacy Services Data Analytics Undergraduate Summer Intern](https://jobright.ai/jobs/info/6b0f158cee8438c63c01870f?utm_campaign=1066&utm_source=git)** | Missouri, United States | Remote | Dec 01 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b0f3b80e67c242f7793fe69?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
@@ -87,7 +93,7 @@ For a complete list, click the following sortable link below:
 | **[GoFundMe](http://www.gofundme.com)** | **[Data Science Intern, Summer 2027](https://jobright.ai/jobs/info/6b0e3e007e6652edfa949d66?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 01 |
 | **[Digital Factory, Inc.](https://dgtl-factory.com/)** | **[Data Scientist - Internship](https://jobright.ai/jobs/info/6b0f46b5adb1c9c7ace6bb85?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
 | **[Microsoft](https://www.microsoft.com)** | **[Data Science: PhD Internship Opportunities - Redmond](https://jobright.ai/jobs/info/6b0f4553adb1c9c7ace6ba50?utm_campaign=1066&utm_source=git)** | Redmond, WA, United States | Hybrid | Dec 01 |
-| **[WM](https://www.wm.com/)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b0f0fdd7e6652edfa94e4f7?utm_campaign=1066&utm_source=git)** | Franklin, TN, United States | On Site | Dec 01 |
+| **[WM](https://www.wm.com/)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b0f0d588da39f9dd1b956b8?utm_campaign=1066&utm_source=git)** | Franklin, TN, United States | On Site | Dec 01 |
 | **[MaineHealth](https://mainehealth.org/)** | **[Intern- MHMG Credential Data Management](https://jobright.ai/jobs/info/6b0f43dff9455b0083ac06aa?utm_campaign=1066&utm_source=git)** | Westbrook, ME, United States | Remote | Dec 01 |
 | **[Zoox](https://www.zoox.com/)** | **[PhD Data Scientist Intern [Summer 2027]](https://jobright.ai/jobs/info/6b0f438ae67c242f779401a0?utm_campaign=1066&utm_source=git)** | Foster City, CA, United States | Hybrid | Dec 01 |
 | **[Solidigm](https://www.solidigmtechnology.com)** | **[Competitive Intelligence Undergraduate Intern](https://jobright.ai/jobs/info/6b0f42fde67c242f7794015d?utm_campaign=1066&utm_source=git)** | Rancho Cordova, CA, United States | On Site | Dec 01 |
@@ -111,9 +117,8 @@ For a complete list, click the following sortable link below:
 | **[New York State Office of Mental Health](https://omh.ny.gov)** | **[Data Analyst Intern - Two Positions](https://jobright.ai/jobs/info/6b0ee8258da39f9dd1b93eaa?utm_campaign=1066&utm_source=git)** | Albany, NY, United States | On Site | Dec 01 |
 | **[PennEngineering®](http://www.pemnet.com/)** | **[AI & Data Intern](https://jobright.ai/jobs/info/6af235b2905985ccaa40aa61?utm_campaign=1066&utm_source=git)** | Danboro, Pennsylvania, United States | On Site | Dec 01 |
 | **[The Campbell's Company](https://www.thecampbellscompany.com/)** | **[Data Science Intern](https://jobright.ai/jobs/info/6a2c15cdfc064474905481cb?utm_campaign=1066&utm_source=git)** | USA - NJ - Camden, US | On Site | Dec 01 |
-| **[Waymo](https://waymo.com)** | **[2027 Summer Intern, PhD, Research, Behavior Post-training](https://jobright.ai/jobs/info/6ad63e4d67bec1d0d9c6c682?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 01 |
 | **[Genmab](https://www.genmab.com)** | **[Clinical & Statistical Programming Intern](https://jobright.ai/jobs/info/6ae8c5d06c51033758f42aaf?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 01 |
-| ↳ | **[US CORE Graduate Intern](https://jobright.ai/jobs/info/6ad6633567bec1d0d9c6e5b5?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 01 |
+| ↳ | **[US CORE Graduate Intern](https://jobright.ai/jobs/info/6ae8e128061d6d7ff3d7e17d?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 01 |
 | **[Roche](http://www.roche.com)** | **[2027 Summer Intern - Computational Science](https://jobright.ai/jobs/info/6b0e3a5afdad843b97fdc359?utm_campaign=1066&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 01 |
 | **[Legend Biotech](https://www.legendbiotech.com)** | **[Data Intern](https://jobright.ai/jobs/info/6ad67170e4b94611ab83ec28?utm_campaign=1066&utm_source=git)** | Bridgewater, NJ, United States | Hybrid | Dec 01 |
 | **[CareSource](https://www.caresource.com/)** | **[2027 Summer Internship Program - Data Monitoring](https://jobright.ai/jobs/info/6b0deb8bf91499900ee5ad9c?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 01 |
@@ -152,9 +157,4 @@ For a complete list, click the following sortable link below:
 | **[MSCI Inc.](http://msci.com)** | **[Intern – Data Transformation](https://jobright.ai/jobs/info/6aef8ed78022f8ddd319f067?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | **[Travelers](https://www.travelers.com/)** | **[Data Science Leadership Development Program (DSLDP) Intern](https://jobright.ai/jobs/info/6b0d0ed9621caf01dbd9af77?utm_campaign=1066&utm_source=git)** | Hartford, CT, United States | Hybrid | Nov 30 |
 | **[BMO](http://www.bmo.com)** | **[Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://jobright.ai/jobs/info/6b0da62f2899ca3847388be2?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 30 |
-| **[S&T Bank](https://www.stbank.com/)** | **[Intern- Analytics- Commercial Banking](https://jobright.ai/jobs/info/6b0d935539539c788e6d9d97?utm_campaign=1066&utm_source=git)** | United States | On Site | Nov 30 |
-| **[Labcorp](https://www.labcorp.com)** | **[Intern - Clinical Bioinformatics](https://jobright.ai/jobs/info/6b0ca443a30f88bec139eda9?utm_campaign=1066&utm_source=git)** | United States | Remote | Nov 30 |
-| **[Zoox](https://www.zoox.com/)** | **[Data Scientist Intern [Summer 2027]](https://jobright.ai/jobs/info/6af656b0a4a5218a07e85748?utm_campaign=1066&utm_source=git)** | Foster City, CA, United States | Hybrid | Nov 30 |
-| **[Two Sigma](https://www.twosigma.com/)** | **[Quantitative Researcher - Intern [2027 Summer]](https://jobright.ai/jobs/info/6a622a8007e15f1ab0e44a0c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Nov 30 |
-| **[SCOR](https://www.scor.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b0da4672899ca3847388ab8?utm_campaign=1066&utm_source=git)** | Charlotte, NC, United States | Hybrid | Nov 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
