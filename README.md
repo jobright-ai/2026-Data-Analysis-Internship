@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Northrop Grumman](https://www.northropgrumman.com)** | **[2027 Information Systems Analyst Intern - Huntsville AL](https://jobright.ai/jobs/info/6b0f8b2aa82a4233599bc219?utm_campaign=1066&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 02 |
 | **[Analysis Group](http://www.analysisgroup.com)** | **[Senior Data Science Intern (PhD) - Boston (2027 Start Date)](https://jobright.ai/jobs/info/6b10dcdf277b2b5c22f4a04e?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 02 |
 | ↳ | **[Data Science Intern (Master's) - Boston (2027 Start Date)](https://jobright.ai/jobs/info/6b10dcd5a82eed946e876331?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 02 |
 | **[Avista](https://myavista.com)** | **[Central Analytics Intern (Data Analytics, Decision Science/Statistics, Mathematics, Finance Majors)](https://jobright.ai/jobs/info/6af204ca905985ccaa407af0?utm_campaign=1066&utm_source=git)** | Spokane, WA, United States | On Site | Dec 02 |
@@ -110,8 +111,8 @@ For a complete list, click the following sortable link below:
 | **[Coinbase](https://www.coinbase.com)** | **[Payment Risk Intern](https://jobright.ai/jobs/info/6aa099f0500b01124c77a0bb?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 02 |
 | **[WhiteOptics LLC](https://www.whiteoptics.com)** | **[Data and AI Intern - Flexible](https://jobright.ai/jobs/info/6af8618886a9b19681af97a6?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 02 |
 | **[Maricopa Association of Governments (MAG)](https://azmag.gov/)** | **[Socioeconomic Data Intern](https://jobright.ai/jobs/info/6ad66f00e4b94611ab83eaf4?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 02 |
-| **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Dec 02 |
-| ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Dec 02 |
+| **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Dec 02 |
+| ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Dec 02 |
 | **[Labcorp](https://www.labcorp.com)** | **[Intern - Bioinformatics](https://jobright.ai/jobs/info/6afe0320f170d82b3967077d?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 02 |
 | ↳ | **[Intern - Clinical Bioinformatics](https://jobright.ai/jobs/info/6b0ca443a30f88bec139eda9?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 02 |
 | ↳ | **[Intern - Real World Data Strategy](https://jobright.ai/jobs/info/6b0493c713646880439e31cc?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 02 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[NOV](https://www.nov.com/)** | **[Engineering Intern (Oil & Gas Industry)](https://jobright.ai/jobs/info/6b0f1e7b7e6652edfa94ef86?utm_campaign=1066&utm_source=git)** | Midland, TX, United States | On Site | Dec 01 |
 | **[The Nuclear Company](https://www.thenuclearcompany.com)** | **[Summer 2027 Data Science Intern](https://jobright.ai/jobs/info/6a762287bb6ca93ae56111cd?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 01 |
 | **[NYSERDA](https://www.nyserda.ny.gov/)** | **[Data Intern](https://jobright.ai/jobs/info/6b0ef5d4b92357529f91f53f?utm_campaign=1066&utm_source=git)** | Albany, NY, United States | Hybrid | Dec 01 |
-| **[First Bank & Trust](http://bankeasy.com)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b00cecedf73191d2e6aee26?utm_campaign=1066&utm_source=git)** | Brookings, SD, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
