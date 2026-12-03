@@ -57,6 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Colliers](http://www.colliers.com)** | **[Summer Intern](https://jobright.ai/jobs/info/6af4ef353a9a26aee70a1ee1?utm_campaign=1066&utm_source=git)** | Orlando, FL, United States | On Site | Dec 03 |
+| **[MedPro Group](https://www.medpro.com/)** | **[Intern - Claims - Data Analytics](https://jobright.ai/jobs/info/6ad791ff52aa6152bb69cccf?utm_campaign=1066&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 03 |
+| **[InterPro Pipe + Steel](https://www.interprosteel.com)** | **[Inventory and Procurement Data Analytics Intern](https://jobright.ai/jobs/info/6af39fd64ac248020e8d34d9?utm_campaign=1066&utm_source=git)** | Pueblo, CO, United States | On Site | Dec 03 |
+| **[ITT Inc.](http://www.itt.com)** | **[Data Analytics / AI Intern (Summer 2027)](https://jobright.ai/jobs/info/6abd85730e027c0f3b39635e?utm_campaign=1066&utm_source=git)** | Irvine, CA, United States | On Site | Dec 03 |
+| **[Susquehanna International Group](https://www.sig.com)** | **[Quantitative Systematic Trading Internship – Master's: Summer 2027](https://jobright.ai/jobs/info/6af4316b9aac15a56d824ee6?utm_campaign=1066&utm_source=git)** | Bala Cynwyd, PA, United States | On Site | Dec 03 |
+| **[Los Alamos National Laboratory](http://www.lanl.gov)** | **[Earth System Modeling and Data Analyst Intern](https://jobright.ai/jobs/info/6b112f7254b2ba99e32ce935?utm_campaign=1066&utm_source=git)** | Los Alamos, New Mexico, United States | On Site | Dec 03 |
+| **[Lightpath](https://lightpathfiber.com/)** | **[Intern - Data Analyst](https://jobright.ai/jobs/info/6b112f907b95ec2d6bf97bd7?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | On Site | Dec 03 |
 | **[Northrop Grumman](https://www.northropgrumman.com)** | **[2027 Information Systems Analyst Intern - Huntsville AL](https://jobright.ai/jobs/info/6b0f8b2aa82a4233599bc219?utm_campaign=1066&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 02 |
 | **[Analysis Group](http://www.analysisgroup.com)** | **[Senior Data Science Intern (PhD) - Boston (2027 Start Date)](https://jobright.ai/jobs/info/6b10dcdf277b2b5c22f4a04e?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 02 |
 | ↳ | **[Data Science Intern (Master's) - Boston (2027 Start Date)](https://jobright.ai/jobs/info/6b10dcd5a82eed946e876331?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 02 |
@@ -150,11 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Galaxy](https://www.galaxy.com)** | **[2027 Research Intern - NYC](https://jobright.ai/jobs/info/6b0f309631395938f8c3ec79?utm_campaign=1066&utm_source=git)** | New York City, NY, United States | On Site | Dec 01 |
 | **[FTI](https://www.faithtechinc.com)** | **[GIS Internship](https://jobright.ai/jobs/info/6ae3cccfd45dc30fb7d2ca9b?utm_campaign=1066&utm_source=git)** | Menasha, WI, United States | On Site | Dec 01 |
 | **[Wayve](https://wayve.ai)** | **[Intern, MEGA](https://jobright.ai/jobs/info/6b0eda4bbfbd3c7230fb3cd3?utm_campaign=1066&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 01 |
-| **[Herc Rentals](http://www.HercRentals.com)** | **[Information Technology Intern - Business Intelligence](https://jobright.ai/jobs/info/6b009ce33a9a0230ab028f62?utm_campaign=1066&utm_source=git)** | Bonita Springs, FL, United States | On Site | Dec 01 |
-| ↳ | **[Information Technology Intern - Business Intelligence](https://jobright.ai/jobs/info/6b00b56ae0dc961959283942?utm_campaign=1066&utm_source=git)** | Bonita Springs, FL, United States | On Site | Dec 01 |
-| **[State of Nebraska](https://www.nebraska.gov/)** | **[Data Internship (Spring 2027)](https://jobright.ai/jobs/info/6b0f24121878ab7c82032954?utm_campaign=1066&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 01 |
-| **[onsemi](http://www.onsemi.com)** | **[Spring 2027 - AI & Data Analytics Intern](https://jobright.ai/jobs/info/6af2817516c956f2357837f7?utm_campaign=1066&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 01 |
-| **[NOV](https://www.nov.com/)** | **[Engineering Intern (Oil & Gas Industry)](https://jobright.ai/jobs/info/6b0f1e7b7e6652edfa94ef86?utm_campaign=1066&utm_source=git)** | Midland, TX, United States | On Site | Dec 01 |
-| **[The Nuclear Company](https://www.thenuclearcompany.com)** | **[Summer 2027 Data Science Intern](https://jobright.ai/jobs/info/6a762287bb6ca93ae56111cd?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 01 |
-| **[NYSERDA](https://www.nyserda.ny.gov/)** | **[Data Intern](https://jobright.ai/jobs/info/6b0ef5d4b92357529f91f53f?utm_campaign=1066&utm_source=git)** | Albany, NY, United States | Hybrid | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
