@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[TalentRise Solutions](https://www.linkedin.com/company/79467745)** | **[Data Analytics and AI Intern](https://jobright.ai/jobs/info/6b14179694d171c12f0e3f11?utm_campaign=1066&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 05 |
+| **[Genmab](https://www.genmab.com)** | **[Biostatistics Intern](https://jobright.ai/jobs/info/6aeded05d20350c7a5076301?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 05 |
 | **[Meta](https://www.meta.com)** | **[Research Scientist Intern, Central Applied Science (PhD)](https://jobright.ai/jobs/info/6ada18234c3adc437cec9520?utm_campaign=1066&utm_source=git)** | Menlo Park, CA, United States | On Site | Dec 05 |
 | ↳ | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 05 |
 | **[Areté](https://arete.com/)** | **[Scientific Computing Intern](https://jobright.ai/jobs/info/6abfea8a372c01f6cd7297ee?utm_campaign=1066&utm_source=git)** | Northridge, CA, United States | On Site | Dec 05 |
@@ -94,12 +96,12 @@ For a complete list, click the following sortable link below:
 | **[MSCI Inc.](http://msci.com)** | **[Intern Data Transformation](https://jobright.ai/jobs/info/6b13094027e95e21ac7164d7?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6abb3bb17220f52e62aeaed8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16314ef23570cae2439c9?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
-| ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16828500b01124c77c787?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa17f47ef23570cae244141?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 04 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168b0500b01124c77c7b4?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
+| ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1630aef23570cae2439c3?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168ba500b01124c77c7bd?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
-| ↳ | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa163283272060a8e3ef875?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 04 |
+| ↳ | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa168483272060a8e3ef959?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 04 |
 | **[JLL](http://www.jll.com/)** | **[Data Analytics Summer 2027 Internship - Atlanta, GA](https://jobright.ai/jobs/info/6b130db78871bada0e27f06c?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 04 |
 | **[Applied Materials](http://www.appliedmaterials.com)** | **[Summer 2027 Data Scientist Intern - Master's (Santa Clara, CA)](https://jobright.ai/jobs/info/6ae262e96679108488c4aec1?utm_campaign=1066&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 04 |
 | **[Docusign](http://www.docusign.com)** | **[Applied Science Intern](https://jobright.ai/jobs/info/6ada2e9c950ef68d51854b9c?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 04 |
@@ -147,14 +149,12 @@ For a complete list, click the following sortable link below:
 | **[TikTok](https://www.tiktok.com)** | **[Data Science Intern (TikTok LIVE) - 2027 Summer](https://jobright.ai/jobs/info/6a71a40d02d93145bf890236?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Research Scientist Intern (TikTok-Data-Search-Visual Search) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a84a4a92f4f0014cae21dd6?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Data Scientist Intern (VOD Data) - 2027 Summer](https://jobright.ai/jobs/info/6a72f51b6ffeee418e5b7eac?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Data Science Intern (Advertisement Team) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a7d66eda346cb6c8d5f2380?utm_campaign=1066&utm_source=git)** | San Jose | On Site | Dec 03 |
 | ↳ | **[Data Science Intern (TikTok Integrity and Safety) - 2027 Summer](https://jobright.ai/jobs/info/6a71a42202d93145bf89023b?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| ↳ | **[Data Science Intern (Advertisement Team) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a7d66eda346cb6c8d5f2380?utm_campaign=1066&utm_source=git)** | San Jose | On Site | Dec 03 |
 | ↳ | **[Ecosystem Analyst Intern (TikTok Live) - 2027 Summer](https://jobright.ai/jobs/info/6af4b3eccd7be4db20d87c3f?utm_campaign=1066&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
 | **[KLA](https://www.kla.com)** | **[Internship: Uncertainty Quantification and Risk Analysis for CFD Models](https://jobright.ai/jobs/info/6b12420d16fb26a9adf30151?utm_campaign=1066&utm_source=git)** | Ann Arbor, MI, United States | On Site | Dec 03 |
 | **[Reyes Coca-Cola Bottling](https://www.reyescocacola.com/)** | **[Data Science Internship](https://jobright.ai/jobs/info/6b11ea7716fb26a9adf2d9a7?utm_campaign=1066&utm_source=git)** | Irvine, CA, United States | On Site | Dec 03 |
 | ↳ | **[Data Science Internship](https://jobright.ai/jobs/info/6b11ea7bcb4e76ecee63c3d4?utm_campaign=1066&utm_source=git)** | Niles, Illinois, United States | On Site | Dec 03 |
 | **[Edible Brands](http://ediblebrands.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b126b5c59467c9f3c09b0a3?utm_campaign=1066&utm_source=git)** | Sandy Springs, GA, United States | On Site | Dec 03 |
 | **[Investment Company Institute](http://www.ici.org)** | **[Statistical Research Intern Summer 2027](https://jobright.ai/jobs/info/6b11b35a2334ce8f253c17d3?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 03 |
-| **[Los Alamos National Laboratory](http://www.lanl.gov)** | **[Computational Intelligence & Modeling Graduate Student Intern](https://jobright.ai/jobs/info/6b11d86acb4e76ecee63b7e2?utm_campaign=1066&utm_source=git)** | Los Alamos, New Mexico, United States | On Site | Dec 03 |
-| **[Los Angeles Capital Management](https://lacapm.com/)** | **[Intern, Research](https://jobright.ai/jobs/info/6b126fd959467c9f3c09b2fd?utm_campaign=1066&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
