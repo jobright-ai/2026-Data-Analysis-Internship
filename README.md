@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Southern Farm Bureau Life Insurance Company](http://www.sfbli.com)** | **[Business Intelligence/Data Insights Intern](https://jobright.ai/jobs/info/6aa054dfea127c37946966f3?utm_campaign=1066&utm_source=git)** | Jackson, MS, United States | On Site | Dec 05 |
+| **[Jewelers Mutual Group](https://www.jewelersmutual.com/)** | **[Data Science Intern - Summer of 2027](https://jobright.ai/jobs/info/6ac00fe9d9621c5b28396150?utm_campaign=1066&utm_source=git)** | Neenah, WI, United States | On Site | Dec 05 |
+| **[Galaxy](https://www.galaxy.com)** | **[2027 Research Intern - NYC](https://jobright.ai/jobs/info/6b0f309631395938f8c3ec79?utm_campaign=1066&utm_source=git)** | New York City, NY, United States | On Site | Dec 05 |
 | **[TikTok](https://www.tiktok.com)** | **[Data Operations Intern (SoundOn) - 2027 Start](https://jobright.ai/jobs/info/6b13cb4905340fd786c515be?utm_campaign=1066&utm_source=git)** | Los Angeles, United States | On Site | Dec 05 |
 | **[Impulse Space](https://www.impulsespace.com)** | **[Supply Chain Data Analytics Intern (Summer 2027)](https://jobright.ai/jobs/info/6b00e2eda512f514bbde135a?utm_campaign=1066&utm_source=git)** | Redondo Beach, CA, United States | On Site | Dec 04 |
 | **[Shure](http://www.shure.com)** | **[Web Analytics Intern](https://jobright.ai/jobs/info/6b137e85de6c72603b51280c?utm_campaign=1066&utm_source=git)** | Niles, IL, United States | Hybrid | Dec 04 |
@@ -82,12 +85,12 @@ For a complete list, click the following sortable link below:
 | **[Insperity](http://www.insperity.com)** | **[Rotational Data Analytics Intern](https://jobright.ai/jobs/info/6ada71c154bbabbab07161b8?utm_campaign=1066&utm_source=git)** | Kingwood, TX, United States | On Site | Dec 04 |
 | **[MSCI Inc.](http://msci.com)** | **[Intern Data Transformation](https://jobright.ai/jobs/info/6b13094027e95e21ac7164d7?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6abb3bb17220f52e62aeaed8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
-| ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1630aef23570cae2439c3?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1631fef23570cae2439ce?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c2?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168ba500b01124c77c7bd?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa17f47ef23570cae244141?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 04 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
+| ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16828500b01124c77c787?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c2?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
 | ↳ | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa168483272060a8e3ef959?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 04 |
 | **[JLL](http://www.jll.com/)** | **[Data Analytics Summer 2027 Internship - Atlanta, GA](https://jobright.ai/jobs/info/6b130db78871bada0e27f06c?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 04 |
 | **[Applied Materials](http://www.appliedmaterials.com)** | **[Summer 2027 Data Scientist Intern - Master's (Santa Clara, CA)](https://jobright.ai/jobs/info/6ae262e96679108488c4aec1?utm_campaign=1066&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 04 |
@@ -102,7 +105,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Internship - Data Scientist](https://jobright.ai/jobs/info/6af671b5af034cc4ddad1009?utm_campaign=1066&utm_source=git)** | Wilton, CT, United States | On Site | Dec 04 |
 | **[Coinbase](https://www.coinbase.com)** | **[Payment Risk Intern](https://jobright.ai/jobs/info/6aa098d4ea127c3794698183?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[Pinterest](https://www.pinterest.com/)** | **[Master's Data Science Internship 2027 (USA)](https://jobright.ai/jobs/info/6abe923c8ff3fb9b3bc748ab?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 04 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Systems Analyst)](https://jobright.ai/jobs/info/6aa16321ef23570cae2439d1?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Systems Analyst)](https://jobright.ai/jobs/info/6aa16844ef23570cae243abe?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
 | **[Amazon](https://amazon.com)** | **[PhD Economics Intern – Reduced Form Causal Inference, Summer 2027](https://jobright.ai/jobs/info/6abbff3c3217d1d13329c77b?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | ↳ | **[PhD Economics Intern – Structural IO, Summer 2027](https://jobright.ai/jobs/info/6abbff38d6acfd3dd29fb5dc?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[Pinterest](https://www.pinterest.com/)** | **[PhD Data Science Internship 2027 (USA)](https://jobright.ai/jobs/info/6abe9244064da25272e01935?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 04 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Marmon Holdings, Inc.](http://www.marmon.com/)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b1325607a4d7d5d6e91ceb5?utm_campaign=1066&utm_source=git)** | Hartselle, AL, United States | Remote | Dec 03 |
 | ↳ | **[Data Science and Business Analytics Intern](https://jobright.ai/jobs/info/6b135ed31d0a5ca530b4369b?utm_campaign=1066&utm_source=git)** | Manchester, NH, United States | On Site | Dec 03 |
 | **[CoStar Group](http://www.costargroup.com/)** | **[Data Science Intern – Richmond, VA (Summer 2027)](https://jobright.ai/jobs/info/6b12f22a8871bada0e27dcb9?utm_campaign=1066&utm_source=git)** | Richmond, VA, United States | On Site | Dec 03 |
-| **[ASML](https://www.asml.com)** | **[Internship- Repair & Reuse Database](https://jobright.ai/jobs/info/6b12fe9c27e95e21ac715cda?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 03 |
-| **[BWXT](http://www.bwxt.com)** | **[Research Data Intern](https://jobright.ai/jobs/info/6b1088330e58d1ef57a43d52?utm_campaign=1066&utm_source=git)** | Barberton, Ohio, United States | On Site | Dec 03 |
-| **[Versiti Blood Center of Illinois](https://www.versiti.org/)** | **[Student Intern - Research](https://jobright.ai/jobs/info/6b11d9c0d9699dd7c0d8f696?utm_campaign=1066&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
