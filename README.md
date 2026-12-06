@@ -57,13 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Chicago Fire FC](https://www.chicagofirefc.com/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b149b6b741fcdbeaa471f5f?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 05 |
 | **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Data Analytics Summer Intern](https://jobright.ai/jobs/info/6b1499c0a46132e546419688?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 05 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa17f47ef23570cae244141?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 05 |
-| ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1630aef23570cae2439c3?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168b0500b01124c77c7b4?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16828500b01124c77c787?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 05 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168ba500b01124c77c7bd?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 05 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c2?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 05 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168b0500b01124c77c7b4?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16314ef23570cae2439c9?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 05 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa17f47ef23570cae244141?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 05 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - Quantitative Research Intern](https://jobright.ai/jobs/info/6adbc326389e06bb41ad3ae3?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 05 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Data Scientist)](https://jobright.ai/jobs/info/6ada51f503d2da7528913ebc?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
 | **[Smith Seckman Reid, Inc.](http://www.ssr-inc.com)** | **[GIS Intern](https://jobright.ai/jobs/info/6aa3a50f4238ea18d430d246?utm_campaign=1066&utm_source=git)** | Nashville, TN, United States | On Site | Dec 05 |
@@ -77,6 +78,7 @@ For a complete list, click the following sortable link below:
 | **[Meta](https://www.meta.com)** | **[Research Scientist Intern, Central Applied Science (PhD)](https://jobright.ai/jobs/info/6ada18234c3adc437cec9520?utm_campaign=1066&utm_source=git)** | Menlo Park, CA, United States | On Site | Dec 05 |
 | ↳ | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 05 |
 | **[Areté](https://arete.com/)** | **[Scientific Computing Intern](https://jobright.ai/jobs/info/6abfea8a372c01f6cd7297ee?utm_campaign=1066&utm_source=git)** | Northridge, CA, United States | On Site | Dec 05 |
+| **[SLB](https://www.slb.com)** | **[Student Intern](https://jobright.ai/jobs/info/6ab438db0e0ae54eeea47433?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | On Site | Dec 05 |
 | **[University of Miami](https://welcome.miami.edu)** | **[Research Assistant Intern (TEMP)](https://jobright.ai/jobs/info/6b13f41b05340fd786c51efd?utm_campaign=1066&utm_source=git)** | Miami, FL, United States | On Site | Dec 05 |
 | **[ICAP](http://www.icap.com)** | **[Liquidnet Business Management & Analytics Summer Internship](https://jobright.ai/jobs/info/6af761f33ba46d7b6c1662c5?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 05 |
 | **[HDR](http://www.hdrinc.com)** | **[Data Scientist Intern (Summer 2027)](https://jobright.ai/jobs/info/6af6ddb88242286400640b90?utm_campaign=1066&utm_source=git)** | Omaha, NE, United States | On Site | Dec 05 |
@@ -87,6 +89,7 @@ For a complete list, click the following sortable link below:
 | **[Jewelers Mutual Group](https://www.jewelersmutual.com/)** | **[Data Science Intern - Summer of 2027](https://jobright.ai/jobs/info/6ac00fe9d9621c5b28396150?utm_campaign=1066&utm_source=git)** | Neenah, WI, United States | On Site | Dec 05 |
 | **[TikTok](https://www.tiktok.com)** | **[Data Operations Intern (SoundOn) - 2027 Start](https://jobright.ai/jobs/info/6b13cb4905340fd786c515be?utm_campaign=1066&utm_source=git)** | Los Angeles, United States | On Site | Dec 05 |
 | **[Impulse Space](https://www.impulsespace.com)** | **[Supply Chain Data Analytics Intern (Summer 2027)](https://jobright.ai/jobs/info/6b00e2eda512f514bbde135a?utm_campaign=1066&utm_source=git)** | Redondo Beach, CA, United States | On Site | Dec 04 |
+| **[SERC Reliability Corporation](http://www.serc1.org)** | **[Business Intelligence Analyst Intern](https://jobright.ai/jobs/info/6b14a09b7a738ffbabad6728?utm_campaign=1066&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 04 |
 | **[Shure](http://www.shure.com)** | **[Web Analytics Intern](https://jobright.ai/jobs/info/6b137e85de6c72603b51280c?utm_campaign=1066&utm_source=git)** | Niles, IL, United States | Hybrid | Dec 04 |
 | **[Contiem](https://contiem.com)** | **[SQA Intern](https://jobright.ai/jobs/info/6b13638fb9c61e97cf3cfdad?utm_campaign=1066&utm_source=git)** | Annapolis, MD, United States | On Site | Dec 04 |
 | **[Parsons Corporation](http://www.parsons.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6b134ea5b9c61e97cf3cf466?utm_campaign=1066&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 04 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Clark Associates](http://clarkassociatesinc.biz)** | **[Data Science Summer Intern](https://jobright.ai/jobs/info/6b12544ed9699dd7c0d92fab?utm_campaign=1066&utm_source=git)** | Alaska, United States | Remote | Dec 03 |
 | ↳ | **[Logistics Data Analyst Intern (Remote Friendly)](https://jobright.ai/jobs/info/6b125402085aa0770a933717?utm_campaign=1066&utm_source=git)** | Lititz, PA, United States | Remote | Dec 03 |
 | **[TikTok](https://www.tiktok.com)** | **[Data Science Intern (TikTok LIVE) - 2027 Summer](https://jobright.ai/jobs/info/6a71a40d02d93145bf890236?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Research Scientist Intern (TikTok-Data-Search-Visual Search) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a84a4a92f4f0014cae21dd6?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Data Scientist Intern (VOD Data) - 2027 Summer](https://jobright.ai/jobs/info/6a72f51b6ffeee418e5b7eac?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Data Science Intern (Advertisement Team) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a7d66eda346cb6c8d5f2380?utm_campaign=1066&utm_source=git)** | San Jose | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
