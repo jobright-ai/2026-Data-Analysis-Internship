@@ -57,9 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Ahold Delhaize USA](https://www.adusa.com)** | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d16b2e06df2579760ca?utm_campaign=1066&utm_source=git)** | Carlisle, PA, United States | Hybrid | Dec 09 |
+| **[Truth Initiative](http://www.truthinitiative.org)** | **[Spring Internship](https://jobright.ai/jobs/info/6afcbc6a94232f5ac42d13c9?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 09 |
+| **[Ahold Delhaize USA](https://www.adusa.com)** | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d1006c0aac84dd97751?utm_campaign=1066&utm_source=git)** | Quincy, MA, United States | Hybrid | Dec 09 |
 | ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d15c96cba79575c0b28?utm_campaign=1066&utm_source=git)** | Scarborough, ME, United States | Hybrid | Dec 09 |
-| ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d1006c0aac84dd97751?utm_campaign=1066&utm_source=git)** | Quincy, MA, United States | Hybrid | Dec 09 |
+| ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d16b2e06df2579760ca?utm_campaign=1066&utm_source=git)** | Carlisle, PA, United States | Hybrid | Dec 09 |
+| **[AstraZeneca](https://www.astrazeneca.com)** | **[Statistics Summer Intern](https://jobright.ai/jobs/info/6afb6cb5c96cba79575bebe3?utm_campaign=1066&utm_source=git)** | Gaithersburg, MD, United States | Hybrid | Dec 09 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 08 |
 | **[Vibrantz Technologies Inc.](https://www.vibrantz.com/)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6aff245472b9be368528ebe8?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 08 |
 | **[Northrop Grumman](https://www.northropgrumman.com)** | **[2027 AI and Data Analyst Intern - Falls Church VA](https://jobright.ai/jobs/info/6b1740bfb9f85466568f4f6a?utm_campaign=1066&utm_source=git)** | Falls Church, VA, United States | On Site | Dec 08 |
@@ -122,7 +124,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Intern, Pancreatic Cancer Translational Multi-Omics](https://jobright.ai/jobs/info/6b1717af0e5f00f17d06b0d6?utm_campaign=1066&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 07 |
 | ↳ | **[Summer Intern, Computational Genomics & Bioinformatics](https://jobright.ai/jobs/info/6b171794cdbb1ec8fa4ab6f7?utm_campaign=1066&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 07 |
 | **[Boston Scientific](http://www.bostonscientific.com)** | **[R&D Research Data Science Intern](https://jobright.ai/jobs/info/6b1731b9de7588c096cb0b57?utm_campaign=1066&utm_source=git)** | United States | On Site | Dec 07 |
-| **[KPMG Canada](https://www.kpmg.se)** | **[QC - Intern Forensic / 2027](https://jobright.ai/jobs/info/6b16be74a0ce988b34cf6521?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 07 |
+| **[KPMG Canada](https://kpmg.com/ca/en.html)** | **[QC - Intern Forensic / 2027](https://jobright.ai/jobs/info/6b16be74a0ce988b34cf6521?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 07 |
 | **[University of St. Thomas](http://www.stthomas.edu)** | **[Data & CRM Spring Intern (January 2027 – May 2027)-City of Bloomington](https://jobright.ai/jobs/info/6b172a67cdbb1ec8fa4ac38f?utm_campaign=1066&utm_source=git)** | Bloomington, MN, United States | Hybrid | Dec 07 |
 | **[Analytic Partners](https://analyticpartners.com/)** | **[Data Science Co-Op / January 2027](https://jobright.ai/jobs/info/6ad8dd18950ef68d5184addd?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 07 |
 | **[JPMorganChase](https://www.jpmorganchase.com)** | **[2027 Quantitative Research – Markets – Summer Internship - Analyst – United States](https://jobright.ai/jobs/info/6b170ba30e5f00f17d06a8e7?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 07 |
@@ -145,8 +147,8 @@ For a complete list, click the following sortable link below:
 | **[Zeno Group](http://www.zenogroup.com)** | **[Intern, Analytics](https://jobright.ai/jobs/info/6b165b2d1b008128d0cd0f85?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 07 |
 | **[Lumina](https://www.luminasolar.com/)** | **[Data Analyst (Intern)](https://jobright.ai/jobs/info/6b167671762b44279961157f?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 07 |
 | **[RTX](http://rtx.com/)** | **[Statistics & Data Analytics Intern - Summer 2027](https://jobright.ai/jobs/info/6b163958762b4427996105ea?utm_campaign=1066&utm_source=git)** | East Hartford, CT, United States | On Site | Dec 06 |
-| **[Vertex](tryvertex.co)** | **[Summer 2027 Intern, Clinical Monitoring](https://jobright.ai/jobs/info/6b17466e37079c74d5585eaf?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 06 |
-| ↳ | **[Summer 2027 Intern, Biometrics & Real World Evidence](https://jobright.ai/jobs/info/6b170d16b9f85466568f28a4?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 06 |
+| **[Vertex](tryvertex.co)** | **[Summer 2027 Intern, Biometrics & Real World Evidence](https://jobright.ai/jobs/info/6b170d16b9f85466568f28a4?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 06 |
+| ↳ | **[Summer 2027 Intern, Clinical Monitoring](https://jobright.ai/jobs/info/6b17466e37079c74d5585eaf?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 06 |
 | **[UL Research Institutes](https://ul.org)** | **[Summer 2027 Data Science Intern - Fire Safety Research Institute](https://jobright.ai/jobs/info/6b17593bde7588c096cb25d5?utm_campaign=1066&utm_source=git)** | United States | On Site | Dec 06 |
 | **[Sugino Corp.](https://www.suginocorp.com)** | **[Summer 2027 Data Science Intern](https://jobright.ai/jobs/info/6b1771cc846376c5e53cb7e9?utm_campaign=1066&utm_source=git)** | Columbia, MD, United States | On Site | Dec 06 |
 | **[Manulife](http://www.manulife.com/)** | **[Summer Intern 2027 - Business Intelligence Analyst](https://jobright.ai/jobs/info/6b11ad7f3a8d78505c9be031?utm_campaign=1066&utm_source=git)** | Waterloo, ON, Canada | Hybrid | Dec 06 |
@@ -154,7 +156,5 @@ For a complete list, click the following sortable link below:
 | **[AV](https://www.avinc.com/)** | **[Data Analytics and GenAI Intern](https://jobright.ai/jobs/info/6b173d0bb9f85466568f4cce?utm_campaign=1066&utm_source=git)** | Simi Valley, CA, United States | On Site | Dec 06 |
 | **[ASML](https://www.asml.com)** | **[Internship – Production Data Analyst](https://jobright.ai/jobs/info/6b177a09d3076a5cf9a9c9ad?utm_campaign=1066&utm_source=git)** | Wilton, CT, United States | On Site | Dec 06 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6ab586a2b3db59402d0fd3bd?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 06 |
-| ↳ | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa163283272060a8e3ef875?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 06 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16314ef23570cae2439c9?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 06 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1631fef23570cae2439ce?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 06 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
