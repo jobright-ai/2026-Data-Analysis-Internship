@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Ahold Delhaize USA](https://www.adusa.com)** | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d1006c0aac84dd97751?utm_campaign=1066&utm_source=git)** | Quincy, MA, United States | Hybrid | Dec 09 |
+| ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d15c96cba79575c0b28?utm_campaign=1066&utm_source=git)** | Scarborough, ME, United States | Hybrid | Dec 09 |
+| ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d16b2e06df2579760ca?utm_campaign=1066&utm_source=git)** | Carlisle, PA, United States | Hybrid | Dec 09 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 08 |
 | **[Vibrantz Technologies Inc.](https://www.vibrantz.com/)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6aff245472b9be368528ebe8?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 08 |
 | **[Northrop Grumman](https://www.northropgrumman.com)** | **[2027 AI and Data Analyst Intern - Falls Church VA](https://jobright.ai/jobs/info/6b1740bfb9f85466568f4f6a?utm_campaign=1066&utm_source=git)** | Falls Church, VA, United States | On Site | Dec 08 |
@@ -93,8 +96,8 @@ For a complete list, click the following sortable link below:
 | **[ASML](https://www.asml.com)** | **[Internship- Repair & Reuse Database](https://jobright.ai/jobs/info/6b12fe9c27e95e21ac715cda?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 07 |
 | **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Business Intelligence Analyst Finance & HR Solutions](https://jobright.ai/jobs/info/6b171db5de7588c096cafeac?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 07 |
 | **[Bristol Myers Squibb](http://www.bms.com)** | **[Spatial Omics Data Platform & AI Agents Intern](https://jobright.ai/jobs/info/6b17580d846376c5e53caef9?utm_campaign=1066&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 07 |
-| **[Plymouth Rock Assurance](https://www.plymouthrock.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6aecdc10ab48a7079381f228?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 07 |
-| ↳ | **[Data Science Intern](https://jobright.ai/jobs/info/6ada65023a69033df22587c0?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 07 |
+| **[Plymouth Rock Assurance](https://www.plymouthrock.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6ada65023a69033df22587c0?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 07 |
+| ↳ | **[Data Science Intern](https://jobright.ai/jobs/info/6aecdc10ab48a7079381f228?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 07 |
 | **[Bristol Myers Squibb](http://www.bms.com)** | **[Translational Biomarker Informatics Intern (Neuroscience)](https://jobright.ai/jobs/info/6b17581937079c74d5586900?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 07 |
 | ↳ | **[Quantitative Biology Intern: Target Discovery & Combination Assessment](https://jobright.ai/jobs/info/6b17580ede7588c096cb257c?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 07 |
 | **[The Aerospace Corporation](http://www.aerospace.org)** | **[2027 Decision Analytics & Acquisition Research Undergraduate Intern](https://jobright.ai/jobs/info/6b17386e752291562189c683?utm_campaign=1066&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 07 |
@@ -151,10 +154,7 @@ For a complete list, click the following sortable link below:
 | **[AV](https://www.avinc.com/)** | **[Data Analytics and GenAI Intern](https://jobright.ai/jobs/info/6b173d0bb9f85466568f4cce?utm_campaign=1066&utm_source=git)** | Simi Valley, CA, United States | On Site | Dec 06 |
 | **[ASML](https://www.asml.com)** | **[Internship – Production Data Analyst](https://jobright.ai/jobs/info/6b177a09d3076a5cf9a9c9ad?utm_campaign=1066&utm_source=git)** | Wilton, CT, United States | On Site | Dec 06 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6ab586a2b3db59402d0fd3bd?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 06 |
-| ↳ | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa163283272060a8e3ef875?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 06 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1631fef23570cae2439ce?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 06 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c2?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 06 |
-| ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1630aef23570cae2439c3?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 06 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 06 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa17f47ef23570cae244141?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 06 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168b0500b01124c77c7b4?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 06 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16314ef23570cae2439c9?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 06 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
