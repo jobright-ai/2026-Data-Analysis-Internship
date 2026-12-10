@@ -57,13 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[BioSpace](http://www.biospace.com/)** | **[Summer Intern - Biostatistics](https://jobright.ai/jobs/info/6b1a4f8818e1c1bd2ce4c5e0?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 09 |
-| ↳ | **[2027 Genomic Medicine Intern (PhD)](https://jobright.ai/jobs/info/6b1a4f27509662e9fafe146d?utm_campaign=1066&utm_source=git)** | North Chicago, IL, United States | Hybrid | Dec 09 |
-| ↳ | **[Grad Intern  R&D TSRS Data Sciences Operations & Analytic (Summer 2027)](https://jobright.ai/jobs/info/6b1a4f19acbb325ef7208b72?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 09 |
 | **[Callaway Golf](http://www.callawaygolf.com)** | **[Summer 2027 Internship – Business Data Reporting and Analytics](https://jobright.ai/jobs/info/6b1a0cf26b164086759141c4?utm_campaign=1066&utm_source=git)** | Carlsbad, CA, United States | On Site | Dec 09 |
 | **[PIMCO](http://www.pimco.com)** | **[2027 Summer Intern - Masters Quant Research Analyst, Client Solutions & Analytics, US](https://jobright.ai/jobs/info/6a96ccdbf5337b2cf731dfb4?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 09 |
-| ↳ | **[2027 Summer Intern – PhD Quant Research Analyst, Client Solutions & Analytics, US](https://jobright.ai/jobs/info/6a96ccefd13b4819f39dd0b2?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 09 |
 | ↳ | **[2027 Summer Intern – PhD Quant Research Analyst, Client Solutions &amp; Analytics, US](https://jobright.ai/jobs/info/6ae9b99543826864b0fba59a?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 09 |
+| ↳ | **[2027 Summer Intern – PhD Quant Research Analyst, Client Solutions & Analytics, US](https://jobright.ai/jobs/info/6a96ccefd13b4819f39dd0b2?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 09 |
 | **[StandardAero](http://www.standardaero.com)** | **[Student/Intern - Data Analyst](https://jobright.ai/jobs/info/6b1a20483f510bd6ac4e8474?utm_campaign=1066&utm_source=git)** | Winnipeg, MB, Canada | On Site | Dec 09 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 09 |
 | **[Intuitive Machines](https://www.intuitivemachines.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6af624a1323c531f31e304ed?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 09 |
@@ -103,9 +100,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6aa80551654b2a9424cfa1ec?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 09 |
 | **[Keysight Technologies](https://www.keysight.com)** | **[AI and Business Analytics Intern](https://jobright.ai/jobs/info/6b1854019ba6f7c1231d41c3?utm_campaign=1066&utm_source=git)** | Santa Rosa, CA, United States | On Site | Dec 09 |
 | **[Truth Initiative](http://www.truthinitiative.org)** | **[Spring Internship](https://jobright.ai/jobs/info/6afcbc6a94232f5ac42d13c9?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 09 |
-| **[Ahold Delhaize USA](https://www.adusa.com)** | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d16b2e06df2579760ca?utm_campaign=1066&utm_source=git)** | Carlisle, PA, United States | Hybrid | Dec 09 |
+| **[Ahold Delhaize USA](https://www.adusa.com)** | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d15c96cba79575c0b28?utm_campaign=1066&utm_source=git)** | Scarborough, ME, United States | Hybrid | Dec 09 |
 | ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d1006c0aac84dd97751?utm_campaign=1066&utm_source=git)** | Quincy, MA, United States | Hybrid | Dec 09 |
-| ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d15c96cba79575c0b28?utm_campaign=1066&utm_source=git)** | Scarborough, ME, United States | Hybrid | Dec 09 |
+| ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d16b2e06df2579760ca?utm_campaign=1066&utm_source=git)** | Carlisle, PA, United States | Hybrid | Dec 09 |
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Statistics Summer Intern](https://jobright.ai/jobs/info/6afb6cb5c96cba79575bebe3?utm_campaign=1066&utm_source=git)** | Gaithersburg, MD, United States | Hybrid | Dec 09 |
 | **[The Davey Tree Expert Company](http://www.davey.com/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b1a2656cb7d2a9b3f64deaf?utm_campaign=1066&utm_source=git)** | Richfield, OH, United States | Hybrid | Dec 08 |
 | **[Vibrantz Technologies Inc.](https://www.vibrantz.com/)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6aff245472b9be368528ebe8?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 08 |
@@ -157,4 +154,7 @@ For a complete list, click the following sortable link below:
 | **[STV](http://www.stvinc.com/)** | **[Data Analyst Intern - Spring 2027](https://jobright.ai/jobs/info/6b1726c7846376c5e53c8dcf?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 07 |
 | **[AV](https://www.avinc.com/)** | **[Data Analytics and GenAI Intern](https://jobright.ai/jobs/info/6b174d67de7588c096cb1f27?utm_campaign=1066&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 07 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Website and Social Media Analysis Intern](https://jobright.ai/jobs/info/6b16d4d79f42096f7bd8f3de?utm_campaign=1066&utm_source=git)** | North Carolina, United States | Hybrid | Dec 07 |
+| **[MKS Inc.](https://www.mks.com)** | **[2027 Summer Intern - Data Analytics (R20826)](https://jobright.ai/jobs/info/6b173d47b9f85466568f4d07?utm_campaign=1066&utm_source=git)** | Andover, MA, United States | On Site | Dec 07 |
+| **[CEVA SANTE ANIMALE](https://www.ceva.com)** | **[Next Generation Sequencing & Bioinformatics Intern](https://jobright.ai/jobs/info/6b16f594de7588c096cae1d1?utm_campaign=1066&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 07 |
+| **[Bristol Myers Squibb](http://www.bms.com)** | **[Summer Intern, Data Science – Pharmacometric Programming](https://jobright.ai/jobs/info/6b1717a8b9f85466568f3026?utm_campaign=1066&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
