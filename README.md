@@ -57,11 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Wealthspire](https://www.wealthspire.com/)** | **[2027 Performance Analytics Intern - Chicago, IL](https://jobright.ai/jobs/info/6ad8ed9054bbabbab070a150?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 09 |
 | **[BMW Group](http://www.bmwgroup.com)** | **[Data Analyst Intern (Summer 2027)](https://jobright.ai/jobs/info/6b179153846376c5e53cbe67?utm_campaign=1066&utm_source=git)** | Spartanburg, SC, United States | On Site | Dec 09 |
 | **[Axcelis Technologies](http://www.axcelis.com)** | **[Data Scientist Co-op](https://jobright.ai/jobs/info/6b185662125a56f8b6ca2339?utm_campaign=1066&utm_source=git)** | Beverly, MA, United States | On Site | Dec 09 |
 | **[Encore](https://www.encoreglobal.com/)** | **[Shared Services Intern- Summer 2027](https://jobright.ai/jobs/info/6b18437da54f2b9c74e657c2?utm_campaign=1066&utm_source=git)** | Schiller Park, IL, United States | On Site | Dec 09 |
-| **[Amazon](https://amazon.com)** | **[PhD Economics Intern – Reduced Form Causal Inference, Summer 2027](https://jobright.ai/jobs/info/6abbff3c3217d1d13329c77b?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| ↳ | **[PhD Economics Intern – Structural IO, Summer 2027](https://jobright.ai/jobs/info/6abbff38d6acfd3dd29fb5dc?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| **[Amazon](https://amazon.com)** | **[PhD Economics Intern – Structural IO, Summer 2027](https://jobright.ai/jobs/info/6abbff38d6acfd3dd29fb5dc?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[PhD Economics Intern – Reduced Form Causal Inference, Summer 2027](https://jobright.ai/jobs/info/6abbff3c3217d1d13329c77b?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[Baxter International Inc.](http://www.baxter.com)** | **[Intern - Data Science](https://jobright.ai/jobs/info/6b1887556e492f1d10aaa53a?utm_campaign=1066&utm_source=git)** | Round Lake, IL, United States | On Site | Dec 09 |
 | **[42dot](https://42dot.ai)** | **[Internship, Foundation Models](https://jobright.ai/jobs/info/6ae0e37167c31ab34899e388?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 09 |
 | **[Dayton Freight Lines, Inc.](https://www.daytonfreight.com/)** | **[Business Intelligence Internship](https://jobright.ai/jobs/info/6ac40201d9621c5b2839f0b6?utm_campaign=1066&utm_source=git)** | Dayton, OH, United States | On Site | Dec 09 |
@@ -71,9 +72,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 09 |
 | ↳ | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6aa80551654b2a9424cfa1ec?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 09 |
 | **[Truth Initiative](http://www.truthinitiative.org)** | **[Spring Internship](https://jobright.ai/jobs/info/6afcbc6a94232f5ac42d13c9?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 09 |
-| **[Ahold Delhaize USA](https://www.adusa.com)** | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d15c96cba79575c0b28?utm_campaign=1066&utm_source=git)** | Scarborough, ME, United States | Hybrid | Dec 09 |
-| ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d1006c0aac84dd97751?utm_campaign=1066&utm_source=git)** | Quincy, MA, United States | Hybrid | Dec 09 |
+| **[Ahold Delhaize USA](https://www.adusa.com)** | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d1006c0aac84dd97751?utm_campaign=1066&utm_source=git)** | Quincy, MA, United States | Hybrid | Dec 09 |
 | ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d16b2e06df2579760ca?utm_campaign=1066&utm_source=git)** | Carlisle, PA, United States | Hybrid | Dec 09 |
+| ↳ | **[Demand Systems Analyst Intern](https://jobright.ai/jobs/info/6afb9d15c96cba79575c0b28?utm_campaign=1066&utm_source=git)** | Scarborough, ME, United States | Hybrid | Dec 09 |
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Statistics Summer Intern](https://jobright.ai/jobs/info/6afb6cb5c96cba79575bebe3?utm_campaign=1066&utm_source=git)** | Gaithersburg, MD, United States | Hybrid | Dec 09 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 08 |
 | **[Vibrantz Technologies Inc.](https://www.vibrantz.com/)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6aff245472b9be368528ebe8?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 08 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[RTX](http://rtx.com/)** | **[Statistics & Data Analytics Intern - Summer 2027](https://jobright.ai/jobs/info/6b163958762b4427996105ea?utm_campaign=1066&utm_source=git)** | East Hartford, CT, United States | On Site | Dec 06 |
 | **[Vertex](tryvertex.co)** | **[Summer 2027 Intern, Clinical Monitoring](https://jobright.ai/jobs/info/6b17466e37079c74d5585eaf?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 06 |
 | ↳ | **[Summer 2027 Intern, Biometrics & Real World Evidence](https://jobright.ai/jobs/info/6b170d16b9f85466568f28a4?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 06 |
-| **[UL Research Institutes](https://ul.org)** | **[Summer 2027 Data Science Intern - Fire Safety Research Institute](https://jobright.ai/jobs/info/6b17593bde7588c096cb25d5?utm_campaign=1066&utm_source=git)** | United States | On Site | Dec 06 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
