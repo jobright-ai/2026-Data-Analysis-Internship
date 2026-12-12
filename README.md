@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Bristol Myers Squibb](http://www.bms.com)** | **[Data Science Intern (MS/PhD)-Summer 2027](https://jobright.ai/jobs/info/6b1c67218765b02ed79b7366?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 11 |
 | **[World Vision](http://www.worldvision.org/)** | **[Impact Data Analytics Intern](https://jobright.ai/jobs/info/6b1c55baf37a0e9d31bf6f63?utm_campaign=1066&utm_source=git)** | Arizona, United States | Remote | Dec 11 |
 | **[IG Gestion de patrimoine](https://www.ig.ca/fr)** | **[Summer Intern 2027 - Analytics & Reporting Department](https://jobright.ai/jobs/info/6b1c97a190b92e4d0cd58154?utm_campaign=1066&utm_source=git)** | Winnipeg, MB, Canada | Hybrid | Dec 11 |
 | ↳ | **[Summer Intern 2027 - Data Science (Winnipeg Office)](https://jobright.ai/jobs/info/6b1c978749b4975ff6bdf702?utm_campaign=1066&utm_source=git)** | Winnipeg, MB, Canada | Hybrid | Dec 11 |
@@ -72,6 +73,7 @@ For a complete list, click the following sortable link below:
 | **[Sandhills Global](https://www.sandhills.com/)** | **[Data Scientist Intern - In Office, Scottsdale, AZ only](https://jobright.ai/jobs/info/6a72dd2f10edfd1ac5c16dbc?utm_campaign=1066&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 11 |
 | **[TransUnion](http://www.transunion.com)** | **[Data Science & Analytics Internship - Summer 2027](https://jobright.ai/jobs/info/6aff2ed772b9be368528f4a9?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 11 |
 | **[C3 AI](https://c3.ai)** | **[Data Science - Intern (Summer 2027)](https://jobright.ai/jobs/info/6a9960be90a313642c65011d?utm_campaign=1066&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 11 |
+| **[TGS](https://www.tgs.com)** | **[Data Science Intern (R&T)](https://jobright.ai/jobs/info/6b1ccd8890b92e4d0cd58a01?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
 | **[City of Wheaton](https://www.wheaton.il.us)** | **[GIS Intern](https://jobright.ai/jobs/info/6b1c1f184818b9566e31876f?utm_campaign=1066&utm_source=git)** | Indiana, United States | On Site | Dec 11 |
 | **[Roblox](https://corp.roblox.com)** | **[[2027] Data Scientist - PhD Intern](https://jobright.ai/jobs/info/6ac7bfebfcdafb60c6a457e2?utm_campaign=1066&utm_source=git)** | San Mateo, CA, United States | Hybrid | Dec 11 |
 | **[Park National Bank](https://parknationalbank.com/)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6ae1ec94829a3bada15ff401?utm_campaign=1066&utm_source=git)** | Newark, OH, United States | On Site | Dec 11 |
@@ -99,8 +101,7 @@ For a complete list, click the following sortable link below:
 | **[ARC Resources Ltd.](https://www.arcresources.com)** | **[Enablement and Reporting Summer Student Job Details / ARC Resources Ltd.](https://jobright.ai/jobs/info/6ab55997d85922de20ce0ab1?utm_campaign=1066&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 10 |
 | **[The Clearing House](https://www.theclearinghouse.org)** | **[Intern, Data & AI](https://jobright.ai/jobs/info/6b1c5448c556152b40921938?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 10 |
 | **[Sanofi](https://www.sanofi.com)** | **[2027 Summer Co op Process and CMC Data Science Waltham MA](https://jobright.ai/jobs/info/6b1c7ff25ce7b69084d9e340?utm_campaign=1066&utm_source=git)** | Waltham, MA, United States | On Site | Dec 10 |
-| **[Crocs, Inc.](http://www.crocs.com)** | **[Business Intelligence Intern](https://jobright.ai/jobs/info/6b1c64cc75a7562d0085cc39?utm_campaign=1066&utm_source=git)** | Broomfield, CO, United States | Hybrid | Dec 10 |
-| **[Bristol Myers Squibb](http://www.bms.com)** | **[Data Science Intern (MS/PhD)-Summer 2027](https://jobright.ai/jobs/info/6b1c67218765b02ed79b7366?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 10 |
+| **[Crocs, Inc.](http://www.crocs.com)** | **[Business Intelligence Intern Job Details / Crocs, Inc.](https://jobright.ai/jobs/info/6b1c64cc75a7562d0085cc39?utm_campaign=1066&utm_source=git)** | Broomfield, CO, United States | Hybrid | Dec 10 |
 | **[International](https://www.international.com)** | **[Engineering intern](https://jobright.ai/jobs/info/6b1a18aab93830dd5493527f?utm_campaign=1066&utm_source=git)** | Lisle, IL, United States | On Site | Dec 10 |
 | **[GoFundMe](http://www.gofundme.com)** | **[Data Science Intern, Masters or PHD Summer 2027](https://jobright.ai/jobs/info/6b0e3e007e6652edfa949d66?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 10 |
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b1b08a5c431073053253c01?utm_campaign=1066&utm_source=git)** | Neenah, WI, United States | Hybrid | Dec 10 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Intern_Data Analyst OSU](https://jobright.ai/jobs/info/6b1a0b5875b6738bbb62cf4a?utm_campaign=1066&utm_source=git)** | Columbus, OH, United States | On Site | Dec 09 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 09 |
 | **[Intuitive Machines](https://www.intuitivemachines.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6af624a1323c531f31e304ed?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 09 |
-| **[Parsons Corporation](http://www.parsons.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6b134ea5b9c61e97cf3cf466?utm_campaign=1066&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
