@@ -57,8 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[BioSpace](http://www.biospace.com/)** | **[Translational Data Science Intern](https://jobright.ai/jobs/info/6b1ce68590b92e4d0cd58d19?utm_campaign=1066&utm_source=git)** | Somerset, NJ, United States | On Site | Dec 11 |
-| ↳ | **[Process Data Analyst Intern](https://jobright.ai/jobs/info/6b1ce68490b92e4d0cd58d18?utm_campaign=1066&utm_source=git)** | Somerset, NJ, United States | On Site | Dec 11 |
+| **[Tiffany & Co.](http://www.tiffany.com)** | **[MBA Internship - Global Pricing & Product Reporting Analytics](https://jobright.ai/jobs/info/6b1ceb4275a7562d0085e583?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Bristol Myers Squibb](http://www.bms.com)** | **[Data Science Intern (MS/PhD)-Summer 2027](https://jobright.ai/jobs/info/6b1c67218765b02ed79b7366?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 11 |
 | **[World Vision](http://www.worldvision.org/)** | **[Impact Data Analytics Intern](https://jobright.ai/jobs/info/6b1c55baf37a0e9d31bf6f63?utm_campaign=1066&utm_source=git)** | Arizona, United States | Remote | Dec 11 |
 | **[IG Gestion de patrimoine](https://www.ig.ca/fr)** | **[Summer Intern 2027 - Analytics & Reporting Department](https://jobright.ai/jobs/info/6b1c97a190b92e4d0cd58154?utm_campaign=1066&utm_source=git)** | Winnipeg, MB, Canada | Hybrid | Dec 11 |
@@ -145,9 +144,9 @@ For a complete list, click the following sortable link below:
 | **[CACI International Inc](https://www.caci.com)** | **[Intelligence Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6b1a942d5eb9f35750a96510?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 10 |
 | **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Dec 10 |
 | ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Dec 10 |
-| **[PIMCO](http://www.pimco.com)** | **[2027 Summer Intern - Masters Quant Research Analyst, Client Solutions & Analytics, US](https://jobright.ai/jobs/info/6a96ccdbf5337b2cf731dfb4?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 10 |
+| **[PIMCO](http://www.pimco.com)** | **[2027 Summer Intern – PhD Quant Research Analyst, Client Solutions & Analytics, US](https://jobright.ai/jobs/info/6a96ccefd13b4819f39dd0b2?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 10 |
+| ↳ | **[2027 Summer Intern - Masters Quant Research Analyst, Client Solutions & Analytics, US](https://jobright.ai/jobs/info/6a96ccdbf5337b2cf731dfb4?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 10 |
 | ↳ | **[2027 Summer Intern – PhD Quant Research Analyst, Client Solutions &amp; Analytics, US](https://jobright.ai/jobs/info/6ae9b99543826864b0fba59a?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 10 |
-| ↳ | **[2027 Summer Intern – PhD Quant Research Analyst, Client Solutions & Analytics, US](https://jobright.ai/jobs/info/6a96ccefd13b4819f39dd0b2?utm_campaign=1066&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 10 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[MPP Data Analytics Intern](https://jobright.ai/jobs/info/6ae22b816679108488c48725?utm_campaign=1066&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 10 |
 | **[The Toro Company](https://www.thetorocompany.com)** | **[Spatial Data R&D Intern - The Toro Company](https://jobright.ai/jobs/info/6aa4362cc1928370a285d0b6?utm_campaign=1066&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 10 |
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b1a0b45488581ad6430d741?utm_campaign=1066&utm_source=git)** | Columbus, OH, United States | On Site | Dec 10 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Callaway Golf](http://www.callawaygolf.com)** | **[Summer 2027 Internship – Business Data Reporting and Analytics](https://jobright.ai/jobs/info/6b1a0cf26b164086759141c4?utm_campaign=1066&utm_source=git)** | Carlsbad, CA, United States | On Site | Dec 09 |
 | **[StandardAero](http://www.standardaero.com)** | **[Student/Intern - Data Analyst](https://jobright.ai/jobs/info/6b1a20483f510bd6ac4e8474?utm_campaign=1066&utm_source=git)** | Winnipeg, MB, Canada | On Site | Dec 09 |
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Intern_Data Analyst OSU](https://jobright.ai/jobs/info/6b1a0b5875b6738bbb62cf4a?utm_campaign=1066&utm_source=git)** | Columbus, OH, United States | On Site | Dec 09 |
+| **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
