@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Microsoft](https://www.microsoft.com)** | **[Research Intern - OneDrive and SharePoint](https://jobright.ai/jobs/info/6b1c9051ca2a1f46a59454c2?utm_campaign=1066&utm_source=git)** | Redmond, WA, United States | Hybrid | Dec 12 |
+| **[Crocs, Inc.](http://www.crocs.com)** | **[Business Intelligence Intern Job Details / Crocs, Inc.](https://jobright.ai/jobs/info/6b1c64cc75a7562d0085cc39?utm_campaign=1066&utm_source=git)** | Broomfield, CO, United States | Hybrid | Dec 12 |
 | **[Gallagher](https://www.ajg.com/)** | **[U.S. Internship - Data Analytics - ALL LOCATIONS](https://jobright.ai/jobs/info/6ae22e596679108488c48a0d?utm_campaign=1066&utm_source=git)** | Rolling Meadows, IL, United States | Remote | Dec 12 |
 | **[AbbVie](https://www.abbvie.com)** | **[2027 Pharmacometrics Intern (PhD)](https://jobright.ai/jobs/info/6b00608a89d8ca1e84955925?utm_campaign=1066&utm_source=git)** | North Chicago, IL, United States | On Site | Dec 12 |
 | **[StandardAero](http://www.standardaero.com)** | **[Intern, IT Analyst: Summer](https://jobright.ai/jobs/info/6ac8960baf788e6ad3b57ee2?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 12 |
@@ -115,7 +116,6 @@ For a complete list, click the following sortable link below:
 | **[ARC Resources Ltd.](https://www.arcresources.com)** | **[Enablement and Reporting Summer Student Job Details / ARC Resources Ltd.](https://jobright.ai/jobs/info/6ab55997d85922de20ce0ab1?utm_campaign=1066&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 10 |
 | **[The Clearing House](https://www.theclearinghouse.org)** | **[Intern, Data & AI](https://jobright.ai/jobs/info/6b1c5448c556152b40921938?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 10 |
 | **[Sanofi](https://www.sanofi.com)** | **[2027 Summer Co op Process and CMC Data Science Waltham MA](https://jobright.ai/jobs/info/6b1c7ff25ce7b69084d9e340?utm_campaign=1066&utm_source=git)** | Waltham, MA, United States | On Site | Dec 10 |
-| **[Crocs, Inc.](http://www.crocs.com)** | **[Business Intelligence Intern Job Details / Crocs, Inc.](https://jobright.ai/jobs/info/6b1c64cc75a7562d0085cc39?utm_campaign=1066&utm_source=git)** | Broomfield, CO, United States | Hybrid | Dec 10 |
 | **[International](https://www.international.com)** | **[Engineering intern](https://jobright.ai/jobs/info/6b1a18aab93830dd5493527f?utm_campaign=1066&utm_source=git)** | Lisle, IL, United States | On Site | Dec 10 |
 | **[GoFundMe](http://www.gofundme.com)** | **[Data Science Intern, Masters or PHD Summer 2027](https://jobright.ai/jobs/info/6b0e3e007e6652edfa949d66?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 10 |
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b1b08a5c431073053253c01?utm_campaign=1066&utm_source=git)** | Neenah, WI, United States | Hybrid | Dec 10 |
