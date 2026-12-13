@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[TAIRC](https://www.tairc.com/)** | **[Research Statisticians](https://jobright.ai/jobs/info/6b1e6ce3c556152b40924e77?utm_campaign=1066&utm_source=git)** | Indiana, United States | Remote | Dec 13 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Business Intelligence Intern](https://jobright.ai/jobs/info/6adf903dc5c64fa3d9cbcf84?utm_campaign=1066&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 12 |
 | **[Bombardier](https://www.bombardier.com/en/aerospace.html)** | **[Intern, Information Systems Analyst (Winter 2027)](https://jobright.ai/jobs/info/6b00a352e0dc961959282c1f?utm_campaign=1066&utm_source=git)** | Dorval, QC, Canada | Hybrid | Dec 12 |
 | **[GTI Energy](https://www.gti.energy/)** | **[Intern - Data Science (Summer 2027)](https://jobright.ai/jobs/info/6ae38edfd45dc30fb7d2a8fe?utm_campaign=1066&utm_source=git)** | Des Plaines, IL, United States | Hybrid | Dec 12 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Business Data Scientist Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6aa8013682e82a31997c32e7?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 10 |
 | **[Meta](https://www.meta.com)** | **[Data Scientist Intern, Product Analytics (Summer 2027)](https://jobright.ai/jobs/info/6ada63974c3adc437cecc557?utm_campaign=1066&utm_source=git)** | Menlo Park, CA, United States | On Site | Dec 10 |
 | ↳ | **[Data Scientist Intern, Product Analytics (Summer 2027)](https://jobright.ai/jobs/info/6adbba3046a8cabdc1ff4697?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
-| **[CACI International Inc](https://www.caci.com)** | **[Intelligence Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6b1a942d5eb9f35750a96510?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
