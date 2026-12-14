@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Meta](https://www.meta.com)** | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Wealth Management Summer Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f6bb60c288f07399eb6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Insurance, Summer Business and Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f9d8c0267a494461425?utm_campaign=1066&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 14 |
 | **[Arrowstreet Capital, Limited Partnership](http://arrowstreetcapital.com)** | **[Quantitative Researcher Intern, Summer 2027](https://jobright.ai/jobs/info/6a5652a153b3962b910af6f6?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 14 |
@@ -81,8 +82,8 @@ For a complete list, click the following sortable link below:
 | **[Delta Air Lines](https://www.delta.com)** | **[Graduate Intern, Reservations (Data Science) - Spring 2027](https://jobright.ai/jobs/info/6b00cf7cf6ef85c61a50cee7?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 12 |
 | **[Amgen](http://www.amgen.com)** | **[Undergrad Intern - R&D Business Insights & Performance (Summer 2027)](https://jobright.ai/jobs/info/6b1ad346c431073053252068?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 12 |
 | **[Cytiva](https://www.cytivalifesciences.com/en/se)** | **[Data Analytics Intern Summer 2027](https://jobright.ai/jobs/info/6aa39ac44233a2201a2b25e9?utm_campaign=1066&utm_source=git)** | Logan, UT, United States | Hybrid | Dec 12 |
-| **[Plymouth Rock Assurance](https://www.plymouthrock.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6ada65023a69033df22587c0?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 12 |
-| ↳ | **[Data Science Intern](https://jobright.ai/jobs/info/6aecdc10ab48a7079381f228?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 12 |
+| **[Plymouth Rock Assurance](https://www.plymouthrock.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6aecdc10ab48a7079381f228?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 12 |
+| ↳ | **[Data Science Intern](https://jobright.ai/jobs/info/6ada65023a69033df22587c0?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 12 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[MBA Internship - Global Pricing & Product Reporting Analytics](https://jobright.ai/jobs/info/6b1ceb4275a7562d0085e583?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern - Data Science, SMAI](https://jobright.ai/jobs/info/6b1b076fb24cbc6d6832bbd8?utm_campaign=1066&utm_source=git)** | Boise, ID, United States | On Site | Dec 12 |
 | **[Blue Cross Blue Shield of Michigan](http://www.bcbsm.com/)** | **[2027 Summer Intern - Service Analytics & Insights](https://jobright.ai/jobs/info/6ac7e8950e573df8adc750ca?utm_campaign=1066&utm_source=git)** | Detroit, MI, United States | Hybrid | Dec 12 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[apexanalytix](https://www.apexanalytix.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa9660509ae03adcacdd2f0?utm_campaign=1066&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 10 |
 | **[Mayhill Hospital](https://mayhillhospital.com)** | **[Application Analyst Intern - Clinical Systems*](https://jobright.ai/jobs/info/6b1ac01a4bab701e690c8090?utm_campaign=1066&utm_source=git)** | King of Prussia, PA, United States | On Site | Dec 10 |
 | **[UHS](https://uhs.com)** | **[Application Analyst Intern - Clinical Systems*](https://jobright.ai/jobs/info/6b1abf1949662caa721ad2f0?utm_campaign=1066&utm_source=git)** | King of Prussia, PA, United States | Hybrid | Dec 10 |
-| **[Jobs at UHS](https://jobs.uhsinc.com/careers/)** | **[Application Analyst Intern - Clinical Systems*](https://jobright.ai/jobs/info/6b1ae07762673928271ba925?utm_campaign=1066&utm_source=git)** | King of Prussia, PA, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
