@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Associated](http://associated-solutions.com)** | **[Intern, Lifecycle Analyst](https://jobright.ai/jobs/info/6b2011db999440b862fda611?utm_campaign=1066&utm_source=git)** | Hanover Park, IL, United States | On Site | Dec 14 |
+| **[National Commission on Certification of Physician Assistants (NCCPA)](https://www.nccpa.net/)** | **[Summer Psychometrics & Data Science Intern](https://jobright.ai/jobs/info/6b2010744ae9a950287bb50e?utm_campaign=1066&utm_source=git)** | Johns Creek, GA, United States | Remote | Dec 14 |
+| **[Constellation](https://www.constellationenergy.com)** | **[2027 Data & Digital Transformation Intern - Geysers](https://jobright.ai/jobs/info/6aecc3663a3fa7f03ea88d3d?utm_campaign=1066&utm_source=git)** | Middletown, CA, United States | On Site | Dec 14 |
+| **[Strive Solutions](strive-solutions.org)** | **[Data Governance Intern](https://jobright.ai/jobs/info/6b20101ecc9b43b09beb37a9?utm_campaign=1066&utm_source=git)** | Rochester, NY, United States | On Site | Dec 14 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern - Geographical Information System](https://jobright.ai/jobs/info/6b1ffdb2b85f755e2216c72b?utm_campaign=1066&utm_source=git)** | Altamonte Springs, FL, United States | On Site | Dec 14 |
 | **[Meta](https://www.meta.com)** | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Wealth Management Summer Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f6bb60c288f07399eb6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -68,6 +72,8 @@ For a complete list, click the following sortable link below:
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - ECCO, Data Intern (4 Months)](https://jobright.ai/jobs/info/6b1ff3254ae9a950287baf01?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 13 |
 | ↳ | **[2027 Summer - ECCO, Data Scientist Intern (4 Months)](https://jobright.ai/jobs/info/6b1ff32e22255db1d5b292bd?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 13 |
 | ↳ | **[2027 Summer - CDO, Data Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b1ff346a3e8a71b2c7dddde?utm_campaign=1066&utm_source=git)** | Bedford, NS, Canada | On Site | Dec 13 |
+| ↳ | **[Summer 2027 Student – Data Analyst, Personal Banking](https://jobright.ai/jobs/info/6b200e6ab60c288f0739ad96?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 13 |
+| ↳ | **[2027 Summer - CDO, Data Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b200e8fe336e7f922a2af6d?utm_campaign=1066&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 13 |
 | **[Connelly Partners](http://www.connellypartners.com)** | **[Data & Analytics Intern](https://jobright.ai/jobs/info/6b1f0390c556152b409257e2?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 13 |
 | **[The Clearing House](https://www.theclearinghouse.org)** | **[Intern, Data & AI](https://jobright.ai/jobs/info/6b1c5448c556152b40921938?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 13 |
 | **[Microsoft](https://www.microsoft.com)** | **[Research Intern - Document Intelligence and Content Understanding](https://jobright.ai/jobs/info/6b1ed9ac2e69ff207dfbef04?utm_campaign=1066&utm_source=git)** | Redmond, WA, United States | On Site | Dec 13 |
@@ -151,10 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Shamrock Foods Company](http://www.shamrockfoods.com)** | **[Summer 2027 - Data Science (Workforce Intelligence) Intern](https://jobright.ai/jobs/info/6b10611b311724ec505f8eac?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 10 |
 | **[Dewberry](http://www.dewberry.com/)** | **[GIS Analyst Intern](https://jobright.ai/jobs/info/6b1ac81d4bab701e690c839c?utm_campaign=1066&utm_source=git)** | Richmond, VA, United States | On Site | Dec 10 |
 | **[MITRE](http://www.mitre.org)** | **[Economic Research & Data Analytics Intern](https://jobright.ai/jobs/info/6b0dbff24ecd54c2a7eca726?utm_campaign=1066&utm_source=git)** | Bedford, MA, United States | On Site | Dec 10 |
-| **[Deloitte](https://www2.deloitte.com)** | **[Analyst Intern, Discovery - Summer 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b1ae789e958dcd034885a19?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 10 |
-| ↳ | **[Analyst Intern, Discovery - Summer 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b1ae7808a4d453428afdebc?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 10 |
-| ↳ | **[Analyst Intern, Discovery - Summer 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b1ae7718bc4b81ca059d6c7?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 10 |
-| **[Idaho National Laboratory](https://inl.gov)** | **[Data Science Intern- Summer 2027](https://jobright.ai/jobs/info/6b1b328062673928271bccd5?utm_campaign=1066&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 10 |
-| **[Richmond National](https://richmondnational.com)** | **[IT Data Internship](https://jobright.ai/jobs/info/6b1ad9c1cff1146cbfb47cf8?utm_campaign=1066&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 10 |
-| **[Allianz Life](http://www.allianzlife.com)** | **[Summer 2027 Graduate Data Science Internship / Hybrid](https://jobright.ai/jobs/info/6afe4a0a8cffea7c97c91e2c?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
