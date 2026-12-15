@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[The Venetian Resort Las Vegas](https://www.venetianlasvegas.com)** | **[Intern - Enterprise Analytics](https://jobright.ai/jobs/info/6b207f32b60c288f0739d46e?utm_campaign=1066&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 14 |
 | **[Five Rings](https://fiverings.com)** | **[Quantitative Trading Discovery Program](https://jobright.ai/jobs/info/6afb48d07f9ead6668ea06b0?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[BI Intern (10 Month Term)](https://jobright.ai/jobs/info/6b207237999440b862fdc776?utm_campaign=1066&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
 | **[Mistral](https://mistral.ai)** | **[Applied Scientist  (Internship)](https://jobright.ai/jobs/info/6b2034d722255db1d5b2a54f?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 14 |
@@ -92,6 +93,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Quantitative Developer Intern, Summer 2027](https://jobright.ai/jobs/info/6a510b1257513b72e0c6360a?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 14 |
 | **[Ededge Learning](https://www.linkedin.com/company/107043449)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b1f9385b85f755e2216bbf6?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 13 |
 | **[Coach](https://uk.coach.com)** | **[2027 Data Analytics Intern](https://jobright.ai/jobs/info/6b201fb3999440b862fdab74?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 13 |
+| **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern Data Science and Reporting](https://jobright.ai/jobs/info/6b207cfde8907145b65b725f?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 13 |
 | **[Baxter - Made in Italy](https://www.baxter.it/en)** | **[Intern - Commercial Analytics](https://jobright.ai/jobs/info/6b203fe20f54700d3388e1af?utm_campaign=1066&utm_source=git)** | Deerfield, IL, United States | On Site | Dec 13 |
 | **[Strive Solutions](strive-solutions.org)** | **[Data and AI Enablement Intern](https://jobright.ai/jobs/info/6b1f680e75a7562d00860df0?utm_campaign=1066&utm_source=git)** | Rochester, NY, United States | On Site | Dec 13 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CDO, Data Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b200e8fe336e7f922a2af6d?utm_campaign=1066&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 13 |
@@ -119,8 +121,8 @@ For a complete list, click the following sortable link below:
 | **[Revantage, A Blackstone Portfolio Company](https://www.revantage.com/)** | **[Insurance Technology & AI Analytics Intern, Summer 2027](https://jobright.ai/jobs/info/6ae22a6c05a39c3e2c71762d?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 12 |
 | **[Delta Air Lines](https://www.delta.com)** | **[Graduate Intern, Reservations (Data Science) - Spring 2027](https://jobright.ai/jobs/info/6b00cf7cf6ef85c61a50cee7?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 12 |
 | **[Amgen](http://www.amgen.com)** | **[Undergrad Intern - R&D Business Insights & Performance (Summer 2027)](https://jobright.ai/jobs/info/6b1ad346c431073053252068?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 12 |
-| **[Plymouth Rock Assurance](https://www.plymouthrock.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6aecdc10ab48a7079381f228?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 12 |
-| ↳ | **[Data Science Intern](https://jobright.ai/jobs/info/6ada65023a69033df22587c0?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 12 |
+| **[Plymouth Rock Assurance](https://www.plymouthrock.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6ada65023a69033df22587c0?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 12 |
+| ↳ | **[Data Science Intern](https://jobright.ai/jobs/info/6aecdc10ab48a7079381f228?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 12 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[MBA Internship - Global Pricing & Product Reporting Analytics](https://jobright.ai/jobs/info/6b1ceb4275a7562d0085e583?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern - Data Science, SMAI](https://jobright.ai/jobs/info/6b1b076fb24cbc6d6832bbd8?utm_campaign=1066&utm_source=git)** | Boise, ID, United States | On Site | Dec 12 |
 | **[Blue Cross Blue Shield of Michigan](http://www.bcbsm.com/)** | **[2027 Summer Intern - Service Analytics & Insights](https://jobright.ai/jobs/info/6ac7e8950e573df8adc750ca?utm_campaign=1066&utm_source=git)** | Detroit, MI, United States | Hybrid | Dec 12 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[FGS Global](https://fgsglobal.com)** | **[Intern, Research & Insights](https://jobright.ai/jobs/info/6aff24a3c1c02a9acd808fe3?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 11 |
 | **[International Air Transport Association (IATA)](http://www.iata.org)** | **[Intern Global Aviation Data Management](https://jobright.ai/jobs/info/6ae36f2ffb2cd420ace50caf?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 11 |
 | **[JPMorganChase](https://www.jpmorganchase.com)** | **[2027 Quantitative Research - Markets - Summer Internship - Associate - United States](https://jobright.ai/jobs/info/6a72f9a3f2974919f967abbe?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| **[Simon-Kucher](http://www.simon-kucher.com)** | **[Summer 2027 Intern - Elevate/Data Science [UG/Masters]](https://jobright.ai/jobs/info/6aa51fcd42411952ff9a72f5?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 11 |
-| **[DRW](http://drw.com/)** | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6a54f9e1268af95237be86bf?utm_campaign=1066&utm_source=git)** | Chicago, Illinois, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
