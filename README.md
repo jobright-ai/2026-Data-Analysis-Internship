@@ -57,7 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[GoFundMe](http://www.gofundme.com)** | **[Data Science Intern, Masters or PHD Summer 2027](https://jobright.ai/jobs/info/6b0e3e007e6652edfa949d66?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
+| **[Susquehanna International Group](https://www.sig.com)** | **[Analytics Internship: Summer 2027](https://jobright.ai/jobs/info/6a837c5a1081a745e970fb18?utm_campaign=1066&utm_source=git)** | Richmond, VA, United States | On Site | Dec 15 |
+| **[GoFundMe](http://www.gofundme.com)** | **[Data Science Intern, Masters or PHD Summer 2027](https://jobright.ai/jobs/info/6b0e3e007e6652edfa949d66?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 15 |
+| **[GALLO](http://www.gallocareers.com)** | **[Geospatial Data Science Internship 2027 Job Details / Gallo](https://jobright.ai/jobs/info/6b0785a2bdbb485d4ec68683?utm_campaign=1066&utm_source=git)** | Modesto, CA, United States | On Site | Dec 15 |
+| **[ICONIQ](https://www.iconiq.com)** | **[2027 Data & Analytics (Science) Intern](https://jobright.ai/jobs/info/6b20f990b85f755e2217040b?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 15 |
+| ↳ | **[2027 Data & Analytics Intern](https://jobright.ai/jobs/info/6b20f9760f54700d3389097f?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
+| ↳ | **[2027 Data Operations Intern](https://jobright.ai/jobs/info/6b20f974b60c288f0739e70d?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
 | **[Red Bull](https://redbull.com)** | **[2027 Internship, Summer - Data Science](https://jobright.ai/jobs/info/6b20dd8c999440b862fddcf3?utm_campaign=1066&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 14 |
 | **[Stevens Capital Management LP](https://www.scm-lp.com)** | **[Quantitative Research Analyst Internship](https://jobright.ai/jobs/info/6a51238ebf63b66c7997948f?utm_campaign=1066&utm_source=git)** | Radnor, PA, United States | On Site | Dec 14 |
 | **[Everstream Analytics](https://www.everstream.ai)** | **[Intelligence Solutions Intern](https://jobright.ai/jobs/info/6b20e822b85f755e22170323?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 14 |
@@ -152,9 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Richmond National](https://richmondnational.com)** | **[IT Data Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1c61388765b02ed79b71b3?utm_campaign=1066&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 11 |
 | **[National Laboratory of the Rockies](https://www.nlr.gov)** | **[Graduate Intern – Power Data Analysis for SI Data Centers](https://jobright.ai/jobs/info/6ae27ca6de23f466ec8c7102?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | Remote | Dec 11 |
 | **[Sandhills Global](https://www.sandhills.com/)** | **[Data Scientist Intern - In Office, Scottsdale, AZ only](https://jobright.ai/jobs/info/6a72dd2f10edfd1ac5c16dbc?utm_campaign=1066&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 11 |
-| **[TransUnion](http://www.transunion.com)** | **[Data Science & Analytics Internship - Summer 2027](https://jobright.ai/jobs/info/6aff2ed772b9be368528f4a9?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 11 |
-| **[C3 AI](https://c3.ai)** | **[Data Science - Intern (Summer 2027)](https://jobright.ai/jobs/info/6a9960be90a313642c65011d?utm_campaign=1066&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 11 |
-| **[Mativ](https://mativ.com)** | **[Data Science and Business Analytics Intern](https://jobright.ai/jobs/info/6b201f124ae9a950287bba95?utm_campaign=1066&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 11 |
-| **[TGS](https://www.tgs.com)** | **[Data Science Intern (R&T)](https://jobright.ai/jobs/info/6b1ccd8890b92e4d0cd58a01?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
-| **[City of Wheaton](https://www.wheaton.il.us)** | **[GIS Intern](https://jobright.ai/jobs/info/6b1c1f184818b9566e31876f?utm_campaign=1066&utm_source=git)** | Indiana, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
