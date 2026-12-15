@@ -57,9 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Biostatistics Intern](https://jobright.ai/jobs/info/6b20998e8c0267a494465240?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
 | **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b208e645db7d5b78193cf7d?utm_campaign=1066&utm_source=git)** | Exton, PA, United States | On Site | Dec 14 |
-| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
-| ↳ | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| ↳ | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
 | **[Coach USA](http://www.coachusa.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b2086254ae9a950287bde46?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 14 |
 | **[Bloom Energy](http://www.bloomenergy.com)** | **[Procurement Data Analyst Intern](https://jobright.ai/jobs/info/6b2090e1b85f755e2216f74d?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Data & AI Analyst Intern](https://jobright.ai/jobs/info/6b2072f7e336e7f922a2d20c?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
@@ -109,7 +110,6 @@ For a complete list, click the following sortable link below:
 | **[Strive Solutions](strive-solutions.org)** | **[Data and AI Enablement Intern](https://jobright.ai/jobs/info/6b1f680e75a7562d00860df0?utm_campaign=1066&utm_source=git)** | Rochester, NY, United States | On Site | Dec 13 |
 | **[Workday](http://www.workday.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b20b34f0f54700d338900d2?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 13 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CDO, Data Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b200e8fe336e7f922a2af6d?utm_campaign=1066&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 13 |
-| **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Biostatistics Intern](https://jobright.ai/jobs/info/6b20998e8c0267a494465240?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 13 |
 | **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern  Data Science and Reporting](https://jobright.ai/jobs/info/6b2054804ae9a950287bccd7?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 13 |
 | **[Booz Allen Hamilton](http://www.boozallen.com)** | **[University, 2027 Summer Games Data Scientist Intern - Atlanta, GA](https://jobright.ai/jobs/info/6b20b5a1e336e7f922a2dff7?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 13 |
 | **[Baxter International Inc.](http://www.baxter.com)** | **[Intern - Commercial Analytics](https://jobright.ai/jobs/info/6b201e375db7d5b78193a8fd?utm_campaign=1066&utm_source=git)** | Deerfield, IL, United States | On Site | Dec 13 |
