@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Booz Allen Hamilton](http://www.boozallen.com)** | **[University, 2027 Summer Games Data Scientist Intern - Atlanta, GA](https://jobright.ai/jobs/info/6b210bba7f1a1669054ccc4f?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 15 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[Analytics Internship: Summer 2027](https://jobright.ai/jobs/info/6a837c5a1081a745e970fb18?utm_campaign=1066&utm_source=git)** | Richmond, VA, United States | On Site | Dec 15 |
 | **[GoFundMe](http://www.gofundme.com)** | **[Data Science Intern, Masters or PHD Summer 2027](https://jobright.ai/jobs/info/6b0e3e007e6652edfa949d66?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 15 |
 | **[GALLO](http://www.gallocareers.com)** | **[Geospatial Data Science Internship 2027 Job Details / Gallo](https://jobright.ai/jobs/info/6b0785a2bdbb485d4ec68683?utm_campaign=1066&utm_source=git)** | Modesto, CA, United States | On Site | Dec 15 |
@@ -69,8 +70,8 @@ For a complete list, click the following sortable link below:
 | **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b208e645db7d5b78193cf7d?utm_campaign=1066&utm_source=git)** | Exton, PA, United States | On Site | Dec 14 |
 | **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Biostatistics Intern](https://jobright.ai/jobs/info/6b20998e8c0267a494465240?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
 | **[Workday](http://www.workday.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b20b34f0f54700d338900d2?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 14 |
-| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
-| ↳ | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| ↳ | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
 | **[Coach USA](http://www.coachusa.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b2086254ae9a950287bde46?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 14 |
 | **[Bloom Energy](http://www.bloomenergy.com)** | **[Procurement Data Analyst Intern](https://jobright.ai/jobs/info/6b2090e1b85f755e2216f74d?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Data & AI Analyst Intern](https://jobright.ai/jobs/info/6b2072f7e336e7f922a2d20c?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern - Dairy Data and Analytics](https://jobright.ai/jobs/info/6b1c77ddf37a0e9d31bf79b2?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 11 |
 | **[Richmond National](https://richmondnational.com)** | **[IT Data Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1c61388765b02ed79b71b3?utm_campaign=1066&utm_source=git)** | Glen Allen, VA, United States | On Site | Dec 11 |
 | **[National Laboratory of the Rockies](https://www.nlr.gov)** | **[Graduate Intern – Power Data Analysis for SI Data Centers](https://jobright.ai/jobs/info/6ae27ca6de23f466ec8c7102?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | Remote | Dec 11 |
-| **[Sandhills Global](https://www.sandhills.com/)** | **[Data Scientist Intern - In Office, Scottsdale, AZ only](https://jobright.ai/jobs/info/6a72dd2f10edfd1ac5c16dbc?utm_campaign=1066&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
