@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[SAP](https://www.sap.com)** | **[SAP Concur iXp Intern - Data Strategy](https://jobright.ai/jobs/info/6b215e3e3313803f2057c491?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | Hybrid | Dec 15 |
+| **[Constellation](https://www.constellationenergy.com)** | **[2027 Summer PMO/Data Analyst Intern (Chicago, IL)](https://jobright.ai/jobs/info/6aa8239a3a9f0a4fe6f17767?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 15 |
 | **[Air Transport Services Group, Inc.](http://www.atsginc.com)** | **[ATG INTERN ENTERPRISE DATA ANALYTICS](https://jobright.ai/jobs/info/6b2137f17f1a1669054cd7b7?utm_campaign=1066&utm_source=git)** | Wilmington, OH, United States | On Site | Dec 15 |
 | **[Red Bull New York](http://www.newyorkredbulls.com)** | **[2027 Internship, Summer - Data Science](https://jobright.ai/jobs/info/6b211cec1622c669628f823e?utm_campaign=1066&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 15 |
 | **[Booz Allen Hamilton](http://www.boozallen.com)** | **[University, 2027 Summer Games Data Scientist Intern - Atlanta, GA](https://jobright.ai/jobs/info/6b210bba7f1a1669054ccc4f?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 15 |
@@ -72,12 +74,12 @@ For a complete list, click the following sortable link below:
 | **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b208e645db7d5b78193cf7d?utm_campaign=1066&utm_source=git)** | Exton, PA, United States | On Site | Dec 14 |
 | **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Biostatistics Intern](https://jobright.ai/jobs/info/6b20998e8c0267a494465240?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
 | **[Workday](http://www.workday.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b20b34f0f54700d338900d2?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 14 |
-| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
-| ↳ | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| ↳ | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
 | **[Coach USA](http://www.coachusa.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b2086254ae9a950287bde46?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 14 |
 | **[Bloom Energy](http://www.bloomenergy.com)** | **[Procurement Data Analyst Intern](https://jobright.ai/jobs/info/6b2090e1b85f755e2216f74d?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Data & AI Analyst Intern](https://jobright.ai/jobs/info/6b2072f7e336e7f922a2d20c?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
-| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b20453a22255db1d5b2aada?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
+| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b204304e336e7f922a2c1f0?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
 | **[The Venetian Resort Las Vegas](https://www.venetianlasvegas.com)** | **[Intern - Enterprise Analytics](https://jobright.ai/jobs/info/6b207f32b60c288f0739d46e?utm_campaign=1066&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 14 |
 | **[Five Rings](https://fiverings.com)** | **[Quantitative Trading Discovery Program](https://jobright.ai/jobs/info/6afb48d07f9ead6668ea06b0?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[BI Intern (10 Month Term)](https://jobright.ai/jobs/info/6b207237999440b862fdc776?utm_campaign=1066&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
@@ -100,7 +102,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Data Analytics Intern - Rock Hill, SC](https://jobright.ai/jobs/info/6b20b6264ae9a950287be606?utm_campaign=1066&utm_source=git)** | Rock Hill, New York, United States | Hybrid | Dec 14 |
 | **[Northrop Grumman Federal Credit Union](https://www.ngfcu.us)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b2025e0e336e7f922a2b7c8?utm_campaign=1066&utm_source=git)** | Gardena, CA, United States | On Site | Dec 14 |
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b1b08a5c431073053253c01?utm_campaign=1066&utm_source=git)** | Neenah, WI, United States | Hybrid | Dec 14 |
-| **[Constellation](https://www.constellationenergy.com)** | **[2027 Data & Digital Transformation Intern - Geysers](https://jobright.ai/jobs/info/6aecc3663a3fa7f03ea88d3d?utm_campaign=1066&utm_source=git)** | Middletown, CA, United States | On Site | Dec 14 |
+| **[Constellation](https://www.constellationenergy.com)** | **[2027 PowerFolio Data Analyst Intern - Houston Office](https://jobright.ai/jobs/info/6b00ececaf6fea8c089b58fe?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 14 |
+| ↳ | **[2027 Data & Digital Transformation Intern - Geysers](https://jobright.ai/jobs/info/6aecc3663a3fa7f03ea88d3d?utm_campaign=1066&utm_source=git)** | Middletown, CA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CDO, Data Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b1ff346a3e8a71b2c7dddde?utm_campaign=1066&utm_source=git)** | Bedford, NS, Canada | On Site | Dec 14 |
 | ↳ | **[Summer 2027 Student – Data Analyst, Personal Banking](https://jobright.ai/jobs/info/6b200e6ab60c288f0739ad96?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Summer - ECCO, Data Scientist Intern (4 Months)](https://jobright.ai/jobs/info/6b1ff32e22255db1d5b292bd?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -119,7 +122,6 @@ For a complete list, click the following sortable link below:
 | **[Coach](https://uk.coach.com)** | **[2027 Data Analytics Intern](https://jobright.ai/jobs/info/6b201fb3999440b862fdab74?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 13 |
 | **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern Data Science and Reporting](https://jobright.ai/jobs/info/6b207cfde8907145b65b725f?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 13 |
 | **[Baxter - Made in Italy](https://www.baxter.it/en)** | **[Intern - Commercial Analytics](https://jobright.ai/jobs/info/6b203fe20f54700d3388e1af?utm_campaign=1066&utm_source=git)** | Deerfield, IL, United States | On Site | Dec 13 |
-| **[Strive Solutions](strive-solutions.org)** | **[Data and AI Enablement Intern](https://jobright.ai/jobs/info/6b1f680e75a7562d00860df0?utm_campaign=1066&utm_source=git)** | Rochester, NY, United States | On Site | Dec 13 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CDO, Data Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b200e8fe336e7f922a2af6d?utm_campaign=1066&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 13 |
 | **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern  Data Science and Reporting](https://jobright.ai/jobs/info/6b2054804ae9a950287bccd7?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 13 |
 | **[Booz Allen Hamilton](http://www.boozallen.com)** | **[University, 2027 Summer Games Data Scientist Intern - Atlanta, GA](https://jobright.ai/jobs/info/6b20b5a1e336e7f922a2dff7?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 13 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Supply Chain Analytics Intern](https://jobright.ai/jobs/info/6b1b08af5eb9f35750a991ac?utm_campaign=1066&utm_source=git)** | Neenah, WI, United States | On Site | Dec 11 |
 | ↳ | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b1b08a6b24cbc6d6832bc5a?utm_campaign=1066&utm_source=git)** | Neenah, WI, United States | On Site | Dec 11 |
 | **[Chicago Fire FC](https://www.chicagofirefc.com/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b149b6b741fcdbeaa471f5f?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 11 |
-| **[EA | Risk](https://www.linkedin.com/company/142922004)** | **[Intern - Dairy Insights](https://jobright.ai/jobs/info/6b1c77df4818b9566e31a22c?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 11 |
-| ↳ | **[Intern - Dairy Data and Analytics](https://jobright.ai/jobs/info/6b1c77ddf37a0e9d31bf79b2?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
