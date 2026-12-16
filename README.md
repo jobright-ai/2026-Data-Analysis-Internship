@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Xcel Blue](https://www.linkedin.com/company/108270909)** | **[Shopper Insights Intern](https://jobright.ai/jobs/info/6b22ae4fa6f00505d4e61039?utm_campaign=1066&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 16 |
 | **[Coinbase](https://www.coinbase.com)** | **[Payment Risk Intern](https://jobright.ai/jobs/info/6aa099f0500b01124c77a0bb?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[Coach USA](http://www.coachusa.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b228c5893b485be5433ee7e?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 16 |
 | **[Martin-Baker America, Inc.](http://martin-baker.com)** | **[Master Data - Internship](https://jobright.ai/jobs/info/6b2286d91088b4cc18e414b2?utm_campaign=1066&utm_source=git)** | Johnstown, PA, United States | On Site | Dec 16 |
@@ -123,7 +124,7 @@ For a complete list, click the following sortable link below:
 | **[First Financial Bank](http://www.bankatfirst.com)** | **[Intern, Advanced Analytics & Product Delivery](https://jobright.ai/jobs/info/6b219b9f3e9ec7da8310c56d?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 14 |
 | **[Fannie Mae](http://www.fanniemae.com)** | **[Campus – Data Science Intern (Analytics & Modeling Program)](https://jobright.ai/jobs/info/6b222484229dc368d4afb7b6?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 14 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Data & AI Analyst Intern](https://jobright.ai/jobs/info/6b2072f7e336e7f922a2d20c?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
-| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b20453a22255db1d5b2aada?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
+| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b204304e336e7f922a2c1f0?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
 | **[The Venetian Resort Las Vegas](https://www.venetianlasvegas.com)** | **[Intern - Enterprise Analytics](https://jobright.ai/jobs/info/6b207f32b60c288f0739d46e?utm_campaign=1066&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 14 |
 | **[Five Rings](https://fiverings.com)** | **[Quantitative Trading Discovery Program](https://jobright.ai/jobs/info/6afb48d07f9ead6668ea06b0?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[BI Intern (10 Month Term)](https://jobright.ai/jobs/info/6b207237999440b862fdc776?utm_campaign=1066&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Confirmis](http://www.confirmis.com/)** | **[Media News Risk & Intelligence (Paid Internship)](https://jobright.ai/jobs/info/6b20b5ba4ae9a950287be5f7?utm_campaign=1066&utm_source=git)** | Idaho, United States | Remote | Dec 14 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern - Geographical Information System](https://jobright.ai/jobs/info/6b1ffdb2b85f755e2216c72b?utm_campaign=1066&utm_source=git)** | Altamonte Springs, FL, United States | On Site | Dec 14 |
 | **[Meta](https://www.meta.com)** | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 14 |
-| **[RBC](https://www.rbc.com)** | **[2027 Wealth Management Summer Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f6bb60c288f07399eb6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
