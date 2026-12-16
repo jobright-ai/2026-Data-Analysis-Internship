@@ -57,9 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Novelis](http://novelis.com)** | **[Analytics & Data Consumption Co-op](https://jobright.ai/jobs/info/6b21abc43e9ec7da8310d220?utm_campaign=1066&utm_source=git)** | Kennesaw, GA, United States | On Site | Dec 15 |
 | **[Los Angeles Capital Management](https://lacapm.com/)** | **[Intern, Global Trading](https://jobright.ai/jobs/info/6b21cae0f16ddea9fb4c2cf2?utm_campaign=1066&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 15 |
 | **[WPS—A health solutions company](https://www.wpshealthsolutions.com/)** | **[Data Analyst Intern- Summer 2027](https://jobright.ai/jobs/info/6b21bde83313803f205808d2?utm_campaign=1066&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 15 |
-| **[Novelis](http://novelis.com)** | **[Analytics & Data Consumption Co-op](https://jobright.ai/jobs/info/6b21b9ca3e9ec7da8310d98c?utm_campaign=1066&utm_source=git)** | Kennesaw, GA, United States | On Site | Dec 15 |
 | **[Corcept Therapeutics](http://www.corcept.com)** | **[Oncology Data Strategy, Digital & Infrastructure Intern](https://jobright.ai/jobs/info/6b2178ee1622c669628facff?utm_campaign=1066&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 15 |
 | ↳ | **[Biometrics Intern](https://jobright.ai/jobs/info/6b2179003e9ec7da8310ab8c?utm_campaign=1066&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 15 |
 | ↳ | **[Biostatistics Intern](https://jobright.ai/jobs/info/6b2178c97f1a1669054cfc0b?utm_campaign=1066&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 15 |
@@ -69,7 +69,6 @@ For a complete list, click the following sortable link below:
 | **[Elk Valley Resources](http://www.evr.com)** | **[May 2027 Geographic Information Systems (GIS) Co-op](https://jobright.ai/jobs/info/6b219decf16ddea9fb4c0e7a?utm_campaign=1066&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 15 |
 | **[Workday](http://www.workday.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b20b34f0f54700d338900d2?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 15 |
 | **[Sandia National Laboratories](http://www.sandia.gov/)** | **[Intern, Technical Undergraduate Year Round - Digital Transformation, Hybrid](https://jobright.ai/jobs/info/6b16fdea846376c5e53c71ba?utm_campaign=1066&utm_source=git)** | Albuquerque, NM, United States | Hybrid | Dec 15 |
-| **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Intern/Work-Study](https://jobright.ai/jobs/info/6b2188043e9ec7da8310b6d4?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 15 |
 | **[CrowdStrike](http://www.crowdstrike.com)** | **[Rev Ops Launch Intern (Summer 2027)](https://jobright.ai/jobs/info/6b2172707f1a1669054cf6f5?utm_campaign=1066&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 15 |
 | **[Federal Home Loan Bank of Dallas](https://www.fhlb.com/)** | **[2027 Summer Digital Transformation Intern](https://jobright.ai/jobs/info/6b04c92c58147eafa299639a?utm_campaign=1066&utm_source=git)** | Irving, TX, United States | On Site | Dec 15 |
 | **[Constellation](https://www.constellationenergy.com)** | **[2027 Summer Information Technology Analyst Intern (Baltimore, MD)](https://jobright.ai/jobs/info/6b0150fe0ae14188d58c3cbb?utm_campaign=1066&utm_source=git)** | Baltimore, MD, United States | Hybrid | Dec 15 |
@@ -105,8 +104,9 @@ For a complete list, click the following sortable link below:
 | **[Moog Inc.](http://www.moog.com)** | **[Intern, IT Computer Science - Data Analytics](https://jobright.ai/jobs/info/6b21ad003313803f2057ffb3?utm_campaign=1066&utm_source=git)** | Buffalo, NY, United States | Hybrid | Dec 14 |
 | **[ICON Strategic Solutions](https://www.iconplc.com/services/strategic-solutions/)** | **[Intern](https://jobright.ai/jobs/info/6b21a4e71622c669628fcd6d?utm_campaign=1066&utm_source=git)** | Farmingdale, NY, United States | On Site | Dec 14 |
 | **[First Financial Bank](http://www.bankatfirst.com)** | **[Intern, Advanced Analytics & Product Delivery](https://jobright.ai/jobs/info/6b219b9f3e9ec7da8310c56d?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 14 |
+| **[7-Eleven](http://www.7-eleven.com)** | **[Fuel Pricing Data Scientist Intern](https://jobright.ai/jobs/info/6b21da947f1a1669054d3cc0?utm_campaign=1066&utm_source=git)** | Irving, TX, United States | On Site | Dec 14 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Data & AI Analyst Intern](https://jobright.ai/jobs/info/6b2072f7e336e7f922a2d20c?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
-| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b20453a22255db1d5b2aada?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
+| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b204304e336e7f922a2c1f0?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
 | **[The Venetian Resort Las Vegas](https://www.venetianlasvegas.com)** | **[Intern - Enterprise Analytics](https://jobright.ai/jobs/info/6b207f32b60c288f0739d46e?utm_campaign=1066&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 14 |
 | **[Five Rings](https://fiverings.com)** | **[Quantitative Trading Discovery Program](https://jobright.ai/jobs/info/6afb48d07f9ead6668ea06b0?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[BI Intern (10 Month Term)](https://jobright.ai/jobs/info/6b207237999440b862fdc776?utm_campaign=1066&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
