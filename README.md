@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Coinbase](https://www.coinbase.com)** | **[Payment Risk Intern](https://jobright.ai/jobs/info/6aa099f0500b01124c77a0bb?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[Coach USA](http://www.coachusa.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b228c5893b485be5433ee7e?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 16 |
 | **[Martin-Baker America, Inc.](http://martin-baker.com)** | **[Master Data - Internship](https://jobright.ai/jobs/info/6b2286d91088b4cc18e414b2?utm_campaign=1066&utm_source=git)** | Johnstown, PA, United States | On Site | Dec 16 |
 | **[Causeway Capital Management](http://causewaycap.com)** | **[Graduate Quantitative Research Intern (Summer 2027)](https://jobright.ai/jobs/info/6b226b20133f06fbbf4dc90a?utm_campaign=1066&utm_source=git)** | Los Angeles, California, United States | On Site | Dec 16 |
@@ -122,7 +123,7 @@ For a complete list, click the following sortable link below:
 | **[First Financial Bank](http://www.bankatfirst.com)** | **[Intern, Advanced Analytics & Product Delivery](https://jobright.ai/jobs/info/6b219b9f3e9ec7da8310c56d?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 14 |
 | **[Fannie Mae](http://www.fanniemae.com)** | **[Campus – Data Science Intern (Analytics & Modeling Program)](https://jobright.ai/jobs/info/6b222484229dc368d4afb7b6?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 14 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Data & AI Analyst Intern](https://jobright.ai/jobs/info/6b2072f7e336e7f922a2d20c?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
-| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b204304e336e7f922a2c1f0?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
+| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b20453a22255db1d5b2aada?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
 | **[The Venetian Resort Las Vegas](https://www.venetianlasvegas.com)** | **[Intern - Enterprise Analytics](https://jobright.ai/jobs/info/6b207f32b60c288f0739d46e?utm_campaign=1066&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 14 |
 | **[Five Rings](https://fiverings.com)** | **[Quantitative Trading Discovery Program](https://jobright.ai/jobs/info/6afb48d07f9ead6668ea06b0?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[BI Intern (10 Month Term)](https://jobright.ai/jobs/info/6b207237999440b862fdc776?utm_campaign=1066&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
@@ -131,8 +132,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer 2027 Student - Data Analyst, Commercial Banking](https://jobright.ai/jobs/info/6b201c69b85f755e2216cfc7?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Summer - CLAO, Data Analyst Intern (8 Months)](https://jobright.ai/jobs/info/6b202cac22255db1d5b2a2ac?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Red Ventures](http://www.redventures.com)** | **[2027 Launch Program: Data Science Intern](https://jobright.ai/jobs/info/6b20611e8c0267a4944641c0?utm_campaign=1066&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 14 |
-| **[Allen Institute](https://alleninstitute.org/)** | **[ASPIRE Data Intern – Brain Health: Mapping connections between open science resources and precision medicine programs in brain health](https://jobright.ai/jobs/info/6b204e7c4ae9a950287bca87?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 14 |
-| ↳ | **[ASPIRE Data Intern – Studio D3: Sequence-to-function models of astrocyte regional identity](https://jobright.ai/jobs/info/6b204e665db7d5b78193b9dc?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 14 |
+| **[Allen Institute](https://alleninstitute.org/)** | **[ASPIRE Data Intern – Studio D3: Sequence-to-function models of astrocyte regional identity](https://jobright.ai/jobs/info/6b204e665db7d5b78193b9dc?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 14 |
+| ↳ | **[ASPIRE Data Intern – Brain Health: Mapping connections between open science resources and precision medicine programs in brain health](https://jobright.ai/jobs/info/6b204e7c4ae9a950287bca87?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 14 |
 | **[Klick](https://www.klick.com)** | **[Associate Analyst, Summer 2027](https://jobright.ai/jobs/info/6b204716cc9b43b09beb4a48?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
 | **[Together AI](https://www.together.ai)** | **[Research Intern, Inference (Summer 2027)](https://jobright.ai/jobs/info/6b2046c58c0267a49446376d?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 14 |
 | **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern  Data Science and Reporting](https://jobright.ai/jobs/info/6b2033e7a3e8a71b2c7df142?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 14 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern - Geographical Information System](https://jobright.ai/jobs/info/6b1ffdb2b85f755e2216c72b?utm_campaign=1066&utm_source=git)** | Altamonte Springs, FL, United States | On Site | Dec 14 |
 | **[Meta](https://www.meta.com)** | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Wealth Management Summer Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f6bb60c288f07399eb6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| ↳ | **[2027 Insurance, Summer Business and Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f9d8c0267a494461425?utm_campaign=1066&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
