@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McGraw Hill](http://www.mheducation.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b220bc88d6292601a783de8?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 15 |
 | **[AbbVie](https://www.abbvie.com)** | **[2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD)](https://jobright.ai/jobs/info/6b21f7c7dd820df7962841be?utm_campaign=1066&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 15 |
 | **[Novelis](http://novelis.com)** | **[Analytics & Data Consumption Co-op](https://jobright.ai/jobs/info/6b21abc43e9ec7da8310d220?utm_campaign=1066&utm_source=git)** | Kennesaw, GA, United States | On Site | Dec 15 |
 | **[ASML](https://www.asml.com)** | **[Internship – Production Data Analyst](https://jobright.ai/jobs/info/6b177a09d3076a5cf9a9c9ad?utm_campaign=1066&utm_source=git)** | Wilton, CT, United States | On Site | Dec 15 |
@@ -139,7 +140,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Summer - ECCO, Data Intern (4 Months)](https://jobright.ai/jobs/info/6b1ff3254ae9a950287baf01?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Associated](http://associated-solutions.com)** | **[Intern, Lifecycle Analyst](https://jobright.ai/jobs/info/6b2011db999440b862fda611?utm_campaign=1066&utm_source=git)** | Hanover Park, IL, United States | On Site | Dec 14 |
 | **[National Commission on Certification of Physician Assistants (NCCPA)](https://www.nccpa.net/)** | **[Summer Psychometrics & Data Science Intern](https://jobright.ai/jobs/info/6b2010744ae9a950287bb50e?utm_campaign=1066&utm_source=git)** | Johns Creek, GA, United States | Remote | Dec 14 |
-| **[Strive Solutions](strive-solutions.org)** | **[Data Governance Intern](https://jobright.ai/jobs/info/6b20101ecc9b43b09beb37a9?utm_campaign=1066&utm_source=git)** | Rochester, NY, United States | On Site | Dec 14 |
 | **[Confirmis](http://www.confirmis.com/)** | **[Media News Risk & Intelligence (Paid Internship)](https://jobright.ai/jobs/info/6b20b5ba4ae9a950287be5f7?utm_campaign=1066&utm_source=git)** | Idaho, United States | Remote | Dec 14 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern - Geographical Information System](https://jobright.ai/jobs/info/6b1ffdb2b85f755e2216c72b?utm_campaign=1066&utm_source=git)** | Altamonte Springs, FL, United States | On Site | Dec 14 |
 | **[Meta](https://www.meta.com)** | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 14 |
