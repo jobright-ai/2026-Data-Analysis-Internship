@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Causeway Capital Management](http://causewaycap.com)** | **[Graduate Quantitative Research Intern (Summer 2027)](https://jobright.ai/jobs/info/6b226b20133f06fbbf4dc90a?utm_campaign=1066&utm_source=git)** | Los Angeles, California, United States | On Site | Dec 16 |
+| **[Eulerity](https://www.eulerity.com)** | **[Big Data Analyst [Finance]](https://jobright.ai/jobs/info/6b05c0e0d43f730eab595c77?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 16 |
+| **[Hightower](https://hightoweraccess.com)** | **[Enterprise Data Governance and Operations Internship](https://jobright.ai/jobs/info/6b0627ba0e7eacd1ea6468c2?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 16 |
+| **[Medpace](http://www.medpace.com)** | **[Clinical Intelligence Internship - Summer 2027](https://jobright.ai/jobs/info/6b05cff9d43f730eab596560?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 16 |
 | **[Insmed Incorporated](https://insmed.com)** | **[Summer Intern - Biostatistics](https://jobright.ai/jobs/info/6aea1adb440b469a1c0aaa47?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 16 |
 | **[Chiesi USA, Inc.](http://www.chiesiusa.com)** | **[Intern, Data Governance - Summer 2027](https://jobright.ai/jobs/info/6b22512a229dc368d4afc16c?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | Hybrid | Dec 15 |
 | ↳ | **[Intern, Data Science & Analytics - Summer 2027](https://jobright.ai/jobs/info/6b22512819685f257d0ad7fd?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 15 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Insurance, Summer Business and Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f9d8c0267a494461425?utm_campaign=1066&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 14 |
 | **[Arrowstreet Capital, Limited Partnership](http://arrowstreetcapital.com)** | **[Quantitative Researcher Intern, Summer 2027](https://jobright.ai/jobs/info/6a5652a153b3962b910af6f6?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 14 |
 | ↳ | **[Quantitative Developer Intern, Summer 2027](https://jobright.ai/jobs/info/6a510b1257513b72e0c6360a?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 14 |
-| **[Ededge Learning](https://www.linkedin.com/company/107043449)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b1f9385b85f755e2216bbf6?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 13 |
-| **[Coach](https://uk.coach.com)** | **[2027 Data Analytics Intern](https://jobright.ai/jobs/info/6b201fb3999440b862fdab74?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 13 |
-| **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern Data Science and Reporting](https://jobright.ai/jobs/info/6b207cfde8907145b65b725f?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 13 |
-| **[Baxter - Made in Italy](https://www.baxter.it/en)** | **[Intern - Commercial Analytics](https://jobright.ai/jobs/info/6b203fe20f54700d3388e1af?utm_campaign=1066&utm_source=git)** | Deerfield, IL, United States | On Site | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
