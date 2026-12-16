@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Coach USA](http://www.coachusa.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b228c5893b485be5433ee7e?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 16 |
+| **[Martin-Baker America, Inc.](http://martin-baker.com)** | **[Master Data - Internship](https://jobright.ai/jobs/info/6b2286d91088b4cc18e414b2?utm_campaign=1066&utm_source=git)** | Johnstown, PA, United States | On Site | Dec 16 |
 | **[Causeway Capital Management](http://causewaycap.com)** | **[Graduate Quantitative Research Intern (Summer 2027)](https://jobright.ai/jobs/info/6b226b20133f06fbbf4dc90a?utm_campaign=1066&utm_source=git)** | Los Angeles, California, United States | On Site | Dec 16 |
 | **[Eulerity](https://www.eulerity.com)** | **[Big Data Analyst [Finance]](https://jobright.ai/jobs/info/6b05c0e0d43f730eab595c77?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 16 |
 | **[Hightower](https://hightoweraccess.com)** | **[Enterprise Data Governance and Operations Internship](https://jobright.ai/jobs/info/6b0627ba0e7eacd1ea6468c2?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 16 |
@@ -109,8 +111,8 @@ For a complete list, click the following sortable link below:
 | **[Everstream Analytics](https://www.everstream.ai)** | **[Intelligence Solutions Intern](https://jobright.ai/jobs/info/6b20e822b85f755e22170323?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Cleveland Metroparks](https://clevelandmetroparks.com/)** | **[Geographic Information Systems (GIS) Intern](https://jobright.ai/jobs/info/6b2170fe232bf49fe2e71b50?utm_campaign=1066&utm_source=git)** | Valley View, OH, United States | On Site | Dec 14 |
 | **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Biostatistics Intern](https://jobright.ai/jobs/info/6b20998e8c0267a494465240?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
-| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
-| ↳ | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| ↳ | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
 | **[Bloom Energy](http://www.bloomenergy.com)** | **[Procurement Data Analyst Intern](https://jobright.ai/jobs/info/6b2090e1b85f755e2216f74d?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Sanofi](https://www.sanofi.com)** | **[2027 Summer Intern Medical Evidence Generation Cambridge MA](https://jobright.ai/jobs/info/6b2188b2f16ddea9fb4bff5c?utm_campaign=1066&utm_source=git)** | Cambridge, Massachusetts, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[Summer 2027 Student – Data Analyst, Personal Banking (4, 8, 12 Months)](https://jobright.ai/jobs/info/6b217684f16ddea9fb4bf1a7?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Meta](https://www.meta.com)** | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Wealth Management Summer Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f6bb60c288f07399eb6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Insurance, Summer Business and Data Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f9d8c0267a494461425?utm_campaign=1066&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 14 |
-| **[Arrowstreet Capital, Limited Partnership](http://arrowstreetcapital.com)** | **[Quantitative Researcher Intern, Summer 2027](https://jobright.ai/jobs/info/6a5652a153b3962b910af6f6?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 14 |
-| ↳ | **[Quantitative Developer Intern, Summer 2027](https://jobright.ai/jobs/info/6a510b1257513b72e0c6360a?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
