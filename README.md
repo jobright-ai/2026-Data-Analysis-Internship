@@ -57,9 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Insmed Incorporated](https://insmed.com)** | **[Summer Intern - Biostatistics](https://jobright.ai/jobs/info/6aea1adb440b469a1c0aaa47?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 16 |
+| **[Chiesi USA, Inc.](http://www.chiesiusa.com)** | **[Intern, Data Governance - Summer 2027](https://jobright.ai/jobs/info/6b22512a229dc368d4afc16c?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | Hybrid | Dec 15 |
+| ↳ | **[Intern, Data Science & Analytics - Summer 2027](https://jobright.ai/jobs/info/6b22512819685f257d0ad7fd?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 15 |
 | **[7-Eleven](http://www.7-eleven.com)** | **[Fuel Pricing Data Scientist Intern](https://jobright.ai/jobs/info/6b21da947f1a1669054d3cc0?utm_campaign=1066&utm_source=git)** | Irving, TX, United States | On Site | Dec 15 |
-| **[Chiesi USA, Inc.](http://www.chiesiusa.com)** | **[Intern, Data Governance - Summer 2027](https://jobright.ai/jobs/info/6b2230e419685f257d0ad10d?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | Hybrid | Dec 15 |
-| ↳ | **[Intern, Data Science & Analytics - Summer 2027](https://jobright.ai/jobs/info/6b2230d8133f06fbbf4dbccd?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 15 |
 | **[Brooks Running](http://www.brooksrunning.com)** | **[Run Research Data Science Intern (Undergraduate)](https://jobright.ai/jobs/info/6b222d2c93b485be5433da38?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 15 |
 | **[McGraw Hill](http://www.mheducation.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b220bc88d6292601a783de8?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 15 |
 | **[Waymo](https://waymo.com)** | **[2027 Summer Intern, PhD, Data Science](https://jobright.ai/jobs/info/6ab2fdd38254c44790e5898d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 15 |
@@ -104,8 +105,8 @@ For a complete list, click the following sortable link below:
 | **[Everstream Analytics](https://www.everstream.ai)** | **[Intelligence Solutions Intern](https://jobright.ai/jobs/info/6b20e822b85f755e22170323?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Cleveland Metroparks](https://clevelandmetroparks.com/)** | **[Geographic Information Systems (GIS) Intern](https://jobright.ai/jobs/info/6b2170fe232bf49fe2e71b50?utm_campaign=1066&utm_source=git)** | Valley View, OH, United States | On Site | Dec 14 |
 | **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Biostatistics Intern](https://jobright.ai/jobs/info/6b20998e8c0267a494465240?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
-| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
-| ↳ | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| **[ISO New England Inc.](http://www.iso-ne.com)** | **[Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://jobright.ai/jobs/info/6b20a641b60c288f0739dd1e?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
+| ↳ | **[Student Internship - Market Data Analyst](https://jobright.ai/jobs/info/6b20a641e8907145b65b7b19?utm_campaign=1066&utm_source=git)** | Holyoke, MA, United States | On Site | Dec 14 |
 | **[Bloom Energy](http://www.bloomenergy.com)** | **[Procurement Data Analyst Intern](https://jobright.ai/jobs/info/6b2090e1b85f755e2216f74d?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Sanofi](https://www.sanofi.com)** | **[2027 Summer Intern Medical Evidence Generation Cambridge MA](https://jobright.ai/jobs/info/6b2188b2f16ddea9fb4bff5c?utm_campaign=1066&utm_source=git)** | Cambridge, Massachusetts, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[Summer 2027 Student – Data Analyst, Personal Banking (4, 8, 12 Months)](https://jobright.ai/jobs/info/6b217684f16ddea9fb4bf1a7?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Coach](https://uk.coach.com)** | **[2027 Data Analytics Intern](https://jobright.ai/jobs/info/6b201fb3999440b862fdab74?utm_campaign=1066&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 13 |
 | **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern Data Science and Reporting](https://jobright.ai/jobs/info/6b207cfde8907145b65b725f?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 13 |
 | **[Baxter - Made in Italy](https://www.baxter.it/en)** | **[Intern - Commercial Analytics](https://jobright.ai/jobs/info/6b203fe20f54700d3388e1af?utm_campaign=1066&utm_source=git)** | Deerfield, IL, United States | On Site | Dec 13 |
-| **[RBC](https://www.rbc.com)** | **[2027 Summer - CDO, Data Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b200e8fe336e7f922a2af6d?utm_campaign=1066&utm_source=git)** | Halifax, NS, Canada | On Site | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
