@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[AbbVie](https://www.abbvie.com)** | **[2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD)](https://jobright.ai/jobs/info/6b21f7c7dd820df7962841be?utm_campaign=1066&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 15 |
 | **[Novelis](http://novelis.com)** | **[Analytics & Data Consumption Co-op](https://jobright.ai/jobs/info/6b21abc43e9ec7da8310d220?utm_campaign=1066&utm_source=git)** | Kennesaw, GA, United States | On Site | Dec 15 |
 | **[ASML](https://www.asml.com)** | **[Internship – Production Data Analyst](https://jobright.ai/jobs/info/6b177a09d3076a5cf9a9c9ad?utm_campaign=1066&utm_source=git)** | Wilton, CT, United States | On Site | Dec 15 |
 | **[Novelis](http://novelis.com)** | **[Analytics & Data Consumption Co-op](https://jobright.ai/jobs/info/6b21b9ca3e9ec7da8310d98c?utm_campaign=1066&utm_source=git)** | Kennesaw, GA, United States | On Site | Dec 15 |
@@ -117,8 +118,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer 2027 Student - Data Analyst, Commercial Banking](https://jobright.ai/jobs/info/6b201c69b85f755e2216cfc7?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Summer - CLAO, Data Analyst Intern (8 Months)](https://jobright.ai/jobs/info/6b202cac22255db1d5b2a2ac?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Red Ventures](http://www.redventures.com)** | **[2027 Launch Program: Data Science Intern](https://jobright.ai/jobs/info/6b20611e8c0267a4944641c0?utm_campaign=1066&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 14 |
-| **[Allen Institute](https://alleninstitute.org/)** | **[ASPIRE Data Intern – Studio D3: Sequence-to-function models of astrocyte regional identity](https://jobright.ai/jobs/info/6b204e665db7d5b78193b9dc?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 14 |
-| ↳ | **[ASPIRE Data Intern – Brain Health: Mapping connections between open science resources and precision medicine programs in brain health](https://jobright.ai/jobs/info/6b204e7c4ae9a950287bca87?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 14 |
+| **[Allen Institute](https://alleninstitute.org/)** | **[ASPIRE Data Intern – Brain Health: Mapping connections between open science resources and precision medicine programs in brain health](https://jobright.ai/jobs/info/6b204e7c4ae9a950287bca87?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 14 |
+| ↳ | **[ASPIRE Data Intern – Studio D3: Sequence-to-function models of astrocyte regional identity](https://jobright.ai/jobs/info/6b204e665db7d5b78193b9dc?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 14 |
 | **[Klick](https://www.klick.com)** | **[Associate Analyst, Summer 2027](https://jobright.ai/jobs/info/6b204716cc9b43b09beb4a48?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
 | **[Together AI](https://www.together.ai)** | **[Research Intern, Inference (Summer 2027)](https://jobright.ai/jobs/info/6b2046c58c0267a49446376d?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 14 |
 | **[CIBC](https://www.cibc.com)** | **[2027 Summer Intern  Data Science and Reporting](https://jobright.ai/jobs/info/6b2033e7a3e8a71b2c7df142?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 14 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Atlas Copco](https://www.atlascopcogroup.com)** | **[Data Analytics Intern - Rock Hill, SC](https://jobright.ai/jobs/info/6b20581f999440b862fdbf0c?utm_campaign=1066&utm_source=git)** | Rock Hill, SC, United States | Hybrid | Dec 13 |
 | **[Connelly Partners](http://www.connellypartners.com)** | **[Data & Analytics Intern](https://jobright.ai/jobs/info/6b1f0390c556152b409257e2?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 13 |
 | **[The Clearing House](https://www.theclearinghouse.org)** | **[Intern, Data & AI](https://jobright.ai/jobs/info/6b1c5448c556152b40921938?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 13 |
-| **[Microsoft](https://www.microsoft.com)** | **[Research Intern - Document Intelligence and Content Understanding](https://jobright.ai/jobs/info/6b1ed9ac2e69ff207dfbef04?utm_campaign=1066&utm_source=git)** | Redmond, WA, United States | On Site | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
