@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Seven Research](https://sevenresearch.com)** | **[Quantitative Researcher - Summer Intern](https://jobright.ai/jobs/info/6a4572614f64ba41dcb4d64a?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 17 |
 | **[Ededge Learning](https://www.linkedin.com/company/107043449)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b2389fd426e3652083213f5?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 16 |
 | **[Jacobs](http://www.jacobs.com)** | **[Data Science Internship](https://jobright.ai/jobs/info/6b238178e1324869ae9fa431?utm_campaign=1066&utm_source=git)** | United States | Hybrid | Dec 16 |
 | **[Waymo](https://waymo.com)** | **[2027 Summer Intern, PhD, Data Science](https://jobright.ai/jobs/info/6ab2fdd38254c44790e5898d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 16 |
@@ -98,7 +99,7 @@ For a complete list, click the following sortable link below:
 | **[Metropolitan Family Services](https://www.metrofamily.org)** | **[Business Intelligence Intern - Information Systems Department](https://jobright.ai/jobs/info/6b05ff1171c8f4e3660eaa3c?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 16 |
 | **[Areté](https://arete.com/)** | **[Scientific Computing Intern](https://jobright.ai/jobs/info/6abfea8a372c01f6cd7297ee?utm_campaign=1066&utm_source=git)** | Northridge, CA, United States | On Site | Dec 16 |
 | **[Bloomberg Industry Group](https://www.bloombergindustry.com/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b22cd38714c4b0694cee74f?utm_campaign=1066&utm_source=git)** | Arlington, VA, United States | On Site | Dec 16 |
-| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b204304e336e7f922a2c1f0?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 16 |
+| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b20453a22255db1d5b2aada?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 16 |
 | **[Sandhills Global](https://www.sandhills.com/)** | **[Data Scientist Intern - In Office, Lincoln, NE only](https://jobright.ai/jobs/info/68ca54fd46caff4db51fd9ca?utm_campaign=1066&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 16 |
 | **[Leidos](https://www.leidos.com)** | **[Metrics Analyst](https://jobright.ai/jobs/info/6b183254a9b2dca430af0202?utm_campaign=1066&utm_source=git)** | Virginia, United States | Hybrid | Dec 16 |
 | **[CN](http://www.cn.ca)** | **[Intern Environmental Data Analytics and Dashboards - Indigenous](https://jobright.ai/jobs/info/6b22ca4b93b485be54340e38?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 16 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Cadence](https://www.cadence.com)** | **[CST Intern - Data Center GTM Intern](https://jobright.ai/jobs/info/6ae904a4fb2cd420ace6b43d?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 15 |
 | **[Baxter International Inc.](http://www.baxter.com)** | **[Intern - Commercial Analytics](https://jobright.ai/jobs/info/6b201e375db7d5b78193a8fd?utm_campaign=1066&utm_source=git)** | Deerfield, IL, United States | On Site | Dec 15 |
 | **[SAP](https://www.sap.com)** | **[SAP Concur iXp Intern - Data Strategy](https://jobright.ai/jobs/info/6b215e3e3313803f2057c491?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | Hybrid | Dec 15 |
-| **[Constellation](https://www.constellationenergy.com)** | **[2027 PowerFolio Data Analyst Intern - Houston Office](https://jobright.ai/jobs/info/6b045a20526905eb2bcf63d4?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
