@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[WPS—A health solutions company](https://www.wpshealthsolutions.com/)** | **[Data & AI Governance Analyst Intern- Summer 2027](https://jobright.ai/jobs/info/6b23170f714c4b0694cf1f32?utm_campaign=1066&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 16 |
 | **[IMC Trading](https://www.imc.com/us/imc-investments/)** | **[Research Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6aeb8a8665311d97105b9b18?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 16 |
 | **[Barracuda](http://www.barracuda.com/netcontinuum)** | **[Finance Data Analyst Intern](https://jobright.ai/jobs/info/6b230b69d650a1260a42a0c8?utm_campaign=1066&utm_source=git)** | Campbell, California, United States | Hybrid | Dec 16 |
 | **[Boston Scientific](http://www.bostonscientific.com)** | **[Urology Biostatistics Intern](https://jobright.ai/jobs/info/6b231271d650a1260a42a5b2?utm_campaign=1066&utm_source=git)** | Maple Grove, MN, United States | Remote | Dec 16 |
@@ -75,9 +76,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[FamilySearch Image & Metadata Full-Time Intern - Russian/Ukrainian](https://jobright.ai/jobs/info/6b231b9693b485be54344aaf?utm_campaign=1066&utm_source=git)** | Lehi, UT, United States | Hybrid | Dec 16 |
 | **[Old Republic Surety Company](http://orsurety.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b230b03714c4b0694cf1583?utm_campaign=1066&utm_source=git)** | Brookfield, WI, United States | On Site | Dec 16 |
 | **[RLI Insurance Company](http://www.rlicorp.com/)** | **[Data Scientist Intern - Peoria, IL (Summer 2027)](https://jobright.ai/jobs/info/6b231e59665b591caac4035d?utm_campaign=1066&utm_source=git)** | Peoria, IL, United States | On Site | Dec 16 |
-| **[WPS—A health solutions company](https://www.wpshealthsolutions.com/)** | **[Data & AI Governance Analyst Intern- Summer 2027](https://jobright.ai/jobs/info/6b23170f714c4b0694cf1f32?utm_campaign=1066&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 16 |
 | **[Red Bull New York](http://www.newyorkredbulls.com)** | **[2027 Internship, Summer - Data Analytics & CRM](https://jobright.ai/jobs/info/6b231619a6f00505d4e65e57?utm_campaign=1066&utm_source=git)** | Harrison, NJ, United States | Remote | Dec 16 |
-| **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Data Scientist - Paid Intern](https://jobright.ai/jobs/info/6b22dcf5714c4b0694cefcbb?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 16 |
+| **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Data Scientist - Paid Intern](https://jobright.ai/jobs/info/6b22dce1d650a1260a4286bf?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 16 |
 | **[Roche](http://www.roche.com)** | **[Intern](https://jobright.ai/jobs/info/6b22e140a6f00505d4e63f05?utm_campaign=1066&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 16 |
 | **[Genentech](http://gene.com)** | **[2027 Summer Intern - Data and Digital Catalysts](https://jobright.ai/jobs/info/6b23024d93b485be54343b3d?utm_campaign=1066&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 16 |
 | **[Camping World](https://investor.campingworld.com)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b1f2152be37db81c2bcbc03?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 16 |
