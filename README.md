@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Jacobs](http://www.jacobs.com)** | **[Data Science Internship](https://jobright.ai/jobs/info/6b238178e1324869ae9fa431?utm_campaign=1066&utm_source=git)** | United States | Hybrid | Dec 16 |
+| **[Panasonic North America](https://www.na.panasonic.com/)** | **[Data Analytics, Cloud Applications, and AI Intern](https://jobright.ai/jobs/info/6b2376ee4f423626a8649699?utm_campaign=1066&utm_source=git)** | Newark, NJ, United States | On Site | Dec 16 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[FamilySearch Image & Metadata Full-Time Intern - Russian/Ukrainian](https://jobright.ai/jobs/info/6b231b9693b485be54344aaf?utm_campaign=1066&utm_source=git)** | Lehi, UT, United States | Hybrid | Dec 16 |
 | ↳ | **[FamilySearch Image & Metadata Full-Time Intern - Spanish](https://jobright.ai/jobs/info/6b231b99665b591caac40212?utm_campaign=1066&utm_source=git)** | Lehi, UT, United States | Hybrid | Dec 16 |
 | ↳ | **[Paid Data Analytics Intern - Meetinghouse Facilities](https://jobright.ai/jobs/info/6b23297b714c4b0694cf27b4?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 16 |
@@ -71,7 +73,6 @@ For a complete list, click the following sortable link below:
 | **[ARC Resources Ltd.](https://www.arcresources.com)** | **[Enablement and Reporting Summer Student Job Details / ARC Resources Ltd.](https://jobright.ai/jobs/info/6ab55997d85922de20ce0ab1?utm_campaign=1066&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 16 |
 | **[Slack](http://www.slack.com)** | **[Summer 2027 Intern - Slack Research, PhD](https://jobright.ai/jobs/info/6b22faf21088b4cc18e46221?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 16 |
 | **[Amazon](https://amazon.com)** | **[Data Scientist](https://jobright.ai/jobs/info/6b23287fd650a1260a42b2c0?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 16 |
-| **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b2322241088b4cc18e4777a?utm_campaign=1066&utm_source=git)** | Salt Lake City metropolitan area, United States | Hybrid | Dec 16 |
 | **[Panasonic Appliances Refrigeration Systems de México S. A. de C. V.](https://www.hussmann.com/en)** | **[Data Analytics, Cloud Applications, and AI Intern](https://jobright.ai/jobs/info/6b2320b7714c4b0694cf2467?utm_campaign=1066&utm_source=git)** | Newark, NJ, United States | Remote | Dec 16 |
 | **[Utah Transit Authority](http://www.rideuta.com/)** | **[Data Reporting and Analytics Intern](https://jobright.ai/jobs/info/6b22e435d650a1260a428b74?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 16 |
 | **[Panasonic Energy Corporation of North America](https://na.panasonic.com/panasonic-energy)** | **[Data Analytics, Cloud Applications, and AI Intern](https://jobright.ai/jobs/info/6b232070d650a1260a42afb1?utm_campaign=1066&utm_source=git)** | Newark, NJ, United States | On Site | Dec 16 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[SAP](https://www.sap.com)** | **[SAP Concur iXp Intern - Data Strategy](https://jobright.ai/jobs/info/6b215e3e3313803f2057c491?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | Hybrid | Dec 15 |
 | **[Constellation](https://www.constellationenergy.com)** | **[2027 PowerFolio Data Analyst Intern - Houston Office](https://jobright.ai/jobs/info/6b045a20526905eb2bcf63d4?utm_campaign=1066&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 15 |
 | ↳ | **[2027 Summer PMO/Data Analyst Intern (Chicago, IL)](https://jobright.ai/jobs/info/6aa8239a3a9f0a4fe6f17767?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 15 |
-| **[Tinder](http://www.tinder.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6aedf448bd2f33eea72d559b?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
