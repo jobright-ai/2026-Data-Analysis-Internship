@@ -57,12 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[SageSure](https://www.sagesure.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b11c97effcc4a68edc526bb?utm_campaign=1066&utm_source=git)** | Cheshire, CT, United States | On Site | Dec 18 |
+| **[Corsair](http://www.corsair.com)** | **[FP&A Data Scientist Intern](https://jobright.ai/jobs/info/6b24ef7614df4cb6e63c1e61?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| ↳ | **[FP&A Data Scientist Intern](https://jobright.ai/jobs/info/6b24ef7a9fd720ee2277afa1?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| ↳ | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b247d04155d4348d2e2f3a9?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| ↳ | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b24ef7ec828c070f4aa164f?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
 | **[Genmab](https://www.genmab.com)** | **[Clinical Biomarker Data Analytics Intern](https://jobright.ai/jobs/info/6b249c4de1324869aea00d1b?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 17 |
 | ↳ | **[Translational Data Science Intern - Radiomics and Digital Pathology](https://jobright.ai/jobs/info/6b249c4be1324869aea00d1a?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 17 |
 | **[Prosper Global](https://www.prosperglobal.org)** | **[Geospatial Analytics & Mapping Intern (US-Based Applicants ONLY)](https://jobright.ai/jobs/info/6b2494b7155d4348d2e2fc14?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 17 |
 | ↳ | **[Geospatial Analytics & Mapping Intern (US-Based Applicants ONLY)](https://jobright.ai/jobs/info/6b2495ae426e3652083278c3?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 17 |
 | **[Knights of Columbus](http://www.kofc.org)** | **[Data, Analytics & AI Intern](https://jobright.ai/jobs/info/6b2482b4426e3652083273be?utm_campaign=1066&utm_source=git)** | New Haven, Connecticut, United States | On Site | Dec 17 |
-| **[Corsair](http://www.corsair.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b247d04155d4348d2e2f3a9?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 17 |
 | **[Barracuda](http://www.barracuda.com/netcontinuum)** | **[Finance Data Analyst Intern](https://jobright.ai/jobs/info/6b230b69d650a1260a42a0c8?utm_campaign=1066&utm_source=git)** | Campbell, California, United States | Hybrid | Dec 17 |
 | **[Netflix](https://www.netflix.com)** | **[Video Algorithms & Media Systems Intern, Spring/Summer 2027](https://jobright.ai/jobs/info/6b24839e79cb96bfd8bf3afb?utm_campaign=1066&utm_source=git)** | Los Gatos, CA, United States | On Site | Dec 17 |
 | **[Kontoor Brands, Inc.](https://www.kontoorbrands.com/)** | **[Summer Intern - SIOP Analytics](https://jobright.ai/jobs/info/6b24283979cb96bfd8bf0d31?utm_campaign=1066&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 17 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Genentech](http://gene.com)** | **[2027 Summer Intern - Data and Digital Catalysts](https://jobright.ai/jobs/info/6b23024d93b485be54343b3d?utm_campaign=1066&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 16 |
 | **[Camping World](https://investor.campingworld.com)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b1f2152be37db81c2bcbc03?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 16 |
 | **[Alexion Pharmaceuticals, Inc.](https://alexion.com)** | **[Summer 2027 Statistical Programming Intern](https://jobright.ai/jobs/info/6b23100fa6f00505d4e658c2?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 16 |
-| **[Salesforce](https://www.salesforce.com)** | **[Summer 2027 Intern - Slack Research, PhD](https://jobright.ai/jobs/info/6b230a37a6f00505d4e65526?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 16 |
-| **[Atlassian](https://www.atlassian.com)** | **[Financial Data Analyst Intern, 2027 Summer U.S.](https://jobright.ai/jobs/info/6b2306a81088b4cc18e466c3?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 16 |
-| **[FanDuel](http://www.fanduel.com)** | **[Canada Research & Insights Co-Op - Winter/Summer 2027](https://jobright.ai/jobs/info/6b22fae2714c4b0694cf0f02?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 16 |
-| **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Data Analytics & Digital Products](https://jobright.ai/jobs/info/6b22e059d650a1260a42895d?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
