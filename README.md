@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Barracuda](http://www.barracuda.com/netcontinuum)** | **[Finance Data Analyst Intern](https://jobright.ai/jobs/info/6b230b69d650a1260a42a0c8?utm_campaign=1066&utm_source=git)** | Campbell, California, United States | Hybrid | Dec 17 |
 | **[Corsair](http://www.corsair.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b247d04155d4348d2e2f3a9?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 17 |
+| **[Barracuda](http://www.barracuda.com/netcontinuum)** | **[Finance Data Analyst Intern](https://jobright.ai/jobs/info/6b230b69d650a1260a42a0c8?utm_campaign=1066&utm_source=git)** | Campbell, California, United States | Hybrid | Dec 17 |
 | **[World Education Services](http://www.wes.org/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b248845e1324869aea00904?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 17 |
 | **[Netflix](https://www.netflix.com)** | **[Video Algorithms & Media Systems Intern, Spring/Summer 2027](https://jobright.ai/jobs/info/6b24839e79cb96bfd8bf3afb?utm_campaign=1066&utm_source=git)** | Los Gatos, CA, United States | On Site | Dec 17 |
 | **[Knights of Columbus](http://www.kofc.org)** | **[Data, Analytics & AI Intern](https://jobright.ai/jobs/info/6b2482b4426e3652083273be?utm_campaign=1066&utm_source=git)** | New Haven, Connecticut, United States | On Site | Dec 17 |
@@ -121,7 +121,7 @@ For a complete list, click the following sortable link below:
 | **[Panasonic North America](https://www.na.panasonic.com/)** | **[Data Analytics, Cloud Applications, and AI Intern](https://jobright.ai/jobs/info/6b2376ee4f423626a8649699?utm_campaign=1066&utm_source=git)** | Newark, NJ, United States | On Site | Dec 16 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[FamilySearch Image & Metadata Full-Time Intern - Russian/Ukrainian](https://jobright.ai/jobs/info/6b231b9693b485be54344aaf?utm_campaign=1066&utm_source=git)** | Lehi, UT, United States | Hybrid | Dec 16 |
 | ↳ | **[FamilySearch Image & Metadata Full-Time Intern - Spanish](https://jobright.ai/jobs/info/6b231b99665b591caac40212?utm_campaign=1066&utm_source=git)** | Lehi, UT, United States | Hybrid | Dec 16 |
-| ↳ | **[Paid Data Analytics Intern - Meetinghouse Facilities](https://jobright.ai/jobs/info/6b2327b5665b591caac406cc?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 16 |
+| ↳ | **[Paid Data Analytics Intern - Meetinghouse Facilities](https://jobright.ai/jobs/info/6b23297b714c4b0694cf27b4?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 16 |
 | **[Acadia Insurance (a Berkley Company)](https://www.acadiainsurance.com/)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b10bfcc3cc7346fb0b29a2a?utm_campaign=1066&utm_source=git)** | Chesterfield, MO, United States | On Site | Dec 16 |
 | **[State of South Dakota](https://dss.sd.gov)** | **[Intern - Informatics (Summer)](https://jobright.ai/jobs/info/6b22c486a6f00505d4e6220b?utm_campaign=1066&utm_source=git)** | Pierre, SD, United States | On Site | Dec 16 |
 | **[Instacart](https://www.instacart.com)** | **[Data Science PhD Intern](https://jobright.ai/jobs/info/6b231d8b665b591caac40304?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 16 |
@@ -135,6 +135,8 @@ For a complete list, click the following sortable link below:
 | **[Moody's Analytics](https://www.moodys.com)** | **[Data Services & Economics Summer Intern](https://jobright.ai/jobs/info/6b24119dd32cd76f641e59b1?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 16 |
 | **[Kenworth Truck Co.](http://www.kenworth.com/)** | **[Data Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6b24113079cb96bfd8beff6f?utm_campaign=1066&utm_source=git)** | McKinney, TX, United States | On Site | Dec 16 |
 | **[Humana](http://www.humana.com)** | **[Supply Chain & Business Intelligence Intern - Summer 2027](https://jobright.ai/jobs/info/6b241107155d4348d2e2bb2c?utm_campaign=1066&utm_source=git)** | Ohio, United States | Remote | Dec 16 |
+| **[Genmab](https://www.genmab.com)** | **[Clinical Biomarker Data Analytics Intern](https://jobright.ai/jobs/info/6b249c4de1324869aea00d1b?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 16 |
+| ↳ | **[Translational Data Science Intern - Radiomics and Digital Pathology](https://jobright.ai/jobs/info/6b249c4be1324869aea00d1a?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 16 |
 | **[Corbion](https://www.corbion.com/Products/Food-products/Emulsifiers)** | **[Data Lab Intern](https://jobright.ai/jobs/info/6b244bd34f423626a864e28d?utm_campaign=1066&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 16 |
 | **[Panasonic Appliances Refrigeration Systems de México S. A. de C. V.](https://www.hussmann.com/en)** | **[Data Analytics, Cloud Applications, and AI Intern](https://jobright.ai/jobs/info/6b2320b7714c4b0694cf2467?utm_campaign=1066&utm_source=git)** | Newark, NJ, United States | Remote | Dec 16 |
 | **[Utah Transit Authority](http://www.rideuta.com/)** | **[Data Reporting and Analytics Intern](https://jobright.ai/jobs/info/6b22e435d650a1260a428b74?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 16 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Data Analytics & Digital Products](https://jobright.ai/jobs/info/6b22e059d650a1260a42895d?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[Metropolitan Family Services](https://www.metrofamily.org)** | **[Business Intelligence Intern - Information Systems Department](https://jobright.ai/jobs/info/6b05ff1171c8f4e3660eaa3c?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 16 |
 | **[Areté](https://arete.com/)** | **[Scientific Computing Intern](https://jobright.ai/jobs/info/6abfea8a372c01f6cd7297ee?utm_campaign=1066&utm_source=git)** | Northridge, CA, United States | On Site | Dec 16 |
-| **[Catalent](https://www.catalent.com)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b204304e336e7f922a2c1f0?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 16 |
-| **[Sandhills Global](https://www.sandhills.com/)** | **[Data Scientist Intern - In Office, Lincoln, NE only](https://jobright.ai/jobs/info/68ca54fd46caff4db51fd9ca?utm_campaign=1066&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
