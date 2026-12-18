@@ -57,10 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Economic Research, Internship – Summer 2027](https://jobright.ai/jobs/info/6aee8c77e0c9de7b05f8fa9a?utm_campaign=1066&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 18 |
+| **[TRC Companies, Inc.](https://www.trccompanies.com/)** | **[Data Science Intern](https://jobright.ai/jobs/info/6ad5c564b0d1ea25e9f796e7?utm_campaign=1066&utm_source=git)** | Exton, PA, United States | On Site | Dec 18 |
+| **[Corsair](http://www.corsair.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b247d04155d4348d2e2f3a9?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| **[Intuitive](https://www.intuitive.com/)** | **[HEOR Intern](https://jobright.ai/jobs/info/6b08668d03dd5bd15ba4746c?utm_campaign=1066&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 18 |
+| **[Susquehanna International Group](https://www.sig.com)** | **[Quantitative Research Internship - PhD: Summer 2027](https://jobright.ai/jobs/info/6b0804460bd5d5fe945f31c9?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[SageSure](https://www.sagesure.com)** | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b11c97effcc4a68edc526bb?utm_campaign=1066&utm_source=git)** | Cheshire, CT, United States | On Site | Dec 18 |
 | **[Corsair](http://www.corsair.com)** | **[FP&A Data Scientist Intern](https://jobright.ai/jobs/info/6b24ef7614df4cb6e63c1e61?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
 | ↳ | **[FP&A Data Scientist Intern](https://jobright.ai/jobs/info/6b24ef7a9fd720ee2277afa1?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
-| ↳ | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b247d04155d4348d2e2f3a9?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
 | ↳ | **[Data Scientist Intern](https://jobright.ai/jobs/info/6b24ef7ec828c070f4aa164f?utm_campaign=1066&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
 | **[Genmab](https://www.genmab.com)** | **[Clinical Biomarker Data Analytics Intern](https://jobright.ai/jobs/info/6b249c4de1324869aea00d1b?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 17 |
 | ↳ | **[Translational Data Science Intern - Radiomics and Digital Pathology](https://jobright.ai/jobs/info/6b249c4be1324869aea00d1a?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 17 |
@@ -89,6 +93,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Research Internship (PAID): Building a Climate-Related Financial Risk Dashboard](https://jobright.ai/jobs/info/6b24309be1324869ae9fdded?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
 | ↳ | **[Summer Research Internship (PAID): International Industrial Data Analysis](https://jobright.ai/jobs/info/6b243076e1324869ae9fddd4?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
 | **[Complex NTWRK](https://www.complex.com)** | **[Social Media Analytics Intern 2027 - College Credit](https://jobright.ai/jobs/info/6b11b212ffcc4a68edc51955?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 17 |
+| **[Hill's Pet Nutrition](https://www.hillspet.com)** | **[CX Measurement Analyst Intern](https://jobright.ai/jobs/info/6ab3ecdfd2f5fbd604be053c?utm_campaign=1066&utm_source=git)** | Overland Park, KS, United States | Hybrid | Dec 17 |
 | **[Progress Rail, A Caterpillar Company](http://www.progressrail.com/)** | **[Summer 2027 Reliability Analyst Intern](https://jobright.ai/jobs/info/6b242571e1324869ae9fd617?utm_campaign=1066&utm_source=git)** | LaGrange, IL, United States | On Site | Dec 17 |
 | **[StataCorp LLC](http://stata.com)** | **[2027 Statistics Summer Intern](https://jobright.ai/jobs/info/6b240a56426e3652083232a4?utm_campaign=1066&utm_source=git)** | College Station, TX, United States | On Site | Dec 17 |
 | ↳ | **[2027 Econometrics Summer Intern](https://jobright.ai/jobs/info/6b240a4e426e36520832329a?utm_campaign=1066&utm_source=git)** | College Station, TX, United States | On Site | Dec 17 |
@@ -152,9 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Old Republic Surety Company](http://orsurety.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b230b03714c4b0694cf1583?utm_campaign=1066&utm_source=git)** | Brookfield, WI, United States | On Site | Dec 16 |
 | **[RLI Insurance Company](http://www.rlicorp.com/)** | **[Data Scientist Intern - Peoria, IL (Summer 2027)](https://jobright.ai/jobs/info/6b231e59665b591caac4035d?utm_campaign=1066&utm_source=git)** | Peoria, IL, United States | On Site | Dec 16 |
 | **[Red Bull New York](http://www.newyorkredbulls.com)** | **[2027 Internship, Summer - Data Analytics & CRM](https://jobright.ai/jobs/info/6b231619a6f00505d4e65e57?utm_campaign=1066&utm_source=git)** | Harrison, NJ, United States | Remote | Dec 16 |
-| **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Data Scientist - Paid Intern](https://jobright.ai/jobs/info/6b22dce1d650a1260a4286bf?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 16 |
-| **[Roche](http://www.roche.com)** | **[Intern](https://jobright.ai/jobs/info/6b22e140a6f00505d4e63f05?utm_campaign=1066&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 16 |
-| **[Genentech](http://gene.com)** | **[2027 Summer Intern - Data and Digital Catalysts](https://jobright.ai/jobs/info/6b23024d93b485be54343b3d?utm_campaign=1066&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 16 |
-| **[Camping World](https://investor.campingworld.com)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b1f2152be37db81c2bcbc03?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 16 |
-| **[Alexion Pharmaceuticals, Inc.](https://alexion.com)** | **[Summer 2027 Statistical Programming Intern](https://jobright.ai/jobs/info/6b23100fa6f00505d4e658c2?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
