@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Galaxy](https://www.galaxy.com)** | **[2027 Research Intern - NYC](https://jobright.ai/jobs/info/6b0f309631395938f8c3ec79?utm_campaign=1066&utm_source=git)** | New York City, NY, United States | On Site | Dec 19 |
 | **[Celestica](https://www.celestica.com)** | **[Student Intern, Commodity Management Associate](https://jobright.ai/jobs/info/6b0e1cf53b4fc075c775cd9d?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 19 |
 | **[Santander](https://www.santander.com)** | **[2027 Data & Analytics Summer Intern](https://jobright.ai/jobs/info/6b25bdb1b389ac6326ac373c?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 19 |
 | **[General Motors](https://www.gm.com)** | **[2027 Summer Intern,  Data Scaling, Embodied AI (Masters)](https://jobright.ai/jobs/info/6ad14671ae21edea94fd5047?utm_campaign=1066&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 19 |
@@ -87,9 +88,9 @@ For a complete list, click the following sortable link below:
 | **[Valley Bank](https://www.valley.com)** | **[Intern - Consumer Data Analytics](https://jobright.ai/jobs/info/6b258223b389ac6326ac17f1?utm_campaign=1066&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 | **[Biogen](https://www.biogen.com/en_us/home.html)** | **[Intern, Real World Data Analytics](https://jobright.ai/jobs/info/6b2570286b78cb6383705203?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 18 |
 | **[PDT Partners](https://www.pdtpartners.com/)** | **[Summer 2027 Quantitative Research Intern - PhD/Postdoctoral](https://jobright.ai/jobs/info/6ac6a8fa064da25272e1bad7?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
-| **[Google](https://www.google.com)** | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 18 |
+| **[Google](https://www.google.com)** | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a9fc7d668f82b403673dbeb?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 18 |
 | ↳ | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c016625fc4e7ae3db6b5f?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 18 |
-| ↳ | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a9fc7d668f82b403673dbeb?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 18 |
+| ↳ | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 18 |
 | **[Alexion Pharmaceuticals, Inc.](https://alexion.com)** | **[Analytical Bioinformatic Intern](https://jobright.ai/jobs/info/6b2591a68adab3bec560a577?utm_campaign=1066&utm_source=git)** | Gaithersburg, MD, United States | On Site | Dec 18 |
 | ↳ | **[Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level](https://jobright.ai/jobs/info/6b2591a48adab3bec560a56f?utm_campaign=1066&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 18 |
 | **[The Home Depot](https://www.homedepot.com)** | **[2027 Summer Internship - Data Science & Analytics](https://jobright.ai/jobs/info/6b258005095adb9185285909?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 18 |
@@ -101,7 +102,7 @@ For a complete list, click the following sortable link below:
 | **[Nixtla](https://www.nixtla.io/)** | **[Research Scientist, Tabular Foundation Models](https://jobright.ai/jobs/info/6b255b9914df4cb6e63c38a8?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 18 |
 | **[Waymo](https://waymo.com)** | **[2027 Summer Intern, PhD, Data Science](https://jobright.ai/jobs/info/6ab2fdd38254c44790e5898d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 18 |
 | **[Demonware](http://www.demonware.net)** | **[2027 Summer Co-Ops - Data Analytics - Demonware (Vancouver)](https://jobright.ai/jobs/info/6b2563588c05d77f412646d8?utm_campaign=1066&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 18 |
-| **[Signet Jewelers](http://www.signetjewelers.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6aea53c0440b469a1c0ad000?utm_campaign=1066&utm_source=git)** | Akron, OH, United States | Hybrid | Dec 18 |
+| **[Signet Jewelers](http://www.signetjewelers.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6aea53be440b469a1c0acfff?utm_campaign=1066&utm_source=git)** | Akron, OH, United States | Hybrid | Dec 18 |
 | **[Give and Go Prepared Foods](http://www.giveandgo.com/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b11994fa7230599b17d93e8?utm_campaign=1066&utm_source=git)** | Etobicoke, ON, Canada | On Site | Dec 18 |
 | **[SciTec](https://scitec.com)** | **[DoD Skillbridge Internship for Transitioning Military Service Members](https://jobright.ai/jobs/info/69600b287ebc25398eb5f41f?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | On Site | Dec 18 |
 | **[Zekelman Industries](http://www.zekelman.com)** | **[Intern, Business Intelligence](https://jobright.ai/jobs/info/6ab4639555e9168cf5ea63ba?utm_campaign=1066&utm_source=git)** | Troy, MI, United States | On Site | Dec 18 |
@@ -119,7 +120,7 @@ For a complete list, click the following sortable link below:
 | **[Genuine Parts Company](http://genpt.com)** | **[Enterprise Intelligence Intern](https://jobright.ai/jobs/info/6a974552246d697dcee04983?utm_campaign=1066&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 18 |
 | **[Genmab](https://www.genmab.com)** | **[Translational Data Science Intern - Radiomics and Digital Pathology](https://jobright.ai/jobs/info/6b249c4be1324869aea00d1a?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 18 |
 | ↳ | **[Clinical Biomarker Data Analytics Intern](https://jobright.ai/jobs/info/6b249c4de1324869aea00d1b?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 18 |
-| **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Summer '27 Intern - Business Insights](https://jobright.ai/jobs/info/6aed0e7d465e3d2371384340?utm_campaign=1066&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
+| **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Summer '27 Intern - Business Insights](https://jobright.ai/jobs/info/6aed0e73a9ea762a040949c1?utm_campaign=1066&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | **[H.B. Fuller](http://www.hbfuller.com)** | **[Demand Planning Intern](https://jobright.ai/jobs/info/6b23112693b485be543442e0?utm_campaign=1066&utm_source=git)** | St. Paul, MN, United States | On Site | Dec 18 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Information Systems, IT, Data Science Intern - Summer 2027](https://jobright.ai/jobs/info/6a95e9704c22023a07936ddf?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 18 |
 | ↳ | **[Information Systems, IT, Data Science Intern - Summer 2027](https://jobright.ai/jobs/info/6afda979806cd61967ea4b78?utm_campaign=1066&utm_source=git)** | United States | On Site | Dec 18 |
@@ -153,8 +154,7 @@ For a complete list, click the following sortable link below:
 | **[Envita Solutions](https://www.envitainc.com)** | **[Data Analyst Operations Intern](https://jobright.ai/jobs/info/6b25693a14df4cb6e63c41e1?utm_campaign=1066&utm_source=git)** | United States | Hybrid | Dec 17 |
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Analytical Bioinformatic Intern](https://jobright.ai/jobs/info/6b25b72c095adb918528779a?utm_campaign=1066&utm_source=git)** | Gaithersburg, MD, United States | On Site | Dec 17 |
 | ↳ | **[Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level](https://jobright.ai/jobs/info/6b2582fab389ac6326ac1871?utm_campaign=1066&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 17 |
-| **[American Family Insurance](http://www.amfam.com)** | **[Enterprise Data Intern](https://jobright.ai/jobs/info/6b25b0c4095adb9185287179?utm_campaign=1066&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 17 |
-| ↳ | **[Enterprise Data Intern](https://jobright.ai/jobs/info/6b25a5058adab3bec560b0d1?utm_campaign=1066&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 17 |
+| **[American Family Insurance](http://www.amfam.com)** | **[Enterprise Data Intern](https://jobright.ai/jobs/info/6b25a5058adab3bec560b0d1?utm_campaign=1066&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 17 |
+| ↳ | **[Enterprise Data Intern](https://jobright.ai/jobs/info/6b25b0c4095adb9185287179?utm_campaign=1066&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 17 |
 | **[HCA Healthcare](https://hcahealthcare.com/)** | **[Technical Analyst Intern](https://jobright.ai/jobs/info/6b24121e79cb96bfd8bf010e?utm_campaign=1066&utm_source=git)** | Largo, FL, United States | On Site | Dec 17 |
-| **[Schonfeld](http://www.schonfeld.com/)** | **[2027 Quantitative Research Intern](https://jobright.ai/jobs/info/6b244c1579cb96bfd8bf2218?utm_campaign=1066&utm_source=git)** | Greenwich, CT, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
