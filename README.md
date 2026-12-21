@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Vertiv](https://www.Vertiv.com)** | **[Sales Data Analytics Intern (Summer 2027)](https://jobright.ai/jobs/info/6a7e0ffbb56bea5779c03686?utm_campaign=1066&utm_source=git)** | Westerville, OH, United States | On Site | Dec 21 |
+| **[Vertiv](https://www.Vertiv.com)** | **[Sales Data Analytics Intern (Summer 2027)](https://jobright.ai/jobs/info/6a7e0fe0b56bea5779c03663?utm_campaign=1066&utm_source=git)** | Westerville, OH, United States | On Site | Dec 21 |
 | **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Data Management & Reporting Intern](https://jobright.ai/jobs/info/6ab425eb0e0ae54eeea46e67?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
 | ↳ | **[Data Management & Reporting Intern](https://jobright.ai/jobs/info/6a9741d2d13b4819f39e0372?utm_campaign=1066&utm_source=git)** | Boise, ID, United States | On Site | Dec 21 |
 | **[Take-Two Interactive](http://www.take2games.com)** | **[Data Intelligence Analyst Intern](https://jobright.ai/jobs/info/6b28c5248adab3bec5612a17?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 20 |
@@ -120,9 +120,9 @@ For a complete list, click the following sortable link below:
 | **[Valley Bank](https://www.valley.com)** | **[Intern - Consumer Data Analytics](https://jobright.ai/jobs/info/6b258223b389ac6326ac17f1?utm_campaign=1066&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 | **[Biogen](https://www.biogen.com/en_us/home.html)** | **[Intern, Real World Data Analytics](https://jobright.ai/jobs/info/6b2570286b78cb6383705203?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 18 |
 | **[PDT Partners](https://www.pdtpartners.com/)** | **[Summer 2027 Quantitative Research Intern - PhD/Postdoctoral](https://jobright.ai/jobs/info/6ac6a8fa064da25272e1bad7?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
-| **[Google](https://www.google.com)** | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a9fc7d668f82b403673dbeb?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 18 |
+| **[Google](https://www.google.com)** | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 18 |
+| ↳ | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a9fc7d668f82b403673dbeb?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 18 |
 | ↳ | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c016625fc4e7ae3db6b5f?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 18 |
-| ↳ | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 18 |
 | **[Alexion Pharmaceuticals, Inc.](https://alexion.com)** | **[Analytical Bioinformatic Intern](https://jobright.ai/jobs/info/6b2591a68adab3bec560a577?utm_campaign=1066&utm_source=git)** | Gaithersburg, MD, United States | On Site | Dec 18 |
 | ↳ | **[Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level](https://jobright.ai/jobs/info/6b2591a48adab3bec560a56f?utm_campaign=1066&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 18 |
 | **[The Home Depot](https://www.homedepot.com)** | **[2027 Summer Internship - Data Science & Analytics](https://jobright.ai/jobs/info/6b258005095adb9185285909?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 18 |
@@ -148,8 +148,8 @@ For a complete list, click the following sortable link below:
 | **[Colgate-Palmolive](http://colgatepalmolive.com)** | **[Data Analyst & Visualization Intern](https://jobright.ai/jobs/info/6b1c16984818b9566e318584?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 18 |
 | **[Point72](https://www.point72.com)** | **[Summer 2027 Quantitative Research Internship](https://jobright.ai/jobs/info/6a51f30a78e364789ca5ed0f?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[Genuine Parts Company](http://genpt.com)** | **[Enterprise Intelligence Intern](https://jobright.ai/jobs/info/6a974552246d697dcee04983?utm_campaign=1066&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 18 |
-| **[Genmab](https://www.genmab.com)** | **[Clinical Biomarker Data Analytics Intern](https://jobright.ai/jobs/info/6b249c4de1324869aea00d1b?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 18 |
-| ↳ | **[Translational Data Science Intern - Radiomics and Digital Pathology](https://jobright.ai/jobs/info/6b249c4be1324869aea00d1a?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 18 |
+| **[Genmab](https://www.genmab.com)** | **[Translational Data Science Intern - Radiomics and Digital Pathology](https://jobright.ai/jobs/info/6b249c4be1324869aea00d1a?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 18 |
+| ↳ | **[Clinical Biomarker Data Analytics Intern](https://jobright.ai/jobs/info/6b249c4de1324869aea00d1b?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 18 |
 | **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Summer '27 Intern - Business Insights](https://jobright.ai/jobs/info/6aed0e7d465e3d2371384340?utm_campaign=1066&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | **[H.B. Fuller](http://www.hbfuller.com)** | **[Demand Planning Intern](https://jobright.ai/jobs/info/6b23112693b485be543442e0?utm_campaign=1066&utm_source=git)** | St. Paul, MN, United States | On Site | Dec 18 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Information Systems, IT, Data Science Intern - Summer 2027](https://jobright.ai/jobs/info/6afda979806cd61967ea4b78?utm_campaign=1066&utm_source=git)** | United States | On Site | Dec 18 |
