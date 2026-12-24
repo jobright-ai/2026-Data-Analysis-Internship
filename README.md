@@ -57,7 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Ipsos in US](http://ipsos-na.com)** | **[Research Analyst CO OP, Channel Performance](https://jobright.ai/jobs/info/6b2d3226c470f06583e481e6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
+| **[Wayve](https://wayve.ai)** | **[Intern, FORGE](https://jobright.ai/jobs/info/6b1024f46aaa284d4e1fed1a?utm_campaign=1066&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 24 |
 | **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Trade Promotion Management Business and Data Analyst](https://jobright.ai/jobs/info/6af4a4169144106c56a200ae?utm_campaign=1066&utm_source=git)** | Georgetown, ON, Canada | Hybrid | Dec 24 |
+| **[Moderna](http://www.modernatx.com)** | **[Intern, Infectious Disease Epidemiology](https://jobright.ai/jobs/info/6abbe393d6acfd3dd29fa571?utm_campaign=1066&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 24 |
 | **[RELEX Solutions](http://www.relexsolutions.com)** | **[Technical Analyst Intern](https://jobright.ai/jobs/info/6b1045b29889c88010517b5d?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 24 |
 | **[Tapestry](http://www.tapestry.com/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b10bd24a82eed946e8755c9?utm_campaign=1066&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 24 |
 | **[Willis Re](http://www.willisre.com)** | **[Intern - Catastrophe Analytics & Advisory](https://jobright.ai/jobs/info/6b2d10881ed0bb053507001a?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 24 |
@@ -124,7 +127,7 @@ For a complete list, click the following sortable link below:
 | **[Grainger](https://www.grainger.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0f31603537ca63765f51b3?utm_campaign=1066&utm_source=git)** | Lake Forest, IL, United States | Hybrid | Dec 23 |
 | **[Genmab](https://www.genmab.com)** | **[US CORE Graduate Intern](https://jobright.ai/jobs/info/6ae8e128061d6d7ff3d7e17d?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
 | **[WhiteOptics LLC](https://www.whiteoptics.com)** | **[Data and AI Intern - Flexible](https://jobright.ai/jobs/info/6af8618886a9b19681af97a6?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 23 |
-| **[Genmab](https://www.genmab.com)** | **[Clinical & Statistical Programming Intern](https://jobright.ai/jobs/info/6ad64715950ef68d51837ce4?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
+| **[Genmab](https://www.genmab.com)** | **[Clinical & Statistical Programming Intern](https://jobright.ai/jobs/info/6ae8c5d06c51033758f42aaf?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
 | **[Legend Biotech](https://www.legendbiotech.com)** | **[Data Intern](https://jobright.ai/jobs/info/6ad67170e4b94611ab83ec28?utm_campaign=1066&utm_source=git)** | Bridgewater, NJ, United States | Hybrid | Dec 23 |
 | **[Five Rings](https://fiverings.com)** | **[Summer Intern 2027 - Quantitative Researcher (PhD)](https://jobright.ai/jobs/info/6a567bb6efb06a45240d60f2?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Tower Research Capital](https://tower-research.com/ventures/)** | **[Quantitative Trader Intern, PhD](https://jobright.ai/jobs/info/6ace82b3bb78de94580d6a4c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
@@ -144,8 +147,8 @@ For a complete list, click the following sortable link below:
 | **[Rio Tinto](http://www.riotinto.com)** | **[Intern-Data](https://jobright.ai/jobs/info/6b2b3f5682ee6486b0b56241?utm_campaign=1066&utm_source=git)** | Labrador City, NL, Canada | On Site | Dec 22 |
 | **[Progress Rail, A Caterpillar Company](http://www.progressrail.com/)** | **[Summer 2027 Reliability Analyst Intern](https://jobright.ai/jobs/info/6b2af28d82ee6486b0b54c38?utm_campaign=1066&utm_source=git)** | LaGrange, IL, United States | On Site | Dec 22 |
 | **[Citadel Securities](https://www.citadelsecurities.com)** | **[Quantitative Researcher – Post-Doctoral Intern (US)](https://jobright.ai/jobs/info/6ab4171955e9168cf5ea46bd?utm_campaign=1066&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
-| **[Citadel](https://www.citadel.com)** | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6aed1bdbab48a707938214e0?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
-| ↳ | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6ada8bb0950ef68d51858ba4?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
+| **[Citadel](https://www.citadel.com)** | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6ada8ba454bbabbab071770d?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
+| ↳ | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6aed1bdbab48a707938214e0?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | ↳ | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6ada8b7554bbabbab07176dd?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | ↳ | **[Quantitative Researcher – PhD Intern (US)](https://jobright.ai/jobs/info/6ada8b6a54bbabbab07176d1?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | ↳ | **[Quantitative Researcher – Post-Doctoral Intern (US)](https://jobright.ai/jobs/info/6ada8a553a69033df225a4a9?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[GVF Group](https://gvfgroup.ca)** | **[Junior AgInt Specialist (8-month internship contract)](https://jobright.ai/jobs/info/6b2ac5b02c400b47be4a2ee5?utm_campaign=1066&utm_source=git)** | Cambridge, Ontario, Canada | Hybrid | Dec 22 |
 | **[Capital One](http://www.capitalone.com)** | **[Current Master's - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88c22964016d6f966329?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 22 |
 | ↳ | **[Current PhD - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88cf621caf01dbd9c145?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 22 |
-| **[ARC Resources Ltd.](https://www.arcresources.com)** | **[Enablement and Reporting Summer Student Job Details / ARC Resources Ltd.](https://jobright.ai/jobs/info/6ab55997d85922de20ce0ab1?utm_campaign=1066&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 22 |
-| **[Greenheck Group](https://www.greenheckgroup.com)** | **[Data Analyst Co-op](https://jobright.ai/jobs/info/6b0084fb0f536e0ba7274999?utm_campaign=1066&utm_source=git)** | Schofield, WI, United States | On Site | Dec 22 |
-| **[Enova International](https://www.enova.com/)** | **[Analytics Internship Summer 2027 (Hybrid)](https://jobright.ai/jobs/info/6af1ec87905985ccaa406b1f?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
