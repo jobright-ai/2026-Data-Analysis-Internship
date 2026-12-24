@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Xantium](http://www.xantium.co.uk)** | **[Quantitative Researcher Intern](https://jobright.ai/jobs/info/6a836c801081a745e970f16c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[Areté](https://arete.com/)** | **[Scientific Computing Intern](https://jobright.ai/jobs/info/6abfea8a372c01f6cd7297ee?utm_campaign=1066&utm_source=git)** | Northridge, CA, United States | On Site | Dec 23 |
 | **[WorldQuant](https://www.worldquant.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b2c86dd7906d2159fe4b739?utm_campaign=1066&utm_source=git)** | Shanghai, VA, United States | On Site | Dec 23 |
 | ↳ | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6b2c957d3e6a59afa76ce879?utm_campaign=1066&utm_source=git)** | Shanghai, VA, United States | On Site | Dec 23 |
@@ -110,7 +111,7 @@ For a complete list, click the following sortable link below:
 | **[Grainger](https://www.grainger.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0f31603537ca63765f51b3?utm_campaign=1066&utm_source=git)** | Lake Forest, IL, United States | Hybrid | Dec 23 |
 | **[Genmab](https://www.genmab.com)** | **[US CORE Graduate Intern](https://jobright.ai/jobs/info/6ae8e128061d6d7ff3d7e17d?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
 | **[WhiteOptics LLC](https://www.whiteoptics.com)** | **[Data and AI Intern - Flexible](https://jobright.ai/jobs/info/6af8618886a9b19681af97a6?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 23 |
-| **[Genmab](https://www.genmab.com)** | **[Clinical & Statistical Programming Intern](https://jobright.ai/jobs/info/6ad64715950ef68d51837ce4?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
+| **[Genmab](https://www.genmab.com)** | **[Clinical & Statistical Programming Intern](https://jobright.ai/jobs/info/6ae8c5d06c51033758f42aaf?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
 | **[Legend Biotech](https://www.legendbiotech.com)** | **[Data Intern](https://jobright.ai/jobs/info/6ad67170e4b94611ab83ec28?utm_campaign=1066&utm_source=git)** | Bridgewater, NJ, United States | Hybrid | Dec 23 |
 | **[Five Rings](https://fiverings.com)** | **[Summer Intern 2027 - Quantitative Researcher (PhD)](https://jobright.ai/jobs/info/6a567bb6efb06a45240d60f2?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Omnicom](https://www.omc.com)** | **[Research Intern](https://jobright.ai/jobs/info/6ad7b96952aa6152bb69eb3c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 23 |
@@ -132,15 +133,15 @@ For a complete list, click the following sortable link below:
 | **[Progress Rail, A Caterpillar Company](http://www.progressrail.com/)** | **[Summer 2027 Reliability Analyst Intern](https://jobright.ai/jobs/info/6b2af28d82ee6486b0b54c38?utm_campaign=1066&utm_source=git)** | LaGrange, IL, United States | On Site | Dec 22 |
 | **[Citadel Securities](https://www.citadelsecurities.com)** | **[Quantitative Researcher – Post-Doctoral Intern (US)](https://jobright.ai/jobs/info/6ab4171955e9168cf5ea46bd?utm_campaign=1066&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
 | **[Citadel](https://www.citadel.com)** | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6aed1bdbab48a707938214e0?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
-| ↳ | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6ada8bb0950ef68d51858ba4?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
+| ↳ | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6ada8bd03a69033df225a59c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | ↳ | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6ada8b7554bbabbab07176dd?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | ↳ | **[Quantitative Researcher – PhD Intern (US)](https://jobright.ai/jobs/info/6ada8b6a54bbabbab07176d1?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | ↳ | **[Quantitative Researcher – Post-Doctoral Intern (US)](https://jobright.ai/jobs/info/6ada8a553a69033df225a4a9?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | **[Phoenix Contact USA](https://www.phoenixcontact.com/en-us/)** | **[Business Intelligence Intern - Summer 2027](https://jobright.ai/jobs/info/6b2abe3582ee6486b0b52da0?utm_campaign=1066&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 22 |
 | **[Essex Brownell](https://www.essexbrownell.com)** | **[Customer Experience Data Analytics Intern](https://jobright.ai/jobs/info/6b2a9d120f76006e96e0b2bb?utm_campaign=1066&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 22 |
 | **[GVF Group](https://gvfgroup.ca)** | **[Junior AgInt Specialist (8-month internship contract)](https://jobright.ai/jobs/info/6b2ac5b02c400b47be4a2ee5?utm_campaign=1066&utm_source=git)** | Cambridge, Ontario, Canada | Hybrid | Dec 22 |
-| **[Capital One](http://www.capitalone.com)** | **[Current Master's - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88c22964016d6f966329?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 22 |
-| ↳ | **[Current PhD - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88cf621caf01dbd9c145?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 22 |
+| **[Capital One](http://www.capitalone.com)** | **[Current PhD - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88cf621caf01dbd9c145?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 22 |
+| ↳ | **[Current Master's - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88c22964016d6f966329?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 22 |
 | **[ARC Resources Ltd.](https://www.arcresources.com)** | **[Enablement and Reporting Summer Student Job Details / ARC Resources Ltd.](https://jobright.ai/jobs/info/6ab55997d85922de20ce0ab1?utm_campaign=1066&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 22 |
 | **[Greenheck Group](https://www.greenheckgroup.com)** | **[Data Analyst Co-op](https://jobright.ai/jobs/info/6b0084fb0f536e0ba7274999?utm_campaign=1066&utm_source=git)** | Schofield, WI, United States | On Site | Dec 22 |
 | **[Enova International](https://www.enova.com/)** | **[Analytics Internship Summer 2027 (Hybrid)](https://jobright.ai/jobs/info/6af1ec87905985ccaa406b1f?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 22 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[IMC Trading](https://www.imc.com/us/imc-investments/)** | **[Quantitative Research Intern (BS/MS) - Summer 2027](https://jobright.ai/jobs/info/6a4556f24f64ba41dcb4d0e5?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 22 |
 | **[University of North Dakota](http://www.und.edu/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b2aad6c0f76006e96e0bc13?utm_campaign=1066&utm_source=git)** | Grand Forks, ND 58202, United States | On Site | Dec 21 |
 | **[Superior Essex](http://www.superioressex.com)** | **[Customer Experience Data Analytics Intern](https://jobright.ai/jobs/info/6b2aa62882ee6486b0b521cd?utm_campaign=1066&utm_source=git)** | Fort Wayne, IN 46803, United States | On Site | Dec 21 |
-| **[State of Arizona](https://gaming.az.gov)** | **[Intern](https://jobright.ai/jobs/info/6b2b045dfa9450e2fd07de8b?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
