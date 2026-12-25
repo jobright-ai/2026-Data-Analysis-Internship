@@ -57,10 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Point72](https://www.point72.com)** | **[Summer 2027 Quantitative Researcher Internship](https://jobright.ai/jobs/info/6a5affc7c8e3a473cb8ae712?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
+| **[Ascend Learning](http://www.ascendlearning.com)** | **[Internship - Research & Applied Psychometrics](https://jobright.ai/jobs/info/6b2e0aca1edfd7030e5f537e?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 24 |
+| **[Point72](https://www.point72.com)** | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6a554e9fae07d60a8d0106f9?utm_campaign=1066&utm_source=git)** | New York, New York, United States | On Site | Dec 24 |
 | ↳ | **[Quantitative Researcher Intern](https://jobright.ai/jobs/info/6a510f34bf63b66c79978802?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 24 |
+| ↳ | **[Summer 2027 Quantitative Researcher Internship](https://jobright.ai/jobs/info/6a5affc7c8e3a473cb8ae712?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | ↳ | **[Quantitative Researcher - Intern](https://jobright.ai/jobs/info/6a3d1a804d047136e0932307?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| ↳ | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6a554e9fae07d60a8d0106f9?utm_campaign=1066&utm_source=git)** | New York, New York, United States | On Site | Dec 24 |
 | **[10x Genomics](http://10xgenomics.com)** | **[Intern, Clinical Bioinformatics Scientist](https://jobright.ai/jobs/info/6b1b0db84bab701e690cb0fe?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 24 |
 | **[Google](https://www.google.com)** | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 24 |
 | **[National Laboratory of the Rockies](https://www.nlr.gov)** | **[(Year-Round) Graduate Intern - Marine Hydrokinetic Data Curation](https://jobright.ai/jobs/info/6ad7cd0554bbabbab0702663?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | On Site | Dec 24 |
@@ -74,7 +75,6 @@ For a complete list, click the following sortable link below:
 | **[Encore](https://www.encoreglobal.com/)** | **[IT Data Analyst Intern– Summer 2027](https://jobright.ai/jobs/info/6af3cef4769e9374033c9dc9?utm_campaign=1066&utm_source=git)** | Schiller Park, IL, United States | On Site | Dec 24 |
 | **[AbbVie](https://www.abbvie.com)** | **[2027 Genomic Medicine Intern (PhD)](https://jobright.ai/jobs/info/6b108decff5c11daedfe3e3c?utm_campaign=1066&utm_source=git)** | North Chicago, IL, United States | On Site | Dec 24 |
 | **[Parker Hannifin](http://www.parker.com)** | **[Data Analytics IT Intern](https://jobright.ai/jobs/info/6ad7cf6054bbabbab070280b?utm_campaign=1066&utm_source=git)** | Marysville, OH, United States | On Site | Dec 24 |
-| **[Lozier Corporation](http://www.lozier.com)** | **[Enterprise Analytics Intern (Summer 2027)](https://jobright.ai/jobs/info/6b24683ed32cd76f641e8893?utm_campaign=1066&utm_source=git)** | Omaha, NE, United States | On Site | Dec 24 |
 | **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Trade Promotion Management Business and Data Analyst](https://jobright.ai/jobs/info/6af4a4169144106c56a200ae?utm_campaign=1066&utm_source=git)** | Georgetown, ON, Canada | Hybrid | Dec 24 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 24 |
 | **[Moderna](http://www.modernatx.com)** | **[Intern, Infectious Disease Epidemiology](https://jobright.ai/jobs/info/6abbe393d6acfd3dd29fa571?utm_campaign=1066&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 24 |
