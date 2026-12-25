@@ -57,14 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Meijer](https://www.meijer.com/)** | **[Data Science Intern - Summer 2027](https://jobright.ai/jobs/info/6b2da5141ed0bb0535071d54?utm_campaign=1066&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 24 |
-| **[Point72](https://www.point72.com)** | **[Quantitative Researcher - Intern](https://jobright.ai/jobs/info/6a3d1a804d047136e0932307?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| ↳ | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6a554e9fae07d60a8d0106f9?utm_campaign=1066&utm_source=git)** | New York, New York, United States | On Site | Dec 24 |
+| **[Point72](https://www.point72.com)** | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6a554e9fae07d60a8d0106f9?utm_campaign=1066&utm_source=git)** | New York, New York, United States | On Site | Dec 24 |
+| ↳ | **[Quantitative Researcher - Intern](https://jobright.ai/jobs/info/6a3d1a804d047136e0932307?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | ↳ | **[Quantitative Researcher Intern](https://jobright.ai/jobs/info/6a510f34bf63b66c79978802?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 24 |
 | ↳ | **[Summer 2027 Quantitative Researcher Internship](https://jobright.ai/jobs/info/6a5affc7c8e3a473cb8ae712?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[10x Genomics](http://10xgenomics.com)** | **[Intern, Clinical Bioinformatics Scientist](https://jobright.ai/jobs/info/6b1b0db84bab701e690cb0fe?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 24 |
 | **[Google](https://www.google.com)** | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 24 |
 | **[National Laboratory of the Rockies](https://www.nlr.gov)** | **[(Year-Round) Graduate Intern - Marine Hydrokinetic Data Curation](https://jobright.ai/jobs/info/6ad7cd0554bbabbab0702663?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | On Site | Dec 24 |
+| **[Los Alamos National Laboratory](http://www.lanl.gov)** | **[Earth System Modeling and Data Analyst Intern](https://jobright.ai/jobs/info/6b112f7254b2ba99e32ce935?utm_campaign=1066&utm_source=git)** | Los Alamos, NM, United States | On Site | Dec 24 |
 | **[Riot Games](http://www.riotgames.com)** | **[Insights Analyst Intern, League of Legends - Summer 2027](https://jobright.ai/jobs/info/6af4c7953a9a26aee70a0706?utm_campaign=1066&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 24 |
 | **[Ipsos in US](http://ipsos-na.com)** | **[Research Analyst CO OP, Channel Performance](https://jobright.ai/jobs/info/6b2d3226c470f06583e481e6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | **[Summit Credit Union](https://www.summitcreditunion.com/)** | **[Summer 2027 - Data Analyst  Internship](https://jobright.ai/jobs/info/6b2d3c24236dc79e96dee16c?utm_campaign=1066&utm_source=git)** | Cottage Grove, WI, United States | On Site | Dec 24 |
@@ -80,8 +80,8 @@ For a complete list, click the following sortable link below:
 | **[Tapestry](http://www.tapestry.com/)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b10bd24a82eed946e8755c9?utm_campaign=1066&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 24 |
 | **[Willis Re](http://www.willisre.com)** | **[Intern - Catastrophe Analytics & Advisory](https://jobright.ai/jobs/info/6b2d10881ed0bb053507001a?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 24 |
 | **[Total Quality Logistics](http://www.tql.com/)** | **[Data Science & Analytics Intern (Summer 2027)](https://jobright.ai/jobs/info/6b07296c20135524ca72a483?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 24 |
-| **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Dec 24 |
-| ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Dec 24 |
+| **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Dec 24 |
+| ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Dec 24 |
 | **[Kaiser Permanente](https://healthy.kaiserpermanente.org)** | **[Data Analytics-Bachelors-Intern](https://jobright.ai/jobs/info/6b2d72fec470f06583e49190?utm_campaign=1066&utm_source=git)** | Tustin, California, United States | Hybrid | Dec 24 |
 | **[Guardant Health](http://guardanthealth.com)** | **[Performance Analytics Intern](https://jobright.ai/jobs/info/6b2ceb0c1ed0bb053506fb49?utm_campaign=1066&utm_source=git)** | Palo Alto, CA, United States | Hybrid | Dec 24 |
 | **[Omnicom](https://www.omc.com)** | **[Intern, Analytics](https://jobright.ai/jobs/info/6af34e1ff6053e296fc7b3f2?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 24 |
@@ -91,6 +91,7 @@ For a complete list, click the following sortable link below:
 | **[Xantium](http://www.xantium.co.uk)** | **[Quantitative Researcher Intern](https://jobright.ai/jobs/info/6a836c801081a745e970f16c?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[Areté](https://arete.com/)** | **[Scientific Computing Intern](https://jobright.ai/jobs/info/6abfea8a372c01f6cd7297ee?utm_campaign=1066&utm_source=git)** | Northridge, CA, United States | On Site | Dec 23 |
 | **[Aecon Group Inc.](http://www.aecon.com/)** | **[GIS Analyst Co-op](https://jobright.ai/jobs/info/6b2c6a3d8933287d37339f86?utm_campaign=1066&utm_source=git)** | Toronto, Ontario, Canada | On Site | Dec 23 |
+| **[Meijer](https://www.meijer.com/)** | **[Data Science Intern - Summer 2027](https://jobright.ai/jobs/info/6b2da5141ed0bb0535071d54?utm_campaign=1066&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 23 |
 | **[WorldQuant](https://www.worldquant.com)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b2c86dd7906d2159fe4b739?utm_campaign=1066&utm_source=git)** | Shanghai, VA, United States | On Site | Dec 23 |
 | ↳ | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6b2c957d3e6a59afa76ce879?utm_campaign=1066&utm_source=git)** | Shanghai, VA, United States | On Site | Dec 23 |
 | **[Metropolitan Transportation Authority](https:/mta.info/)** | **[Ridership Analysis Modeling, Emerging Talent Intern (Summer)](https://jobright.ai/jobs/info/6b2c31eab9c5ea21ace0bf70?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Arizona Department of Health Services](https://www.azdhs.gov/)** | **[Intern](https://jobright.ai/jobs/info/6b2b1499fa9450e2fd07e2df?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 22 |
 | **[Citadel Securities](https://www.citadelsecurities.com)** | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6b2aeb470ca95bbbff87e96d?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | **[Utah Transit Authority](http://www.rideuta.com/)** | **[Data Reporting and Analytics Intern](https://jobright.ai/jobs/info/6b22e435d650a1260a428b74?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 22 |
-| **[Roche](http://www.roche.com)** | **[2027 Summer Intern - North America Data Support](https://jobright.ai/jobs/info/6b2ad9720f76006e96e0d2cc?utm_campaign=1066&utm_source=git)** | Branchburg, New Jersey, United States | On Site | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
