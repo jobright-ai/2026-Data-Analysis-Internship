@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Arch Insurance Group Inc.](https://insurance.archgroup.com)** | **[Data and Analytics Intern](https://jobright.ai/jobs/info/6b1d365cbe37db81c2bc9e3e?utm_campaign=1066&utm_source=git)** | Farmington, CT, United States | Hybrid | Dec 25 |
 | **[Meta](https://www.meta.com)** | **[Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://jobright.ai/jobs/info/6ada5069e4b94611ab85b2d8?utm_campaign=1066&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 25 |
 | **[City of New York](http://www1.nyc.gov)** | **[Data Science Graduate Intern](https://jobright.ai/jobs/info/6b2e671b76ff64cd1eb47c1e?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 | **[KLA](https://www.kla.com)** | **[Internship: Uncertainty Quantification and Risk Analysis for CFD Models](https://jobright.ai/jobs/info/6b13099e27e95e21ac716550?utm_campaign=1066&utm_source=git)** | Ann Arbor, MI, United States | On Site | Dec 25 |
@@ -74,9 +75,9 @@ For a complete list, click the following sortable link below:
 | **[Susquehanna International Group](https://www.sig.com)** | **[Quantitative Systematic Trading Internship – Master's: Summer 2027](https://jobright.ai/jobs/info/6af4316b9aac15a56d824ee6?utm_campaign=1066&utm_source=git)** | Bala Cynwyd, Pennsylvania, United States | On Site | Dec 25 |
 | **[Department of Finance](https://www.finance-ni.gov.uk)** | **[Data Science Graduate Intern](https://jobright.ai/jobs/info/6b2e7380241a73c892d43151?utm_campaign=1066&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 24 |
 | **[Point72](https://www.point72.com)** | **[Quantitative Researcher - Intern](https://jobright.ai/jobs/info/6a3d1a804d047136e0932307?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
+| ↳ | **[Quantitative Researcher Intern](https://jobright.ai/jobs/info/6a510f34bf63b66c79978802?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 24 |
 | ↳ | **[Summer 2027 Quantitative Researcher Internship](https://jobright.ai/jobs/info/6a5affc7c8e3a473cb8ae712?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | ↳ | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6a554e9fae07d60a8d0106f9?utm_campaign=1066&utm_source=git)** | New York, New York, United States | On Site | Dec 24 |
-| ↳ | **[Quantitative Researcher Intern](https://jobright.ai/jobs/info/6a510f34bf63b66c79978802?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 24 |
 | **[10x Genomics](http://10xgenomics.com)** | **[Intern, Clinical Bioinformatics Scientist](https://jobright.ai/jobs/info/6b1b0db84bab701e690cb0fe?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 24 |
 | **[Google](https://www.google.com)** | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 24 |
 | **[National Laboratory of the Rockies](https://www.nlr.gov)** | **[(Year-Round) Graduate Intern - Marine Hydrokinetic Data Curation](https://jobright.ai/jobs/info/6ad7cd0554bbabbab0702663?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | On Site | Dec 24 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Grainger](https://www.grainger.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0f31603537ca63765f51b3?utm_campaign=1066&utm_source=git)** | Lake Forest, IL, United States | Hybrid | Dec 23 |
 | **[Genmab](https://www.genmab.com)** | **[US CORE Graduate Intern](https://jobright.ai/jobs/info/6ae8e128061d6d7ff3d7e17d?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
 | **[WhiteOptics LLC](https://www.whiteoptics.com)** | **[Data and AI Intern - Flexible](https://jobright.ai/jobs/info/6af8618886a9b19681af97a6?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 23 |
-| **[Genmab](https://www.genmab.com)** | **[Clinical & Statistical Programming Intern](https://jobright.ai/jobs/info/6ad64715950ef68d51837ce4?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
