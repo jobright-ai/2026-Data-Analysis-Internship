@@ -57,8 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[10x Genomics](http://10xgenomics.com)** | **[Intern, Clinical Bioinformatics Scientist](https://jobright.ai/jobs/info/6b1b0db84bab701e690cb0fe?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 24 |
 | **[Google](https://www.google.com)** | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 24 |
 | **[National Laboratory of the Rockies](https://www.nlr.gov)** | **[(Year-Round) Graduate Intern - Marine Hydrokinetic Data Curation](https://jobright.ai/jobs/info/6ad7cd0554bbabbab0702663?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | On Site | Dec 24 |
+| **[Los Alamos National Laboratory](http://www.lanl.gov)** | **[Earth System Modeling and Data Analyst Intern](https://jobright.ai/jobs/info/6b112f7254b2ba99e32ce935?utm_campaign=1066&utm_source=git)** | Los Alamos, NM, United States | On Site | Dec 24 |
 | **[Riot Games](http://www.riotgames.com)** | **[Insights Analyst Intern, League of Legends - Summer 2027](https://jobright.ai/jobs/info/6af4c7953a9a26aee70a0706?utm_campaign=1066&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 24 |
 | **[Ipsos in US](http://ipsos-na.com)** | **[Research Analyst CO OP, Channel Performance](https://jobright.ai/jobs/info/6b2d3226c470f06583e481e6?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | **[Summit Credit Union](https://www.summitcreditunion.com/)** | **[Summer 2027 - Data Analyst  Internship](https://jobright.ai/jobs/info/6b2d3c24236dc79e96dee16c?utm_campaign=1066&utm_source=git)** | Cottage Grove, WI, United States | On Site | Dec 24 |
@@ -110,7 +112,6 @@ For a complete list, click the following sortable link below:
 | **[National Heritage Academies](https://www.nhaschools.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6b2c0a288933287d373370b6?utm_campaign=1066&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 23 |
 | **[CTP](https://www.ctpboston.com/)** | **[Analytics Intern](https://jobright.ai/jobs/info/6b2c242bc59bb841665fbffd?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | On Site | Dec 23 |
 | **[South Jersey Industries](https://www.sjindustries.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6abac8a6be5f1e93251174d0?utm_campaign=1066&utm_source=git)** | Folsom, NJ, United States | Hybrid | Dec 23 |
-| **[10x Genomics](http://10xgenomics.com)** | **[Intern, Clinical Bioinformatics Scientist](https://jobright.ai/jobs/info/6b1b0db84bab701e690cb0fe?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 23 |
 | **[Ededge Groups](https://ededgelearning.com)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b2c1951c59bb841665fb74a?utm_campaign=1066&utm_source=git)** | Canada | Remote | Dec 23 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Clinical Research Internship](https://jobright.ai/jobs/info/6b2c150d3e6a59afa76cb5b7?utm_campaign=1066&utm_source=git)** | Jamaica Plain, MA, United States | On Site | Dec 23 |
 | **[Moss](https://mosscm.com/)** | **[Data Analytics Spring Internship](https://jobright.ai/jobs/info/6b2c564cc59bb841665fd566?utm_campaign=1066&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Dec 23 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Rio Tinto](http://www.riotinto.com)** | **[Intern-Data](https://jobright.ai/jobs/info/6b2b3f5682ee6486b0b56241?utm_campaign=1066&utm_source=git)** | Labrador City, NL, Canada | On Site | Dec 22 |
 | **[Progress Rail, A Caterpillar Company](http://www.progressrail.com/)** | **[Summer 2027 Reliability Analyst Intern](https://jobright.ai/jobs/info/6b2af28d82ee6486b0b54c38?utm_campaign=1066&utm_source=git)** | LaGrange, IL, United States | On Site | Dec 22 |
 | **[Citadel Securities](https://www.citadelsecurities.com)** | **[Quantitative Researcher – Post-Doctoral Intern (US)](https://jobright.ai/jobs/info/6ab4171955e9168cf5ea46bd?utm_campaign=1066&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
-| **[Citadel](https://www.citadel.com)** | **[Quantitative Research Engineer – PhD Intern (US)](https://jobright.ai/jobs/info/6aed1bdbab48a707938214e0?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
