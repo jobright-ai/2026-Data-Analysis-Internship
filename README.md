@@ -57,11 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1631fef23570cae2439ce?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168b0500b01124c77c7b4?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16828500b01124c77c787?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c2?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168ba500b01124c77c7bd?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16314ef23570cae2439c9?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
-| ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1630aef23570cae2439c3?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
+| ↳ | **[Summer Associate Internship (Data Scientist)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e7?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | ↳ | **[Summer Associate Internship (Data Scientist)](https://jobright.ai/jobs/info/6aa1c3eeef23570cae2460f6?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | ↳ | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa163283272060a8e3ef875?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
 | ↳ | **[Summer Associate (Business Intelligence & Data Analytics)](https://jobright.ai/jobs/info/6aa16840ef23570cae243ab8?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[The Cincinnati Insurance Companies](http://www.cinfin.com)** | **[Student Opportunities - Data Science Intern - Summer 2027 (Hybrid)](https://jobright.ai/jobs/info/6b2c3f488933287d37338d25?utm_campaign=1066&utm_source=git)** | Fairfield, OH, United States | Hybrid | Dec 23 |
 | **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Health Economics and Outcomes Research (HEOR) Intern](https://jobright.ai/jobs/info/6b2c12407906d2159fe4876d?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
 | ↳ | **[Statistical Programming and Data Standards Intern](https://jobright.ai/jobs/info/6b2c125b7906d2159fe48793?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
-| ↳ | **[Pipeline Commercial Insights and Analytics Intern](https://jobright.ai/jobs/info/6b2c1251c59bb841665fb300?utm_campaign=1066&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
