@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Supply Chain Analytics Intern](https://jobright.ai/jobs/info/6b1b08af5eb9f35750a991ac?utm_campaign=1066&utm_source=git)** | Neenah, WI, United States | On Site | Dec 27 |
 | **[Duolingo](https://www.duolingo.com)** | **[Data Scientist, Intern (PhD)](https://jobright.ai/jobs/info/6ad13241256e49282e6535a7?utm_campaign=1066&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 27 |
 | **[ICAP](http://www.icap.com)** | **[Liquidnet Business Management & Analytics Summer Internship](https://jobright.ai/jobs/info/6af761f33ba46d7b6c1662c5?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 27 |
 | **[HDR](http://www.hdrinc.com)** | **[Data Scientist Intern (Summer 2027)](https://jobright.ai/jobs/info/6ada846a54bbabbab0717361?utm_campaign=1066&utm_source=git)** | Omaha, NE, United States | On Site | Dec 27 |
@@ -65,13 +66,13 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Associate Internship (Data Scientist)](https://jobright.ai/jobs/info/6ad197fb90e54b6cff1a393e?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6abb2f053db4ca81fc7c7138?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
 | ↳ | **[Summer Associate Internship (Associate Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16828500b01124c77c787?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168b0500b01124c77c7b4?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c2?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa168ba500b01124c77c7bd?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
+| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa1631fef23570cae2439ce?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
-| ↳ | **[Summer Associate Internship (Business Intelligence Analyst)](https://jobright.ai/jobs/info/6aa16314ef23570cae2439c9?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
-| ↳ | **[Summer Associate Internship (Data Scientist)](https://jobright.ai/jobs/info/6aa1c3eeef23570cae2460f6?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | ↳ | **[Summer Associate Internship (Data Scientist)](https://jobright.ai/jobs/info/6aa16332ef23570cae2439e7?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
-| ↳ | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa163283272060a8e3ef875?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Data Scientist)](https://jobright.ai/jobs/info/6aa1c3eeef23570cae2460f6?utm_campaign=1066&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa168483272060a8e3ef959?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
 | ↳ | **[Summer Associate (Business Intelligence & Data Analytics)](https://jobright.ai/jobs/info/6aa1632eef23570cae2439e1?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
 | **[Ededge Learning](https://www.linkedin.com/company/107043449)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2ffa842b2cc6cccfe76272?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 26 |
 | ↳ | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b2ffa78241a73c892d4523e?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 26 |
@@ -125,14 +126,13 @@ For a complete list, click the following sortable link below:
 | **[Susquehanna International Group](https://www.sig.com)** | **[Quantitative Systematic Trading Internship – Master's: Summer 2027](https://jobright.ai/jobs/info/6af4316b9aac15a56d824ee6?utm_campaign=1066&utm_source=git)** | Bala Cynwyd, Pennsylvania, United States | On Site | Dec 25 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 24 |
 | **[Department of Finance](https://www.finance-ni.gov.uk)** | **[Data Science Graduate Intern](https://jobright.ai/jobs/info/6b2e7380241a73c892d43151?utm_campaign=1066&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 24 |
-| **[Point72](https://www.point72.com)** | **[Summer 2027 Quantitative Researcher Internship](https://jobright.ai/jobs/info/6a5affc7c8e3a473cb8ae712?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| ↳ | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6a554e9fae07d60a8d0106f9?utm_campaign=1066&utm_source=git)** | New York, New York, United States | On Site | Dec 24 |
+| **[Point72](https://www.point72.com)** | **[Quantitative Research Intern](https://jobright.ai/jobs/info/6a554e9fae07d60a8d0106f9?utm_campaign=1066&utm_source=git)** | New York, New York, United States | On Site | Dec 24 |
 | ↳ | **[Quantitative Researcher Intern](https://jobright.ai/jobs/info/6a510f34bf63b66c79978802?utm_campaign=1066&utm_source=git)** | New York | On Site | Dec 24 |
+| ↳ | **[Summer 2027 Quantitative Researcher Internship](https://jobright.ai/jobs/info/6a5affc7c8e3a473cb8ae712?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | ↳ | **[Quantitative Researcher - Intern](https://jobright.ai/jobs/info/6a3d1a804d047136e0932307?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[10x Genomics](http://10xgenomics.com)** | **[Intern, Clinical Bioinformatics Scientist](https://jobright.ai/jobs/info/6b1b0db84bab701e690cb0fe?utm_campaign=1066&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 24 |
 | **[Google](https://www.google.com)** | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 24 |
 | **[National Laboratory of the Rockies](https://www.nlr.gov)** | **[(Year-Round) Graduate Intern - Marine Hydrokinetic Data Curation](https://jobright.ai/jobs/info/6ad7cd0554bbabbab0702663?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | On Site | Dec 24 |
-| **[Los Alamos National Laboratory](http://www.lanl.gov)** | **[Earth System Modeling and Data Analyst Intern](https://jobright.ai/jobs/info/6b112f7254b2ba99e32ce935?utm_campaign=1066&utm_source=git)** | Los Alamos, NM, United States | On Site | Dec 24 |
 | **[Riot Games](http://www.riotgames.com)** | **[Insights Analyst Intern, League of Legends - Summer 2027](https://jobright.ai/jobs/info/6af4c7953a9a26aee70a0706?utm_campaign=1066&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 24 |
 | **[Summit Credit Union](https://www.summitcreditunion.com/)** | **[Summer 2027 - Data Analyst  Internship](https://jobright.ai/jobs/info/6b2d3c24236dc79e96dee16c?utm_campaign=1066&utm_source=git)** | Cottage Grove, WI, United States | On Site | Dec 24 |
 | **[Wayve](https://wayve.ai)** | **[Intern, FORGE](https://jobright.ai/jobs/info/6b1024f46aaa284d4e1fed1a?utm_campaign=1066&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 24 |
