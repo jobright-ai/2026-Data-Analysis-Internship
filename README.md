@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Aspen Technology](http://www.aspentech.com)** | **[Data Science Intern - Summer 2027 - Bedford, MA](https://jobright.ai/jobs/info/6aa9bc6528e24cb38513bc90?utm_campaign=1066&utm_source=git)** | Bedford, MA, United States | Hybrid | Jan 01 |
 | **[Park National Bank](https://parknationalbank.com/)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6ae1ec94829a3bada15ff401?utm_campaign=1066&utm_source=git)** | Newark, OH, United States | On Site | Jan 01 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst Intern, Discovery - Summer 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b1ae7718bc4b81ca059d6c7?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Jan 01 |
 | **[Green Bay Packaging](https://gbp.com/)** | **[Data Analytics Intern: Summer 2027 Opportunity](https://jobright.ai/jobs/info/6b37b8d06887318a209d38f0?utm_campaign=1066&utm_source=git)** | Howard, WI, United States | On Site | Jan 01 |
@@ -125,7 +126,6 @@ For a complete list, click the following sortable link below:
 | **[Astera Labs](https://www.asteralabs.com)** | **[MRP Data Analyst Intern](https://jobright.ai/jobs/info/6b355097dc2f7ffbf87d4c0e?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 30 |
 | **[L&T Technology Services](https://www.ltts.com)** | **[Junior Data Analyst/Intern](https://jobright.ai/jobs/info/6b35467a4aff1da020ca432f?utm_campaign=1066&utm_source=git)** | Plano, TX, United States | On Site | Dec 30 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship (Advanced Analytics)](https://jobright.ai/jobs/info/6ac3843dd9621c5b2839cc78?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
-| ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ae8a777fb2cd420ace6748f?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | ↳ | **[Data Scientist (Master's Degree) Internship](https://jobright.ai/jobs/info/6a8ca1de2f736c304f2a6ece?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[Valmont Industries, Inc.](http://www.valmont.com)** | **[Operations Data Analyst Intern](https://jobright.ai/jobs/info/6adf8a1d9e3e874dbfbad578?utm_campaign=1066&utm_source=git)** | Valley, NE, United States | On Site | Dec 30 |
 | **[Haemonetics](http://www.haemonetics.com)** | **[Service Org Analytics Intern (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c6823c9935090aebb01?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
@@ -143,8 +143,8 @@ For a complete list, click the following sortable link below:
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[MBA Internship - Global Pricing & Product Reporting Analytics](https://jobright.ai/jobs/info/6b1ceb4275a7562d0085e583?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[The Chemours Company](https://www.chemours.com)** | **[Data Visualization Analyst Spring Intern](https://jobright.ai/jobs/info/6b1871642577beec1bc17526?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 30 |
 | **[Ededge Groups](https://ededgelearning.com)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b34c095266ae79a6dd84685?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 30 |
-| **[DC Water](https://dcwater.com/)** | **[601006-082:Summer Intern, IT-Data and Analytics](https://jobright.ai/jobs/info/6b34a3367705faf5cbe8ecd8?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
-| ↳ | **[204000-096:Summer Intern, Facilities Asset Data  Analytics](https://jobright.ai/jobs/info/6b34a336266ae79a6dd843da?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
+| **[DC Water](https://dcwater.com/)** | **[204000-096:Summer Intern, Facilities Asset Data  Analytics](https://jobright.ai/jobs/info/6b34a336266ae79a6dd843da?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
+| ↳ | **[601006-082:Summer Intern, IT-Data and Analytics](https://jobright.ai/jobs/info/6b34a3367705faf5cbe8ecd8?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
 | ↳ | **[815012-016:Summer Intern, Pumping Data Analytics](https://jobright.ai/jobs/info/6b34a32dcf95b79b8de66fe3?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
 | ↳ | **[806000-031:Summer Intern, LFDC Inventory Data](https://jobright.ai/jobs/info/6b34a32b15592f2f616f6bf6?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
 | **[Haemonetics](http://www.haemonetics.com)** | **[Service Org Analytics Intern](https://jobright.ai/jobs/info/6b355e944c09c305ccd92a85?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 29 |
