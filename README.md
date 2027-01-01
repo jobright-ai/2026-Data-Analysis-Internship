@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[apexanalytix](https://www.apexanalytix.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa9660509ae03adcacdd2f0?utm_campaign=1066&utm_source=git)** | Greensboro, NC, United States | On Site | Jan 01 |
+| **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Jan 01 |
+| **[Google](https://www.google.com)** | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Jan 01 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Website and Social Media Analysis](https://jobright.ai/jobs/info/6b1b34698a4d453428b009ad?utm_campaign=1066&utm_source=git)** | North Carolina, United States | Hybrid | Jan 01 |
 | **[Textron](http://textron.com)** | **[2027 Internship - Data Analyst - Sales](https://jobright.ai/jobs/info/6b3758f2d5e448a481eba249?utm_campaign=1066&utm_source=git)** | Wichita, KS, United States | On Site | Jan 01 |
 | **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Jan 01 |
@@ -112,6 +115,7 @@ For a complete list, click the following sortable link below:
 | **[Astera Labs](https://www.asteralabs.com)** | **[MRP Data Analyst Intern](https://jobright.ai/jobs/info/6b355097dc2f7ffbf87d4c0e?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 30 |
 | **[L&T Technology Services](https://www.ltts.com)** | **[Junior Data Analyst/Intern](https://jobright.ai/jobs/info/6b35467a4aff1da020ca432f?utm_campaign=1066&utm_source=git)** | Plano, TX, United States | On Site | Dec 30 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship (Advanced Analytics)](https://jobright.ai/jobs/info/6ac3843dd9621c5b2839cc78?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
+| ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ae8a777fb2cd420ace6748f?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | ↳ | **[Data Scientist (Master's Degree) Internship](https://jobright.ai/jobs/info/6a8ca1de2f736c304f2a6ece?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[Valmont Industries, Inc.](http://www.valmont.com)** | **[Operations Data Analyst Intern](https://jobright.ai/jobs/info/6adf8a1d9e3e874dbfbad578?utm_campaign=1066&utm_source=git)** | Valley, NE, United States | On Site | Dec 30 |
 | **[Haemonetics](http://www.haemonetics.com)** | **[Service Org Analytics Intern (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c6823c9935090aebb01?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
@@ -124,7 +128,6 @@ For a complete list, click the following sortable link below:
 | **[Marmon Foodservice Technologies](https://marmonfoodservice.com)** | **[ERP Data Reporting Intern](https://jobright.ai/jobs/info/6b18208dd3076a5cf9a9f9ee?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 30 |
 | **[TransUnion](http://www.transunion.com)** | **[Data Analysis Internship - Summer 2027](https://jobright.ai/jobs/info/6afb5a22317abe715a26381a?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 30 |
 | **[Moderna](http://www.modernatx.com)** | **[Intern, Oncology Biostatistics](https://jobright.ai/jobs/info/6ac3a6ea4ac55253f5d6e615?utm_campaign=1066&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 30 |
-| **[Google](https://www.google.com)** | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 30 |
 | **[Duetti](https://duetti.co)** | **[2027 Summer Internship - Data](https://jobright.ai/jobs/info/6afb3dcb7d1820d918c28024?utm_campaign=1066&utm_source=git)** | New York, NY, United States | Hybrid | Dec 30 |
 | **[KBRA](https://www.kbra.com)** | **[2027 Summer Intern - Quantitative Modeling (NY)](https://jobright.ai/jobs/info/6b181f3375229156218a12dc?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[MBA Internship - Global Pricing & Product Reporting Analytics](https://jobright.ai/jobs/info/6b1ceb4275a7562d0085e583?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Perpay Inc.](http://www.perpay.com)** | **[Analytics Internship, Summer 2027](https://jobright.ai/jobs/info/6a971836b22f636c81415cff?utm_campaign=1066&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 29 |
 | **[Komatsu](https://www.komatsu.jp)** | **[Data Science Intern](https://jobright.ai/jobs/info/6b16e2320e5f00f17d06871c?utm_campaign=1066&utm_source=git)** | Warrendale, Pennsylvania, United States | On Site | Dec 29 |
 | **[CEVA SANTE ANIMALE](https://www.ceva.com)** | **[Next Generation Sequencing & Bioinformatics Intern](https://jobright.ai/jobs/info/6b16f594de7588c096cae1d1?utm_campaign=1066&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 29 |
-| **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Business Intelligence Analyst Finance & HR Solutions](https://jobright.ai/jobs/info/6b171db5de7588c096cafeac?utm_campaign=1066&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 29 |
-| **[Delta Air Lines](https://www.delta.com)** | **[Graduate Intern, Data Scientist (Summer 2027)](https://jobright.ai/jobs/info/6b16da190e5f00f17d067eff?utm_campaign=1066&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 29 |
-| **[Ededge Learning](https://www.linkedin.com/company/107043449)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b338cfecf95b79b8de62bd5?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
