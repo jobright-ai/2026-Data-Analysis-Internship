@@ -57,13 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Complication](https://trycomplication.com/)** | **[Applied Econometrics Intern — Spring 2027](https://jobright.ai/jobs/info/6b372e0b58d1f68124154be3?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 31 |
+| **[Dollar Tree Stores](http://dollartree.com)** | **[Real Estate Intern – Property Management Data Analytics](https://jobright.ai/jobs/info/6b374132dc2f7ffbf87da3af?utm_campaign=1066&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 31 |
 | **[Yazaki North America](https://www.yii.tech)** | **[Data Management Intern, General Purchasing](https://jobright.ai/jobs/info/6b11d49bceef8eadd2d7039f?utm_campaign=1066&utm_source=git)** | Canton, MI, United States | On Site | Dec 31 |
 | **[Wayfair](https://www.wayfair.com)** | **[Data Science (Operations) Intern - Summer 2027 Start](https://jobright.ai/jobs/info/6b36ee6d2b2a00ec06fce350?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 31 |
 | ↳ | **[Data Science (Technology) Intern - Summer 2027](https://jobright.ai/jobs/info/6b36ee6d58d1f68124154390?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 31 |
 | **[Roblox](https://corp.roblox.com)** | **[[2027] Data Scientist - PhD Intern](https://jobright.ai/jobs/info/6ac7bfebfcdafb60c6a457e2?utm_campaign=1066&utm_source=git)** | San Mateo, CA, United States | Hybrid | Dec 31 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b36e6b8d5e448a481eb946a?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 31 |
-| **[Loblaw Companies Limited](http://www.loblaw.ca/en.html)** | **[Master Data Analyst, Co-Op](https://jobright.ai/jobs/info/6b36ece56887318a209d1d27?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 31 |
+| **[Dollar Tree Stores](http://dollartree.com)** | **[Merchandising Intern & Co-op – Advanced Analytics](https://jobright.ai/jobs/info/6b3741394d43cd23618d067d?utm_campaign=1066&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 31 |
 | **[Great West Casualty Company](https://ssl.gwccnet.com)** | **[Intern / Data Science](https://jobright.ai/jobs/info/6b36b8766887318a209d11ca?utm_campaign=1066&utm_source=git)** | South Sioux City, NE, United States | On Site | Dec 31 |
 | **[AffirmedRx, a Public Benefit Corporation](https://www.affirmedrx.com)** | **[Intern, Reporting Analyst](https://jobright.ai/jobs/info/6b36f5694d43cd23618cfce7?utm_campaign=1066&utm_source=git)** | Louisville, KY, United States | On Site | Dec 31 |
 | **[National Laboratory of the Rockies](https://www.nlr.gov)** | **[Graduate Intern – Power Data Analysis for SI Data Centers](https://jobright.ai/jobs/info/6ae27ca6de23f466ec8c7102?utm_campaign=1066&utm_source=git)** | Golden, CO, United States | Remote | Dec 31 |
@@ -101,7 +101,6 @@ For a complete list, click the following sortable link below:
 | **[Astera Labs](https://www.asteralabs.com)** | **[MRP Data Analyst Intern](https://jobright.ai/jobs/info/6b355097dc2f7ffbf87d4c0e?utm_campaign=1066&utm_source=git)** | San Jose, CA, United States | On Site | Dec 30 |
 | **[L&T Technology Services](https://www.ltts.com)** | **[Junior Data Analyst/Intern](https://jobright.ai/jobs/info/6b35467a4aff1da020ca432f?utm_campaign=1066&utm_source=git)** | Plano, TX, United States | On Site | Dec 30 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Internship (Advanced Analytics)](https://jobright.ai/jobs/info/6ac3843dd9621c5b2839cc78?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
-| ↳ | **[Analytics & Insights Internship](https://jobright.ai/jobs/info/6ae8a777fb2cd420ace6748f?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | ↳ | **[Data Scientist (Master's Degree) Internship](https://jobright.ai/jobs/info/6a8ca1de2f736c304f2a6ece?utm_campaign=1066&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[Valmont Industries, Inc.](http://www.valmont.com)** | **[Operations Data Analyst Intern](https://jobright.ai/jobs/info/6adf8a1d9e3e874dbfbad578?utm_campaign=1066&utm_source=git)** | Valley, NE, United States | On Site | Dec 30 |
 | **[Haemonetics](http://www.haemonetics.com)** | **[Service Org Analytics Intern (Hybrid, Boston)](https://jobright.ai/jobs/info/6b353c6823c9935090aebb01?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 30 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Corewell Health](https://corewellhealth.org)** | **[Biostatistician Intern](https://jobright.ai/jobs/info/6b33e55f8a2fac6e2201bbcf?utm_campaign=1066&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 28 |
 | **[BMO](http://www.bmo.com)** | **[Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3404ef29124bfbce9bc5d0?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 28 |
 | ↳ | **[Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b341a89266ae79a6dd8264c?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
+| **[Emmes Group](https://theemmesgroup.com)** | **[Biostatistician Intern](https://jobright.ai/jobs/info/6b32cf0f4eb7c84abddb2a3c?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
