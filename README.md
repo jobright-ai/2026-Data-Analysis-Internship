@@ -57,11 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Park National Bank](https://parknationalbank.com/)** | **[Intern - Business Intelligence](https://jobright.ai/jobs/info/6ae1ec94829a3bada15ff401?utm_campaign=1066&utm_source=git)** | Newark, OH, United States | On Site | Jan 01 |
+| **[Deloitte](https://www2.deloitte.com)** | **[Analyst Intern, Discovery - Summer 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b1ae7718bc4b81ca059d6c7?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Jan 01 |
 | **[Green Bay Packaging](https://gbp.com/)** | **[Data Analytics Intern: Summer 2027 Opportunity](https://jobright.ai/jobs/info/6b37b8d06887318a209d38f0?utm_campaign=1066&utm_source=git)** | Howard, WI, United States | On Site | Jan 01 |
-| **[Meta](https://www.meta.com)** | **[Data Scientist Intern, Product Analytics (Summer 2027)](https://jobright.ai/jobs/info/6ac9f1c4e904689b0e01716e?utm_campaign=1066&utm_source=git)** | Menlo Park, CA, United States | On Site | Jan 01 |
+| **[Meta](https://www.meta.com)** | **[Data Scientist Intern, Product Analytics (Summer 2027)](https://jobright.ai/jobs/info/6ada63974c3adc437cecc557?utm_campaign=1066&utm_source=git)** | Menlo Park, CA, United States | On Site | Jan 01 |
+| ↳ | **[Data Scientist Intern, Product Analytics (Summer 2027)](https://jobright.ai/jobs/info/6ac9f1c4e904689b0e01716e?utm_campaign=1066&utm_source=git)** | Menlo Park, CA, United States | On Site | Jan 01 |
 | **[Legend Biotech](https://www.legendbiotech.com)** | **[Process Data Analyst Intern](https://jobright.ai/jobs/info/6b1b0e5ce958dcd034886fff?utm_campaign=1066&utm_source=git)** | Somerset, NJ, United States | On Site | Jan 01 |
 | ↳ | **[Translational Data Science Intern](https://jobright.ai/jobs/info/6b1b0e6dcff1146cbfb4968d?utm_campaign=1066&utm_source=git)** | Somerset, NJ, United States | On Site | Jan 01 |
 | **[apexanalytix](https://www.apexanalytix.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa9660509ae03adcacdd2f0?utm_campaign=1066&utm_source=git)** | Greensboro, NC, United States | On Site | Jan 01 |
+| **[Meta](https://www.meta.com)** | **[Data Scientist Intern, Product Analytics (Summer 2027)](https://jobright.ai/jobs/info/6adbba3046a8cabdc1ff4697?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Research Focus](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git)** | Minneapolis, MN, United States | On Site | Jan 01 |
 | **[Google](https://www.google.com)** | **[Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Jan 01 |
 | **[Legend Biotech](https://www.legendbiotech.com)** | **[Data Science, Omics Intern](https://jobright.ai/jobs/info/6b1b05e98a4d453428afefb0?utm_campaign=1066&utm_source=git)** | Somerset, NJ, United States | On Site | Jan 01 |
@@ -101,7 +105,7 @@ For a complete list, click the following sortable link below:
 | **[Google](https://www.google.com)** | **[Business Data Scientist Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6aa8013682e82a31997c32e7?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 31 |
 | ↳ | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 31 |
 | **[Amazon](https://amazon.com)** | **[PhD Economics Intern – Reduced Form Causal Inference, Summer 2027](https://jobright.ai/jobs/info/6abbff3c3217d1d13329c77b?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
-| **[Genmab](https://www.genmab.com)** | **[TechOps Strategic Insights Intern](https://jobright.ai/jobs/info/6af34f1af6053e296fc7b4cf?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 31 |
+| **[Genmab](https://www.genmab.com)** | **[TechOps Strategic Insights Intern](https://jobright.ai/jobs/info/6ae0d315829a3bada15f7409?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 31 |
 | **[Intuitive Machines](https://www.intuitivemachines.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6af624a1323c531f31e304ed?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 31 |
 | **[Vizient](https://www.vizientinc.com)** | **[2027 Summer Internship – Spend Management Insights](https://jobright.ai/jobs/info/6af368cb7c81de7a524bf312?utm_campaign=1066&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 31 |
 | ↳ | **[2027 Summer Internship - Research Analytics & Insights](https://jobright.ai/jobs/info/6aecc1043967d67f6359f4bc?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 31 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Cologix, Inc.](http://www.cologix.com)** | **[Summer Internship: Business Intelligence & Data Analytics](https://jobright.ai/jobs/info/6b32d0f44eb7c84abddb2b06?utm_campaign=1066&utm_source=git)** | Denver, CO, United States | Remote | Dec 29 |
 | **[MKS Inc.](https://www.mks.com)** | **[2027 Summer Intern - Data Analytics (R20826)](https://jobright.ai/jobs/info/6b173d47b9f85466568f4d07?utm_campaign=1066&utm_source=git)** | Andover, MA, United States | On Site | Dec 29 |
 | **[Lyft](https://www.lyft.com/)** | **[Data Science Intern, Algorithms (Summer 2027 - Toronto)](https://jobright.ai/jobs/info/6aa45932c1928370a285d9f1?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 29 |
-| **[Engineers Gate](https://www.eglp.com)** | **[Quantitative Researcher Intern](https://jobright.ai/jobs/info/6b33edfb8a2fac6e2201bffe?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
-| **[BMO](http://www.bmo.com)** | **[Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b33ee83266ae79a6dd816c7?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 29 |
-| ↳ | **[Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b33ecbbcf95b79b8de64222?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 29 |
-| **[University of Miami](https://welcome.miami.edu)** | **[Research Assistant Intern (temporary)](https://jobright.ai/jobs/info/6b333da1c9f6180057495a2a?utm_campaign=1066&utm_source=git)** | Miami, FL, United States | On Site | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
