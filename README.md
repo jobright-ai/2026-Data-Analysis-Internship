@@ -57,11 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ASTM International](http://www.astm.org)** | **[Intern, Additive Manufacturing Data Analyst](https://jobright.ai/jobs/info/6b3755f6dc2f7ffbf87da622?utm_campaign=1066&utm_source=git)** | West Conshohocken, PA, United States | On Site | Dec 31 |
 | **[Dollar Tree Stores](http://dollartree.com)** | **[Real Estate Intern – Property Management Data Analytics](https://jobright.ai/jobs/info/6b374132dc2f7ffbf87da3af?utm_campaign=1066&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 31 |
 | **[Yazaki North America](https://www.yii.tech)** | **[Data Management Intern, General Purchasing](https://jobright.ai/jobs/info/6b11d49bceef8eadd2d7039f?utm_campaign=1066&utm_source=git)** | Canton, MI, United States | On Site | Dec 31 |
 | **[Wayfair](https://www.wayfair.com)** | **[Data Science (Operations) Intern - Summer 2027 Start](https://jobright.ai/jobs/info/6b36ee6d2b2a00ec06fce350?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 31 |
 | ↳ | **[Data Science (Technology) Intern - Summer 2027](https://jobright.ai/jobs/info/6b36ee6d58d1f68124154390?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 31 |
 | **[Roblox](https://corp.roblox.com)** | **[[2027] Data Scientist - PhD Intern](https://jobright.ai/jobs/info/6ac7bfebfcdafb60c6a457e2?utm_campaign=1066&utm_source=git)** | San Mateo, CA, United States | Hybrid | Dec 31 |
+| **[Textron](http://textron.com)** | **[2027 Internship - Data Analyst - Sales](https://jobright.ai/jobs/info/6b3758f2d5e448a481eba249?utm_campaign=1066&utm_source=git)** | Wichita, KS, United States | On Site | Dec 31 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b36e6b8d5e448a481eb946a?utm_campaign=1066&utm_source=git)** | Seattle, WA, United States | On Site | Dec 31 |
 | **[Dollar Tree Stores](http://dollartree.com)** | **[Merchandising Intern & Co-op – Advanced Analytics](https://jobright.ai/jobs/info/6b3741394d43cd23618d067d?utm_campaign=1066&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 31 |
 | **[Great West Casualty Company](https://ssl.gwccnet.com)** | **[Intern / Data Science](https://jobright.ai/jobs/info/6b36b8766887318a209d11ca?utm_campaign=1066&utm_source=git)** | South Sioux City, NE, United States | On Site | Dec 31 |
@@ -154,7 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Federal Home Loan Bank of Topeka](http://fhlbtopeka.com)** | **[Data Management and Analytics Intern](https://jobright.ai/jobs/info/6b345da68c97ce6de29794ac?utm_campaign=1066&utm_source=git)** | Topeka, KS, United States | On Site | Dec 28 |
 | **[FedEx Freight](https://www.fedexfreight.com)** | **[Intern-Data Scientist](https://jobright.ai/jobs/info/6b3427d6266ae79a6dd82aed?utm_campaign=1066&utm_source=git)** | Memphis, Tennessee, United States | On Site | Dec 28 |
 | **[Corewell Health](https://corewellhealth.org)** | **[Biostatistician Intern](https://jobright.ai/jobs/info/6b33e55f8a2fac6e2201bbcf?utm_campaign=1066&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 28 |
-| **[BMO](http://www.bmo.com)** | **[Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3404ef29124bfbce9bc5d0?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 28 |
-| ↳ | **[Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b341a89266ae79a6dd8264c?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
-| **[Emmes Group](https://theemmesgroup.com)** | **[Biostatistician Intern](https://jobright.ai/jobs/info/6b32cf0f4eb7c84abddb2a3c?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 28 |
+| **[BMO](http://www.bmo.com)** | **[Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b341a89266ae79a6dd8264c?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
