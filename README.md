@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Complication](https://trycomplication.com/)** | **[Applied Econometrics Intern — Spring 2027](https://jobright.ai/jobs/info/6b372e0b58d1f68124154be3?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 31 |
+| **[Yazaki North America](https://www.yii.tech)** | **[Data Management Intern, General Purchasing](https://jobright.ai/jobs/info/6b11d49bceef8eadd2d7039f?utm_campaign=1066&utm_source=git)** | Canton, MI, United States | On Site | Dec 31 |
 | **[Wayfair](https://www.wayfair.com)** | **[Data Science (Operations) Intern - Summer 2027 Start](https://jobright.ai/jobs/info/6b36ee6d2b2a00ec06fce350?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 31 |
 | ↳ | **[Data Science (Technology) Intern - Summer 2027](https://jobright.ai/jobs/info/6b36ee6d58d1f68124154390?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 31 |
 | **[Roblox](https://corp.roblox.com)** | **[[2027] Data Scientist - PhD Intern](https://jobright.ai/jobs/info/6ac7bfebfcdafb60c6a457e2?utm_campaign=1066&utm_source=git)** | San Mateo, CA, United States | Hybrid | Dec 31 |
@@ -117,8 +119,8 @@ For a complete list, click the following sortable link below:
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[MBA Internship - Global Pricing & Product Reporting Analytics](https://jobright.ai/jobs/info/6b1ceb4275a7562d0085e583?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[The Chemours Company](https://www.chemours.com)** | **[Data Visualization Analyst Spring Intern](https://jobright.ai/jobs/info/6b1871642577beec1bc17526?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 30 |
 | **[Ededge Groups](https://ededgelearning.com)** | **[Data Analyst Intern](https://jobright.ai/jobs/info/6b34c095266ae79a6dd84685?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 30 |
-| **[DC Water](https://dcwater.com/)** | **[601006-082:Summer Intern, IT-Data and Analytics](https://jobright.ai/jobs/info/6b34a3367705faf5cbe8ecd8?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
-| ↳ | **[204000-096:Summer Intern, Facilities Asset Data  Analytics](https://jobright.ai/jobs/info/6b34a336266ae79a6dd843da?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
+| **[DC Water](https://dcwater.com/)** | **[204000-096:Summer Intern, Facilities Asset Data  Analytics](https://jobright.ai/jobs/info/6b34a336266ae79a6dd843da?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
+| ↳ | **[601006-082:Summer Intern, IT-Data and Analytics](https://jobright.ai/jobs/info/6b34a3367705faf5cbe8ecd8?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
 | ↳ | **[815012-016:Summer Intern, Pumping Data Analytics](https://jobright.ai/jobs/info/6b34a32dcf95b79b8de66fe3?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
 | ↳ | **[806000-031:Summer Intern, LFDC Inventory Data](https://jobright.ai/jobs/info/6b34a32b15592f2f616f6bf6?utm_campaign=1066&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 29 |
 | **[Haemonetics](http://www.haemonetics.com)** | **[Service Org Analytics Intern](https://jobright.ai/jobs/info/6b355e944c09c305ccd92a85?utm_campaign=1066&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 29 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[BMO](http://www.bmo.com)** | **[Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3404ef29124bfbce9bc5d0?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 28 |
 | ↳ | **[Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b341a89266ae79a6dd8264c?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | On Site | Dec 28 |
 | **[Emmes Group](https://theemmesgroup.com)** | **[Biostatistician Intern](https://jobright.ai/jobs/info/6b32cf0f4eb7c84abddb2a3c?utm_campaign=1066&utm_source=git)** | United States | Remote | Dec 28 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Decision Quality & Portfolio Signal Effectiveness)](https://jobright.ai/jobs/info/6aa163283272060a8e3ef875?utm_campaign=1066&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 28 |
-| **[The Dollywood Company](https://www.dollywood.com/)** | **[Intern - Insights & Analytics - Summer 2027](https://jobright.ai/jobs/info/6b32b6ffa1c613142a3bba5c?utm_campaign=1066&utm_source=git)** | Peachtree Corners, GA, United States | Hybrid | Dec 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
