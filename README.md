@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Westfield Specialty Insurance](https://www.westfieldspecialty.com)** | **[Data Science Intern (Summer 2027)](https://jobright.ai/jobs/info/6b10de7554b2ba99e32cd782?utm_campaign=1066&utm_source=git)** | Westfield Center, OH, United States | Hybrid | Jan 01 |
 | **[Revolution Medicines](https://www.revmed.com)** | **[Intern, R&D Information Operations, Research Informatics](https://jobright.ai/jobs/info/6b25cf03095adb91852880b1?utm_campaign=1066&utm_source=git)** | Redwood City, CA, United States | On Site | Jan 01 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Intelligence Project - History, Advocacy and Extremist Research (Summer 2027)](https://jobright.ai/jobs/info/6b258c608adab3bec560a386?utm_campaign=1066&utm_source=git)** | United States | Remote | Jan 01 |
 | **[Capital One](http://www.capitalone.com)** | **[Intern, Data Scientist - Summer 2027](https://jobright.ai/jobs/info/6b1ab8ddc431073053251560?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Jan 01 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[SWD Inc.](http://swdinc.com)** | **[Data Analytics/Business Intelligence Intern (Spring 2027)](https://jobright.ai/jobs/info/6b3444a8266ae79a6dd833e7?utm_campaign=1066&utm_source=git)** | Addison, IL, United States | On Site | Dec 29 |
 | **[Wealthspire](https://www.wealthspire.com/)** | **[2027 Performance Analytics Intern - Chicago, IL](https://jobright.ai/jobs/info/6b35b50323c9935090aedfb5?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 29 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Internship (part-time) - Data Privacy Office](https://jobright.ai/jobs/info/6b342ab38a2fac6e2201d419?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 29 |
-| **[Snorkel AI](https://snorkel.ai)** | **[Research Internship —  Frontier Benchmarks & Environments](https://jobright.ai/jobs/info/6b0f02c87e6652edfa94db68?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
