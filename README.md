@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Revolution Medicines](https://www.revmed.com)** | **[Intern, R&D Information Operations, Research Informatics](https://jobright.ai/jobs/info/6b25cf03095adb91852880b1?utm_campaign=1066&utm_source=git)** | Redwood City, CA, United States | On Site | Jan 01 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Intelligence Project - History, Advocacy and Extremist Research (Summer 2027)](https://jobright.ai/jobs/info/6b258c608adab3bec560a386?utm_campaign=1066&utm_source=git)** | United States | Remote | Jan 01 |
 | **[Capital One](http://www.capitalone.com)** | **[Intern, Data Scientist - Summer 2027](https://jobright.ai/jobs/info/6b1ab8ddc431073053251560?utm_campaign=1066&utm_source=git)** | Toronto, ON, Canada | Hybrid | Jan 01 |
 | **[Aspen Technology](http://www.aspentech.com)** | **[Data Science Intern - Summer 2027 - Bedford, MA](https://jobright.ai/jobs/info/6aa9bc6528e24cb38513bc90?utm_campaign=1066&utm_source=git)** | Bedford, MA, United States | Hybrid | Jan 01 |
@@ -76,8 +77,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Current PhD - Data Science Internship - Summer 2027](https://jobright.ai/jobs/info/6b0d88cf621caf01dbd9c145?utm_campaign=1066&utm_source=git)** | McLean, VA, United States | Hybrid | Jan 01 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Website and Social Media Analysis](https://jobright.ai/jobs/info/6b1b34698a4d453428b009ad?utm_campaign=1066&utm_source=git)** | North Carolina, United States | Hybrid | Jan 01 |
 | **[Textron](http://textron.com)** | **[2027 Internship - Data Analyst - Sales](https://jobright.ai/jobs/info/6b3758f2d5e448a481eba249?utm_campaign=1066&utm_source=git)** | Wichita, KS, United States | On Site | Jan 01 |
-| **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Jan 01 |
-| ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Jan 01 |
+| **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git)** | Cary, NC, United States | On Site | Jan 01 |
+| ↳ | **[2027 Summer Internship - Data Science](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git)** | Austin, TX, United States | On Site | Jan 01 |
 | **[ASTM International](http://www.astm.org)** | **[Intern, Additive Manufacturing Data Analyst](https://jobright.ai/jobs/info/6b3755f6dc2f7ffbf87da622?utm_campaign=1066&utm_source=git)** | West Conshohocken, PA, United States | On Site | Jan 01 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[MPP Data Analytics Intern](https://jobright.ai/jobs/info/6ae22b816679108488c48725?utm_campaign=1066&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Jan 01 |
 | **[The Toro Company](https://www.thetorocompany.com)** | **[Spatial Data R&D Intern - The Toro Company](https://jobright.ai/jobs/info/6aa4362cc1928370a285d0b6?utm_campaign=1066&utm_source=git)** | Bloomington, MN, United States | On Site | Jan 01 |
@@ -108,7 +109,7 @@ For a complete list, click the following sortable link below:
 | **[Google](https://www.google.com)** | **[Business Data Scientist Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6aa8013682e82a31997c32e7?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 31 |
 | ↳ | **[Data Scientist, Research Intern, PhD, Summer 2027](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 31 |
 | **[Amazon](https://amazon.com)** | **[PhD Economics Intern – Reduced Form Causal Inference, Summer 2027](https://jobright.ai/jobs/info/6abbff3c3217d1d13329c77b?utm_campaign=1066&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
-| **[Genmab](https://www.genmab.com)** | **[TechOps Strategic Insights Intern](https://jobright.ai/jobs/info/6ae0d315829a3bada15f7409?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 31 |
+| **[Genmab](https://www.genmab.com)** | **[TechOps Strategic Insights Intern](https://jobright.ai/jobs/info/6af34f1af6053e296fc7b4cf?utm_campaign=1066&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 31 |
 | **[Intuitive Machines](https://www.intuitivemachines.com)** | **[Data Analytics Intern](https://jobright.ai/jobs/info/6af624a1323c531f31e304ed?utm_campaign=1066&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 31 |
 | **[Vizient](https://www.vizientinc.com)** | **[2027 Summer Internship – Spend Management Insights](https://jobright.ai/jobs/info/6af368cb7c81de7a524bf312?utm_campaign=1066&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 31 |
 | ↳ | **[2027 Summer Internship - Research Analytics & Insights](https://jobright.ai/jobs/info/6aecc1043967d67f6359f4bc?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 31 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Wealthspire](https://www.wealthspire.com/)** | **[2027 Performance Analytics Intern - Chicago, IL](https://jobright.ai/jobs/info/6b35b50323c9935090aedfb5?utm_campaign=1066&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 29 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Internship (part-time) - Data Privacy Office](https://jobright.ai/jobs/info/6b342ab38a2fac6e2201d419?utm_campaign=1066&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 29 |
 | **[Snorkel AI](https://snorkel.ai)** | **[Research Internship —  Frontier Benchmarks & Environments](https://jobright.ai/jobs/info/6b0f02c87e6652edfa94db68?utm_campaign=1066&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 29 |
-| **[Philadelphia Gas Works](http://www.pgworks.com)** | **[Data and Analytics Intern](https://jobright.ai/jobs/info/6b340c99266ae79a6dd82240?utm_campaign=1066&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
